@@ -6,7 +6,7 @@ def load_font(mdb):
     """Read the ASCII widths from KPRFONT.MDB (bytes, from FONT.DPK on the disc). Call before wrapping."""
     WIDTH.clear()
     WIDTH.update({chr(0x20 + i): mdb[8 + 4 * i] for i in range(95)})
-NAME_PX = 4 * 12 + 4   # player name: up to 4 full-width chars
+NAME_PX = 64           # player name: up to 8 Latin letters (tools/names caps it at 64 px)
 FIRST, OTHER, LINES = 170, 185, 3
 
 def px(s):

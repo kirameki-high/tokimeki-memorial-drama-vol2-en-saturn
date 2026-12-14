@@ -481,3 +481,15 @@ Every file keeps its size and goes back in place with dpkpatch.replace.
 Craig chose to ship 3-letter names. Long names were blocked: the code that draws the player's name could not be found
 statically (no cmp #'#', no literal refs to the name struct; the getter is reached through a kernel dispatcher), and
 Yabause's read breakpoints do not fire. Storage is 8 bytes per name (7 usable), so a full fix tops out near 7 letters.
+
+## Player names (tools/names)
+
+Both overlays load at 0x06036bc0: `SUBS1.BIN` (name entry) and `DISPLAY.BIN` (dialogue). The name screen's
+state pointer is at 0x06055254: +0x5c/+0x60 the surname and given-name boxes, +0x6c the slot index (0-2
+surname, 3-5 given, hard-coded in about 20 places), +0x70 the player's speaker plate (40x15, 4 bpp, stride
+20), +0x74/+0x78 the two name blocks, +0x7c the saved-name struct (surname SJIS at +16, given at +24).
+The patch keeps each Latin name in its own buffer, mirrors its first 3 letters into the game's 3 slots, draws
+the boxes itself, and on confirm writes the Vol. 3 block format (count, magic 0xA54E4D21, up to 8 letters)
+into the name blocks; `DISPLAY.BIN`'s substitution routine at 0x06039b48 (the same code as Vol. 3's
+0x0603b2c8) reads it back. The code is linked at 0x06055700, just past the original `SUBS1.BIN`.
+SH-2 pitfall: a PC-relative load (`mov.l label`, `mova`) in a branch delay slot loads the wrong address.

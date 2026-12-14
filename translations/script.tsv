@@ -371,7 +371,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 370	虹野さんって、どのような方なんでしょう?	I wonder what sort of person Nijino-san is?	11	dialogue		2	GAME00.SZ#450
 371	さあ…。あ、戻ってきたよ。	Who knows... Oh, she's back.	1	dialogue		2	GAME00.SZ#451
 372	あ、あの、初めまして。サッカー部でマネージャーをやってる虹野沙希です。	Oh, um, nice to meet you. I'm Saki Nijino, the soccer team's manager.	15	dialogue		2	GAME00.SZ#452
-373	あ、俺、#高見##公人#。	Oh, I'm #高見##公人#.	1	dialogue		2	GAME00.SZ#453
+373	あ、俺、#高見##公人#。	Oh, I'm #公人# #高見#.	1	dialogue		2	GAME00.SZ#453
 374	古式ゆかりと申します。	My name is Yukari Koshiki.	11	dialogue		2	GAME00.SZ#454
 375	あ、みのりちゃんから、お話は聞いてます。	Oh, I've heard about you from Minori-chan.	15	dialogue		2	GAME00.SZ#455
 376	もう、堅苦しいんだから。虹野先輩、この二人、とっても編み物が上手なんですよ。	Geez, you're so stiff. Nijino-senpai, these two are both really good at knitting.	13	dialogue		2	GAME00.SZ#456
@@ -579,7 +579,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 578	このサンプル版でプレイできるのはここまでです。#N本編にご期待ください。	That's all you can play in this sample.|Look forward to the full game!		fixed	72	1	GAME00.SZ#707
 579	画面撮影1	Shot 1		fixed	10	1	GAME00.SZ#708
 580	画面撮影2	Shot 2		fixed	10	1	GAME00.SZ#709
-581	俺の名前は#高見##公人#。私立きらめき高校に通う高校2年生だ。	My name is #高見##公人#. I'm a second-year at the private Kirameki High School.	1	dialogue		2	GAME00.SZ#711
+581	俺の名前は#高見##公人#。私立きらめき高校に通う高校2年生だ。	My name is #公人# #高見#. I'm a second-year at the private Kirameki High School.	1	dialogue		2	GAME00.SZ#711
 582	勉強も運動もとりたてて出来るわけじゃない。クラブも入っていない。見栄えも…	I'm not especially good at studying or sports. I'm not in a club. As for looks...	1	dialogue		2	GAME00.SZ#712
 583	まあ、悪くはないってくらいだ。	well, I'm not bad, let's say.	1	dialogue		2	GAME00.SZ#713
 584	そんな俺が、実は学校では少しばかり有名人だったりする。	But a guy like me is actually a bit of a celebrity at school.	1	dialogue		2	GAME00.SZ#714
@@ -1479,7 +1479,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1478	花瓶だ…、奇麗な花が生けてある…。	A vase... Someone put pretty flowers in it...	1	dialogue		1	GAME01.SZ#888
 1479	本当に奇麗だ…。	They're really pretty...	1	dialogue		1	GAME01.SZ#889
 1480	い、いかん涙ぐんでしまった…。	Oh, man, I'm tearing up...	1	dialogue		1	GAME01.SZ#890
-1481	しっかりしろ、#高見##公人#!	Get a grip, #高見##公人#!	1	dialogue		1	GAME01.SZ#891
+1481	しっかりしろ、#高見##公人#!	Get a grip, #公人# #高見#!	1	dialogue		1	GAME01.SZ#891
 1482	好雄…、後のことは頼んだぞ…。	Yoshio... I'm counting on you to take care of things after I'm gone...	1	dialogue		1	GAME01.SZ#892
 1483	って言えるほど頼れるヤツじゃないんだよな…。	...Not that he's someone I can actually count on...	1	dialogue		1	GAME01.SZ#893
 1484	ここにヤツからの果たし状が…。	This is where his challenge was...	1	dialogue		1	GAME01.SZ#894
@@ -3245,7 +3245,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 3244	あ!こんにちは!	Oh! Hello!	15	dialogue		1	GAME04.SZ#400
 3245	やあ、虹野さん…だったよね。	Hi, Nijino-san... right?	1	dialogue		1	GAME04.SZ#401
 3246	ええ。「彩」のギターの方ですよね。	Yes. You're Irodori's guitarist, right?	15	dialogue		1	GAME04.SZ#402
-3247	#高見##公人#です。	I'm #高見##公人#.	1	dialogue		1	GAME04.SZ#403
+3247	#高見##公人#です。	I'm #公人# #高見#.	1	dialogue		1	GAME04.SZ#403
 3248	みのりちゃんから聞いてます。	I've heard about you from Minori-chan.	15	dialogue		1	GAME04.SZ#404
 3249	…これ前にも言いましたよね?ふふ…。	...I said that before, didn't I? Hee-hee...	15	dialogue		1	GAME04.SZ#405
 3250	敬語はやめようよ。同級生なんだから。	Let's drop the formal talk. We're in the same year.	1	dialogue		1	GAME04.SZ#406
@@ -3278,18 +3278,18 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 3277	編み物する	Knit		fixed	10	1	GAME05.SZ#9
 3278	（部室の窓だ…）	(That's the club room window...)	1	dialogue		1	GAME05.SZ#10
 3279	（女子の部室なら…何やらいいものが見られるかも…）	(If it's the girls' club room... maybe I could catch a glimpse of something nice...)	1	dialogue		1	GAME05.SZ#11
-3280	（いやいや、#高見##公人#はそんな男ではなかったはずだ。落ちつけ!）	(No, no, #高見##公人# is not that kind of guy. Calm down!)	1	dialogue		1	GAME05.SZ#13
+3280	（いやいや、#高見##公人#はそんな男ではなかったはずだ。落ちつけ!）	(No, no, #公人# #高見# is not that kind of guy. Calm down!)	1	dialogue		1	GAME05.SZ#13
 3281	どうされたのですか、厳しい顔をされて。	Whatever is the matter? You look so stern.	11	dialogue		1	GAME05.SZ#14
 3282	い、いや何でもない、何でもないよ。	N-no, it's nothing, nothing at all.	1	dialogue		1	GAME05.SZ#15
 3283	はあ…。	I see...	1,11	dialogue		4	GAME05.SZ#16
 3284	（余計なことは考えまい…）	(Let's not think about anything weird...)	1	dialogue		1	GAME05.SZ#17
 3285	女子の部室なら…何やらいいものが見られるかも…。	If it's the girls' club room... maybe I could catch a glimpse of something nice...	1	dialogue		1	GAME05.SZ#19
-3286	いやいや、#高見##公人#はそんな男ではなかったはずだ。落ちつけ。	No, no, #高見##公人# is not that kind of guy. Calm down.	1	dialogue		1	GAME05.SZ#21
+3286	いやいや、#高見##公人#はそんな男ではなかったはずだ。落ちつけ。	No, no, #公人# #高見# is not that kind of guy. Calm down.	1	dialogue		1	GAME05.SZ#21
 3287	余計なことは考えまい…。	Let's not think about anything weird...	1	dialogue		1	GAME05.SZ#22
 3288	そして、古式さんは着替え中…。	And Koshiki-san is getting changed...	1	dialogue		1	GAME05.SZ#23
-3289	#高見##公人#のバカ!俺はそんな男ではなかったはずだ。落ちつけ…。	#高見##公人#, you idiot! I'm not that kind of guy. Calm down...	1	dialogue		1	GAME05.SZ#24
+3289	#高見##公人#のバカ!俺はそんな男ではなかったはずだ。落ちつけ…。	#公人# #高見#, you idiot! I'm not that kind of guy. Calm down...	1	dialogue		1	GAME05.SZ#24
 3290	古式さんは着替え中…。	Koshiki-san is getting changed...	1	dialogue		1	GAME05.SZ#25
-3291	くどいぞ…#高見##公人#…。	Give it a rest... #高見##公人#...	1	dialogue		1	GAME05.SZ#26
+3291	くどいぞ…#高見##公人#…。	Give it a rest... #公人# #高見#...	1	dialogue		1	GAME05.SZ#26
 3292	（いい天気だなぁ…）	(Nice weather...)	1	dialogue		1	GAME05.SZ#27
 3293	いかがいたしましたか?	Is something the matter?	11	dialogue		1	GAME05.SZ#28
 3294	いや、いい天気だなと思ってね。	No, I was just thinking it's nice weather.	1	dialogue		1	GAME05.SZ#29
@@ -3343,7 +3343,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 3342	先輩。	Senpai.	3,13	dialogue		2	GAME05.SZ#83
 3343	え、えーと君は?	Uh, um, who are you?	1	dialogue		1	GAME05.SZ#84
 3344	私、サッカー部でマネージャーやってる秋穂みのりっていいます。	I'm Minori Akiho, the soccer team's manager.	13	dialogue		1	GAME05.SZ#85
-3345	あ、俺は#高見##公人#。	Oh, I'm #高見##公人#.	1	dialogue		1	GAME05.SZ#86
+3345	あ、俺は#高見##公人#。	Oh, I'm #公人# #高見#.	1	dialogue		1	GAME05.SZ#86
 3346	知ってます。彩のギターの人ですよね。	I know. You're the guitarist from Irodori, right?	13	dialogue		1	GAME05.SZ#87
 3347	あ、知ってた?	Oh, you know me?	1	dialogue		1	GAME05.SZ#88
 3348	一応、有名人ですから。	Well, you're sort of famous.	13	dialogue		1	GAME05.SZ#89
@@ -3481,10 +3481,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 3480	ああ、なるほど。さすがですねぇ。	Ah, I see. How clever of you.	11	dialogue		1	GAME05.SZ#271
 3481	（なんだかなぁ…）	(Oh boy...)	1	dialogue		1	GAME05.SZ#272
 3482	ズルをしてはいけませんよ。	You mustn't cheat.	11	dialogue		1	GAME05.SZ#273
-3483	ははは、ばれたか…。（真面目にやるんだ#高見##公人#よ）	Ha-ha-ha, busted... (Take it seriously, #高見##公人#.)	1	dialogue		1	GAME05.SZ#274
+3483	ははは、ばれたか…。（真面目にやるんだ#高見##公人#よ）	Ha-ha-ha, busted... (Take it seriously, #公人# #高見#.)	1	dialogue		1	GAME05.SZ#274
 3484	…と今回はインチキだったけど、編み物って面白いね。	...I cheated this time, but knitting's pretty fun.	1	dialogue		1	GAME05.SZ#275
 3485	あら、全然編めてませんね。	Oh my, you have hardly knitted at all.	11	dialogue		1	GAME05.SZ#276
-3486	あ、いや、ちょっと気分が乗らなくてね。（真面目にやるんだ#高見##公人#よ）	Oh, uh, I just wasn't in the mood. (Take it seriously, #高見##公人#.)	1	dialogue		1	GAME05.SZ#277
+3486	あ、いや、ちょっと気分が乗らなくてね。（真面目にやるんだ#高見##公人#よ）	Oh, uh, I just wasn't in the mood. (Take it seriously, #公人# #高見#.)	1	dialogue		1	GAME05.SZ#277
 3487	…と今回はさぼっちゃったけど、編み物って面白いね。	...I slacked off this time, but knitting's pretty fun.	1	dialogue		1	GAME05.SZ#278
 3488	ふぅー。結構疲れるね。でも面白いよ。	Phew. That's pretty tiring. But it's fun.	1	dialogue		1	GAME05.SZ#279
 3489	そうですか。楽しんでいただけてうれしいです。	Is that so? I am glad you are enjoying it.	11	dialogue		1	GAME05.SZ#280
@@ -6533,7 +6533,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 6532	友達?	Friend?	6	dialogue		1	GAME0C.SZ#96
 6533	ゆかりー、はいっといでよー。	Yukariii, come on in!	12	dialogue		1	GAME0C.SZ#97
 6534	紹介するよ。こっちのうるさいのが朝日奈夕子。で、こちらが古式ゆかりさんだ。	Let me introduce you. The noisy one is Yuko Asahina. And this is Yukari Koshiki.	6	dialogue		1	GAME0C.SZ#99
-6535	どうも、#高見##公人#です。	Hi, I'm #高見##公人#.	1	dialogue		1	GAME0C.SZ#100
+6535	どうも、#高見##公人#です。	Hi, I'm #公人# #高見#.	1	dialogue		1	GAME0C.SZ#100
 6536	はじめまして。古式ゆかりと申します。	How do you do. My name is Yukari Koshiki.	11	dialogue		1	GAME0C.SZ#101
 6537	…ツッコミ?	...The straight man?	1	dialogue		1	GAME0C.SZ#102
 6538	私たち文化祭で「漫才大会」に出場しようと思っているんだけど、手伝って欲しいんだ。	We're thinking of entering the "Comedy Contest" at the festival, and we want you to help.	12	dialogue		1	GAME0C.SZ#103
@@ -7268,7 +7268,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7267	あの柵のところからはグラウンドが見おろせる。	From that fence you can look down on the field.	1	dialogue		1	GAME0E.SZ#9
 7268	この段は座るのにちょうどいい高さだ。	This step is just the right height for sitting.	1	dialogue		1	GAME0E.SZ#10
 7269	ほとんど俺の指定席になっている。	It's practically my reserved seat.	1	dialogue		1	GAME0E.SZ#11
-7270	こいつは#高見##公人#、つまり「俺」だ。	This is #高見##公人#. In other words, "me."	1	dialogue		1	GAME0E.SZ#12
+7270	こいつは#高見##公人#、つまり「俺」だ。	This is #公人# #高見#. In other words, "me."	1	dialogue		1	GAME0E.SZ#12
 7271	曲を作る	Compose		fixed	8	5	GAME0E.SZ#13
 7272	…。さすがに曲を作る気にはなれないな…。	... I really don't feel like writing a song...	1	dialogue		1	GAME0E.SZ#14
 7273	作曲中の曲を演奏する	Play the song		fixed	20	1	GAME0E.SZ#15
@@ -8617,7 +8617,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8616	それでよかったんですよね?	This was the right one, wasn't it?	3	dialogue		1	GAME0F.SZ#131
 8617	ああ。サンキュ。	Yeah. Thanks.	1	dialogue		1	GAME0F.SZ#132
 8618	（彼女は、美咲鈴音ちゃん。入学早々俺達のバンドに入った1年後輩の女の子。俺達全員の「妹」だ）	(This is Suzune Misaki. She joined our band right after starting high school. She's a year below us. She's a "little sister" to all of us.)	1	dialogue		1	GAME0F.SZ#133
-8619	（…ちなみに隣にいるのが、俺。#高見##公人#。勉強も運動もとりたてて出来るわけじゃ…）	(...And next to her, by the way, is me. #高見##公人#. I'm not especially good at studying or sports...)	1	dialogue		1	GAME0F.SZ#134
+8619	（…ちなみに隣にいるのが、俺。#高見##公人#。勉強も運動もとりたてて出来るわけじゃ…）	(...And next to her, by the way, is me. #公人# #高見#. I'm not especially good at studying or sports...)	1	dialogue		1	GAME0F.SZ#134
 8620	（これはさっき言ったか）	(I said that already.)	1	dialogue		1	GAME0F.SZ#135
 8621	曲の方、進んでます?	How's the song coming?	3	dialogue		1	GAME0F.SZ#136
 8622	ボチボチね。	Bochi-bochi.	1	dialogue		1	GAME0F.SZ#137
@@ -9475,7 +9475,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9474	…誰かに電話でもしてみようかな…。	...Maybe I'll call somebody...	1	dialogue		1	GAME12.SZ#54
 9475	電話機だ。	It's the phone.	1	dialogue		1	GAME12.SZ#55
 9476	電話する	Phone		fixed	8	1	GAME12.SZ#56
-9477	だからってすぐ見てみることないじゃないか#高見##公人#…。	Doesn't mean you have to look right away, #高見##公人#...	1	dialogue		1	GAME12.SZ#57
+9477	だからってすぐ見てみることないじゃないか#高見##公人#…。	Doesn't mean you have to look right away, #公人# #高見#...	1	dialogue		1	GAME12.SZ#57
 9478	隣に幼なじみの藤崎詩織の家が見える…。	Next door, I can see the house of my childhood friend, Shiori Fujisaki...	1	dialogue		1	GAME12.SZ#58
 9479	詩織の家が見える…。	I can see Shiori's house...	1	dialogue		1	GAME12.SZ#59
 9480	小さい頃はあの家によく遊びに行ってたのにな…。	When I was little, I went over there to play all the time...	1	dialogue		1	GAME12.SZ#60
@@ -9760,7 +9760,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9759	外?どこ行くの?	Outside? Where to?	1	dialogue		1	GAME13.SZ#47
 9760	What a wounderful place! い{40}{81}い{40}{81}と{40}{81}こ{40}{81}ろ♪	Ii tokoro, a wonderful place! A n-i-c-e p-l-a-c-e!	2	dialogue		1	GAME13.SZ#48
 9761	…あ、そうそう。忘れてたわ。私の名前は、片桐彩子。2年D組よ。	...Oh, right. I forgot. My name is Ayako Katagiri. Class 2-D.	2	dialogue		1	GAME13.SZ#49
-9762	あ…俺、#高見##公人#。A組の…。	Oh... I'm #高見##公人#. Class A...	1	dialogue		1	GAME13.SZ#50
+9762	あ…俺、#高見##公人#。A組の…。	Oh... I'm #公人# #高見#. Class A...	1	dialogue		1	GAME13.SZ#50
 9763	I'm grad to see you! 初めまして!	Hajimemashite, nice to meet you!	2	dialogue		1	GAME13.SZ#51
 9764	こっちこそ。	Same here.	1	dialogue		1	GAME13.SZ#52
 9765	さ、早く行きましょう?Let's get on!	Come on, let's hurry! Ikimasho, let's go!	2	dialogue		1	GAME13.SZ#53
@@ -12148,7 +12148,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12147	い、いや、ちょっと感動を…。	N-no, I'm just a little moved...	1	dialogue		1	GAME2B.SZ#35
 12148	ラジオ聞いたりしてるから…。	I listen to your radio show and stuff...	1	dialogue		1	GAME2B.SZ#36
 12149	聞いてくれてるんですか?ありがとうございます。	You listen? Thank you so much.	14	dialogue		1	GAME2B.SZ#37
-12150	あ…俺、#高見##公人#。よろしく。	Oh... I'm #高見##公人#. Nice to meet you.	1	dialogue		1	GAME2B.SZ#38
+12150	あ…俺、#高見##公人#。よろしく。	Oh... I'm #公人# #高見#. Nice to meet you.	1	dialogue		1	GAME2B.SZ#38
 12151	よろしくおねがいします。	Nice to meet you.	14	dialogue		1	GAME2B.SZ#39
 12152	ソファの上にはノートはなさそうだな…。	Doesn't look like the notebook's on the sofa...	1	dialogue		1	GAME2B.SZ#40
 12153	ソファの上にはノートは無い…。	The notebook's not on the sofa...	1	dialogue		1	GAME2B.SZ#41

@@ -3,7 +3,7 @@
 Patches the Japanese Sega Saturn version of *Tokimeki Memorial Drama Series Vol. 2: Irodori no Love Song*
 (ときめきメモリアル ドラマシリーズ Vol.2 彩のラブソング, Konami, 1998, two discs) into English. The game's own
 engine draws the English: the patch rewrites every scene's text, the subtitles of the voiced lines and the
-speaker name tabs.
+speaker name tabs. Name entry takes up to 8 Latin letters for each of the player's names.
 
 **Work in progress.** The whole script (13,511 lines) and all 5,296 voice-clip subtitles are translated, but
 the menu graphics are still in Japanese and the game hasn't been played through yet: see
@@ -49,7 +49,7 @@ translations folder.
 
 | Path | What it holds |
 |---|---|
-| `patch.py` | The patcher: script (both `GAME1.DPK` and `GAME2.DPK`), name tabs and voice-clip subtitles |
+| `patch.py` | The patcher: script (both `GAME1.DPK` and `GAME2.DPK`), name tabs, voice-clip subtitles and longer player names |
 | `translations/script.tsv` | Every unique script line, Japanese and English |
 | `translations/voice.tsv` | Every unique voice-clip subtitle, Japanese and English |
 | `translations/names.tsv` | Speaker name tabs |
