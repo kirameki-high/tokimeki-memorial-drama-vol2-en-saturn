@@ -20,5 +20,6 @@ Tools (`../tools/`, pure Python plus numpy and Pillow):
 | `reinsert.py`, `wrap.py` | Rebuild a script file with English lines: repointing, packing, word wrap and pages |
 | `voicemap.py`, `vox.py` | Which script lines own which voice clips; the subtitle text inside `PN_VOXn.PAC` clips |
 | `nametabs.py` | Redraws the speaker name tabs (`NAMEIDn.DAT`) |
+| `names/` | Longer player names: SH-2 code for the name-entry (`SUBS1.BIN`) and dialogue (`DISPLAY.BIN`) overlays in `PROG.DPK`, Latin letters at the top of the 記号 page, and the player's speaker tab. `build.sh` reassembles the code (binutils-sh4-linux-gnu), `mkfont2.py` rebuilds the tab font |
 | `gfx_en.py`, `xdtimg.py`, `fonts/` | Vol. 3 graphics tools, kept for the Vol. 2 menu graphics |
 | `glyph-table-build/` | The one-off scripts that built `glyph_table.tsv` from the Vol. 3 table, plus `manual_fixes.tsv` |

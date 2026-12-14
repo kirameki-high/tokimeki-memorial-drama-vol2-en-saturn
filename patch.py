@@ -6,7 +6,7 @@
 Give the folder that holds your .cue/.bin files (or the .cue files themselves). Each disc found is
 built into a new folder next to it, named after the disc with " [English]" added: Track 1 gets the
 English script (both GAME1.DPK and GAME2.DPK) and voice-clip subtitles from translations/; the other
-tracks and the .cue are copied as they are. Menu graphics are not translated yet.
+tracks and the .cue are copied as they are. Name entry takes up to 8 Latin letters per name. Menu graphics are not translated yet.
 Your original files are never changed.
 
 Options:
@@ -20,6 +20,8 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 import build_dpk                         # sets TM_GLYPHS to the Vol. 2 glyph table
 import build_disc, relocate, dpk, sz, iso, vox, voicemap, cdsector, wrap
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'names'))
+import apply_names2                      # English name entry: up to 8 letters per name
 
 def disc_number(img):
     """Both discs carry GAME1.DPK and GAME2.DPK; the voice archive (PN_VOX1/2.PAC) tells them apart."""
@@ -82,6 +84,7 @@ def build2(orig, out, tl=None, log=print):
         log('%s rebuilt (%d bytes) and moved to the end of the data track' % (name, len(new)))
     wrap.load_font(dict(dpk.read(font)[1])['KPRFONT.MDB'])
     patch_voice(orig, out, tl or os.path.join(ROOT, 'translations'), log=log)
+    apply_names2.apply(out, log=log)
 
 
 def cue_files(cue):
