@@ -1,0 +1,347 @@
+2	New Game
+3	Continue
+5	Memory card select
+6	Debug
+7	Album
+8	Extras
+9	Extras can't be played on Disc 2.
+10	Please insert Disc 1 to play them.
+12	After School
+13	Mini-games
+14	Guitar Game
+15	Dance Game
+16	This mini-game appears in Mio's story in the main game.
+17	Memorize the captain's dance buttons and press them in order.
+18	Star Crusher
+19	Yuina's game from the computer club.
+20	Dodge the bullet storm and attack the enemies.
+21	Conquer
+22	Yuina's combat rating system from the computer club.
+23	Pilot the conquest robot prototype and fight City Hall.
+24	Comedy
+25	This mini-game appears in Yuko's story in the main game.
+26	Follow the gags: press X to nod, O to fire back a retort.
+27	Follow the gags: press B to nod, A to fire back a retort.
+30	Knitting
+31	This mini-game appears in Yukari's story in the main game.
+32	Press R1, Square, L1, Square, R1, Square, L1, Square... in order to knit fast.
+33	Press R, A, L, A, R, A, L, A... in order, without mistakes, to knit fast.
+34	Swimming
+35	This mini-game appears in a date event in the main game.
+36	Press O and X alternately to swim. Press too fast and you'll run out of air.
+37	Press A and B alternately to swim. Press too fast and you'll run out of air.
+38	Saving high score...
+39	Saved.
+40	Save failed.
+41	Choose data to load.
+42	An error occurred while loading. The data may be corrupt. Please delete this data.
+44	Options
+45	Cursor speed
+46	Slow
+47	Slowish
+48	Norm
+49	Fastish
+50	Fast
+51	Sound
+52	Stereo
+53	Mono
+54	Buttons
+55	Right-handed
+56	Left-handed
+57	Game start
+58	Amura debug
+59	Debug clear
+60	Debug 2
+61	Name
+62	Now: "#片桐さん#"
+63	Katagiri
+65	Aya-chan
+66	Aya
+67	Role
+68	Role 0
+69	Role 1
+70	Role 2
+71	Home debug
+72	Kitten event
+73	Session event
+74	Canned coffee ev.
+75	Restroom event
+76	Crepe event
+77	Fountain ev.
+78	Night couple event
+79	Art supply event
+80	Long way event
+81	Shrine event
+82	Fujisaki event
+83	Go home
+84	BGM test
+85	SE test
+86	Album test
+87	Song tst
+88	Scrn test
+90	Subprogram test
+91	Test
+92	Load right
+93	Load miss 1
+94	Play 1
+95	Play 2
+96	Play 3
+97	Play 4
+98	Play
+99	S Katagiri jgl
+100	S Sparkle jingle
+101	S Home jingle
+102	M Look Good?
+103	M Piano 1
+104	M Piano 4
+105	M Piano 7
+106	M Piano 9
+107	Stop
+108	Voice test
+109	Shot 3
+110	Straight to climax
+115	Minori mad
+116	Minori close
+117	Light
+118	How's this?
+119	1-4
+120	2-1
+121	6-5
+122	13-03
+123	13-04
+124	13-06
+125	13-07
+126	14-1
+127	18-1
+128	18-04
+129	Crystal?
+130	18-05
+131	18-06
+132	18-07
+133	18-11
+134	Hit
+135	18-12
+136	Tiger?
+137	Now it shakes
+138	31-05
+139	Aya drowns
+141	Night rd
+142	Restroom
+143	Rainbow cin
+144	Call
+145	Wink
+151	Mie
+152	Home check
+253	Bank
+254	Suzune S
+255	I'm walking.
+256	Suzune W
+258	Sad Aya from start
+259	Sad Aya
+260	Get sad
+261	Faces
+262	Mix
+266	Wha-at, you were hitting the retorts with perfect timing.
+270	Tchr
+272	Eyes
+274	Blink
+282	Poster 1
+284	Curious
+318	Hall
+334	Sound
+336	Room
+337	Room sound
+338	Shiori snd
+339	Yuina snd
+340	Yuko sound
+344	Yukari snd
+345	Tate
+346	Link check
+347	All
+350	Shooting
+352	Extras check
+353	School end
+354	All
+355	No memory
+356	Home test
+357	Test
+358	Sad
+359	Lol
+360	With lines
+364	Club room chk
+396	You have quite the knack for it.
+397	Hah!
+401	Naturally. Who else but me could possibly host it?
+402	Don't know what's gotten into her, but there's a girl who wants to talk to you.
+404	Subprogram 1
+405	Subprogram 2
+406	Subprogram 3
+407	Subprogram 4
+408	Subprogram 5
+409	Subprogram 6
+410	Subprogram 7
+411	Subprogram 8
+416	After hearing it just once... Amazing, amazing!
+417	M Yukari
+418	M Yuko
+419	M Yosh
+420	M Yuina
+421	M Mio
+422	M Rei
+423	M Minori 2
+424	M Shiori
+425	M Minori
+426	M Hero song (hero)
+427	M Hero song (Aya)
+428	M Name entry
+429	M Aya 1
+430	M Aya 2
+431	M Aya 3
+432	M Day 1
+433	M Museum
+434	M Opening
+435	M Fl
+436	M Planetarium
+437	M After
+438	M Schl 1
+439	M Hero piano 1
+440	M Hero piano 2
+441	M Hero piano 3
+442	M Aya piano 1
+443	M Aya piano 2
+444	M Cultman 1
+445	M Cultman 2
+446	M Cultman 3
+447	M Crowd
+448	M Boss 1
+449	M Boss 2
+450	M Boss 3
+451	M Boss 4
+452	M Boss 5
+453	M Guitar 1
+454	M Guitar 2
+455	M Guitar 3
+456	M Guitar 4
+457	M Guitar 9
+458	M Guitar 10
+459	M Guitar 11
+460	M School 2
+461	M Knit 1
+462	M Knit 2
+463	M Sloppy 1
+464	M Sloppy 2
+465	M Sloppy 3
+466	M SG stage
+467	M SG midboss
+468	M SG staff roll
+469	M Dance
+470	M Flsh 1
+471	M Flsh 2
+472	SE pack load
+473	S Name in
+474	S Guitar game 2
+475	S Museum
+476	S Home 2
+477	S Nijino jgl
+478	S Tate jingle
+479	S Yumi jingle
+480	S Aya 3
+481	S Shio
+482	S Mio
+483	S Yui
+484	S Yuko
+485	S Home
+486	S Suzu
+487	S Yuka
+488	S Mino
+489	S Dance
+490	S Knit
+491	S Gag
+492	S Cultman
+493	S Swim
+494	S Shoot 0
+495	S Shoot 1
+496	S Shoot 2
+497	S Shoot 3
+498	S Shoot 4
+499	S Last 1
+500	S Last 2
+501	S Last 3
+502	S Last 4
+503	S Last 5
+504	S Last 6
+505	S Aya 2
+506	S Home 1st
+507	S Practice
+508	S Staff rm
+509	S Phone ring
+510	S Phone busy
+511	S Phone tone
+512	SE debug
+513	SE play
+515	Normal
+516	Guitar progress
+517	Sloppy 2 done
+518	Aya song V1 a
+519	Aya song V1 b
+520	Aya song PC
+521	Aya chorus
+522	After-school set
+523	Story mode set
+524	Sample end
+525	Yukari+Minori
+526	Sep 26
+527	Sep 27
+528	Sep 29
+529	Oct 1
+530	Oct 2
+531	Oct 3
+532	Day studio
+533	Song wip
+534	Song ok
+535	Day date
+536	Pool
+537	Oct 6
+538	Oct 7
+539	Oct 8
+540	Oct 9
+541	Oct 10
+542	Oct 10 song
+543	Save test
+544	Day 4 change
+545	25th
+546	26th
+547	27th
+548	After-school climax
+549	Shio
+550	Shots
+551	Glyph test
+552	<< After School >>
+553	Today's Sunday, huh...
+554	I don't have any plans, so maybe I'll go hang out at Yoshio's.
+555	I'm heading out!
+556	Hmm, Yoshio was out trying to pick up girls...
+557	He was always home on Sundays when I called...
+559	School again tomorrow. Time for bed.
+560	I don't have any plans, so maybe I'll comb my hair in front of the mirror all day.
+561	Hmm, after spending all day in front of the mirror, I feel like I've become a handsome guy.
+562	Heh...
+563	Hmm, I got a good rest today.
+564	Time for bed.
+565	Save data to your diary?
+566	This is the last save. Save data to your diary?
+567	Save
+568	Don't save
+569	Choose a data file to save to.
+570	Previous data exists.|Overwrite it?
+571	Save canceled.
+572	Replace
+573	Saving your data so far.
+574	Save failed. Check free backup RAM space (60 or more needed).
+575	Save for disc swap failed. You can't swap discs like this.
+576	Save your state, then in the Saturn's data manager screen
+577	please fix the backup RAM.
+578	That's all you can play in this sample.|Look forward to the full game!
+579	Shot 1
+580	Shot 2
+610	... Well...
