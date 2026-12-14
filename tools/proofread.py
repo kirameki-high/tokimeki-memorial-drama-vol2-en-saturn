@@ -1,7 +1,7 @@
 """Write a plain-text proofreading copy of the English: every script line in game order, with the
 voiced lines showing the voice-clip subtitle that the game actually puts on screen.
 usage: python tools/proofread.py OUT.txt"""
-import csv, collections, os, re, sys
+import csv, collections, difflib, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def rows(name):
     return list(csv.DictReader(open(os.path.join(ROOT, 'translations', name), encoding='utf-8'),
@@ -25,9 +25,14 @@ byjp = collections.defaultdict(list)
 for s in S: byjp[s['japanese']].append(s)
 voice, extra, covered = {}, [], set()   # script id -> voice row; unplaced clips; ids shown inside a clip
 def vfile(v): return next(p for p in v['id'].split(':') if p.endswith('.SZ'))
+def plain(t): return re.sub(r'\{[0-9a-f]{4}\}|[\s/|（）()…。、!?]', '', t)
 def fits(s, v):                            # one of the line's speakers, in the scene file it first appears in
     return v['speaker'] in s['speaker'].split(',') and s['first_seen'].split('#')[0] == vfile(v)
+def paired(v):                             # the clip's own text is close to the script text it was mapped to
+    a, b = plain(v['script_japanese']), plain(v['voice_text'])
+    return a[:3] == b[:3] or difflib.SequenceMatcher(None, a, b).ratio() > 0.4
 for v in V:
+    if not paired(v): extra.append(v); continue
     j = v['script_japanese']
     whole = [s for s in byjp.get(j, []) if fits(s, v)]
     if whole and whole[0]['id'] not in voice:
@@ -51,7 +56,7 @@ for s in sorted((s for s in S if s['kind'] == 'dialogue' and s['id'] not in cove
     if f != cur:
         out += ['', '=' * 20 + ' ' + f + ' ' + '=' * 20, '']; cur = f
     v = voice.get(s['id'])
-    sp = who(v['speaker'] if v else s['speaker'])
+    sp = who(s['speaker'])
     text = clean(v['english'] if v else s['english'])
     out.append('[%s] %s%s%s' % (s['id'], sp + ': ' if sp else '', text,
                                 '   (voiced {%s})' % v['id'] if v else ''))
