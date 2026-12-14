@@ -40,12 +40,12 @@ d1:GAME00.SZ:10415	当日は、お互いにがんばろうね。	Let's both do o
 d1:GAME00.SZ:e39b	でさ、文化祭が終わって、ヒマになったら、一緒にどっか遊びに行こうよ。	And, like, once the festival's over and we're free, let's go hang out somewhere.	12	でさ、文化祭が終わって、ヒマになったら、一緒にどっか遊びに行こうよ。	1
 d1:GAME00.SZ:c556	約束したからね。それじゃ、そろそろ帰ろ。	It's a promise, 'kay? Okay, let's head home.	12	約束だかんね。それじゃ、そろそろ帰ろ。	1
 d1:GAME00.SZ:40a5	この度は、色々とありがとうございました。	Thank you for everything this time.	11	この度は、色々とありがとうございました。	1
-d1:GAME00.SZ:1fc3	私、いつもボーっとしているものですから / 一緒に編んでくださる方がいなかったら、きっと編むのを忘れていたと思うのです。	I'm always so absent-minded, so if no one had knitted with me, I'm sure I would have forgotten to knit at all.	11	私、いつもボーっとしているものですから、一緒に編んでくださる方がいなかったら、きっと編むのを忘れていたと思うのです。	1
+d1:GAME00.SZ:1fc3	私、いつもボーっとしているものですから / 一緒に編んでくださる方がいなかったら、きっと編むのを忘れていたと思うのです。	I am always so absent-minded, so if no one had knitted with me, I am sure I would have forgotten to knit at all.	11	私、いつもボーっとしているものですから、一緒に編んでくださる方がいなかったら、きっと編むのを忘れていたと思うのです。	1
 d1:GAME00.SZ:43	おかげさまで、安心して文化祭を迎えることができます。	Thanks to you, I can face the festival without worry.	11	お陰様で、安心して文化祭を迎えることができます。	1
 d1:GAME00.SZ:11350	それで、何かお礼をと思うのですが、何がよろしいでしょうか?	So I would like to thank you somehow. What would you like?	11	それで、何かお礼をと思うのですが、何がよろしいでしょうか?	1
 d1:GAME00.SZ:f33c	お父様にお話したところ、空いているビルをバンドの練習場所にどうかと申しておりましたが…。	When I spoke to Father, he suggested you might use one of his empty buildings as a band practice space...	11	お父様にお話したところ、空いているビルをバンドの練習場所にどうかと申しておりましたが…	1
 d1:GAME00.SZ:d3e9	いいえ、そういうわけにはまいりません。	No, I couldn't possibly do that.	11	いいえ、そういうわけには参りません。	1
-d1:GAME00.SZ:b5da	お父様の申し出が気に入っていただけないのでは、困ってしまいましたね…。	Oh dear, if Father's offer does not please you, I'm at a loss...	11	お父様の申し出が気に入っていただけないのでは、困ってしまいましたね…。	1
+d1:GAME00.SZ:b5da	お父様の申し出が気に入っていただけないのでは、困ってしまいましたね…。	Oh dear, if Father's offer does not please you, I am at a loss...	11	お父様の申し出が気に入っていただけないのでは、困ってしまいましたね…。	1
 d1:GAME00.SZ:1b70e	マフラー…ですか?	A scarf...?	11	マフラーですか…?	1
 d1:GAME00.SZ:176aa	そのような物で、よろしいのですか?	Would something like that really suffice...?	11	そのような物でよろしいのですか…?	1
 d1:GAME00.SZ:7d30	そうですか。では、喜んで。	I see. Then I'd be delighted.	11	そうですか。では、喜んで。	1
@@ -528,7 +528,7 @@ d1:GAME01.SZ:1314	もう!どーしたの真っ赤な顔して?	Geez! Why's your 
 d1:GAME01.SZ:aac	うーん、しかし古式さん、ボケに対してボケで返す高等テクニックよく知ってたね?	Hmm, but Koshiki-san, how'd you know the advanced technique of answering a gag with another gag?	6	うーん、しかし古式さん、ボケに対してボケで返す高等テクニックよく知ってたね?	1
 d1:GAME01.SZ:2734	高等…なんのことでしょう?	Advanced...? Whatever do you mean?	11	高等…なんのことでしょう?	1
 d1:GAME01.SZ:10622	ゆかりがそんな技知ってるわけないじゃん。だいたいネタもちゃんと覚えてなかったんだから。 / え?そうなの?	There's no way Yukari knows a trick like that. She didn't even memorize the routine.	12	ゆかりがそんな技知ってるわけないじゃん。だいたいネタもちゃんと覚えてなかったんだから。	1
-d1:GAME01.SZ:fab7	申し訳ございません。私もがんばってはみたのですが…。	I'm terribly sorry... I did try my best...	11	申し訳ございません…。私も頑張ってはみたのですが…。	1
+d1:GAME01.SZ:fab7	申し訳ございません。私もがんばってはみたのですが…。	I am terribly sorry... I did try my best...	11	申し訳ございません…。私も頑張ってはみたのですが…。	1
 d1:GAME01.SZ:c772	全部アドリブ。 / て、言うか…ゆかりの天然ボケのオンパレード。 / ウソだろ?	All improv. Or rather, a parade of Yukari being Yukari.	12	全部アドリブ。っていうか、ゆかりの天然ボケのオンパレード。	1
 d1:GAME01.SZ:1c253	朝日奈さんが、普通にお話をしていればいいとおっしゃって下さったものですから。	Asahina-san told me I should simply talk normally.	11	朝日奈さんが、普通にお話をしていればいいとおっしゃって下さったものですから。	1
 d1:GAME01.SZ:19eab	あ…相方君。ごめんね。練習通りに出来なくなっちゃった。	Oh... Partner. Sorry. We couldn't do it the way we practiced.	12	あ…相方君。ごめんね。練習通りに出来なくなっちゃった。	1
@@ -557,7 +557,7 @@ d1:GAME01.SZ:c04b	腐れ縁でも付き合い長いからな。あいつのこ�
 d1:GAME01.SZ:1c646	でも、一応フォローの電話しとくか…。誤解されて、やなヤツだって噂流されたら、たまらないもんな。	...Still, maybe I'll give her a call to smooth things over. If she spreads rumors that I'm a jerk, I'm done.	6	…でも、一応フォローの電話しとくか…。やなヤツだって噂流されたら、たまらないもんな。	1
 d1:GAME01.SZ:1861b	朝日奈のやつ、脅威的なネットワークを持ってるからな…。	Asahina's got a terrifying network, you know...	6	朝日奈のやつ、脅威的なネットワークを持ってるからな…。	1
 d1:GAME01.SZ:8e3b	おう、頑張れよ。	Yeah, good luck.	6	おぅ、頑張れよ。	1,2
-d1:GAME01.SZ:b828	少々困ったことになってしまいました。 / もしよろしければ、ご一緒に来ていただけませんでしょうか?	I seem to have gotten into a bit of a predicament. If it's not too much trouble, would you be so kind as to come with me?	11	少々困ったことになってしまいました。 もし、よろしければご一緒に来ていただけませんでしょうか?	1
+d1:GAME01.SZ:b828	少々困ったことになってしまいました。 / もしよろしければ、ご一緒に来ていただけませんでしょうか?	I seem to have gotten into a bit of a predicament. If it is not too much trouble, would you be so kind as to come with me?	11	少々困ったことになってしまいました。 もし、よろしければご一緒に来ていただけませんでしょうか?	1
 d1:GAME01.SZ:141de	先輩!どうして先輩がここにいるんですか{213f}	Senpai! What are you doing here!?	13	先輩!どうして先輩がここにいるんですか!?	1
 d1:GAME01.SZ:163e3	先輩、どうしてここに?	Senpai, why are you here?	13	先輩、どうしてここに?	1
 d1:GAME01.SZ:17ab5	あのー、どういったご用件でしょう?	Um, what might this be regarding?	11	あのー、どういったご用件でしょう?	1
@@ -573,19 +573,19 @@ d1:GAME01.SZ:1b940	私はどちらの場所でもよろしいですよ。	I woul
 d1:GAME01.SZ:5bf8	ああーん、ダメです!とにかく古式先輩とは一度勝負してみたかったんだから。	Ugh, no way! Anyway, I've always wanted to have a showdown with you, Koshiki-senpai.	13	ああーん、ダメです!とにかく古式先輩とは一度勝負してみたかったんだから。	1
 d1:GAME01.SZ:818c	はあ、勝負…ですか?	Oh... A showdown, you say?	11	はあ、勝負…ですか?	1
 d1:GAME01.SZ:1d01d	どちらが速くマフラーを編むことができるか勝負です!	Whoever knits a scarf the fastest wins!	13	どちらが速くマフラーを編むことができるか勝負です!	1
-d1:GAME01.SZ:2206	よろしかったら、ご一緒にいかがですか?	If you'd like, why don't you join us?	11	よろしかったら、ご一緒にいかがですか?	1
+d1:GAME01.SZ:2206	よろしかったら、ご一緒にいかがですか?	If you would like, why do you not join us?	11	よろしかったら、ご一緒にいかがですか?	1
 d1:GAME01.SZ:163f6	もう…調子狂っちゃうな。それじゃあ、先輩も一応テニス部の代表として参加して下さい。 / どうあっても、先輩と私は戦わなければならない運命みたいですね!	Geez! She throws me off every time. ...Fine, senpai, you can take part too, as the tennis club's representative. No matter what, it looks like you and I are destined to fight, senpai!	13	もう!調子狂っちゃうな。 …それじゃあ、先輩も一応テニス部の代表として参加して下さい。 どうあっても。先輩と私は戦わなければならない運命みたいですね!	1
 d1:GAME01.SZ:1958c	もう…調子狂っちゃうな。それじゃあ、先輩も一応テニス部の代表として参加して下さい。	Geez! She throws me off every time. ...Fine, senpai, you can take part too, as the tennis club's representative.	13	もう!調子狂っちゃうな。 …それじゃあ、先輩も一応テニス部の代表として参加して下さい。	1
 d1:GAME01.SZ:141f7	まさか…先輩に負けるなんて…。	I can't believe it... Losing to you, senpai...	13	不覚です…。まさか先輩に負けるなんて…。	1
 d1:GAME01.SZ:26098	やったー!私の勝ちですね!	Yay! I win!	13	やったー!私の勝ちですね!	1
-d1:GAME01.SZ:d60c	やっと、一つできあがりました。	I've finally finished.	11	やっと出来上がりました。	1
+d1:GAME01.SZ:d60c	やっと、一つできあがりました。	I have finally finished.	11	やっと出来上がりました。	1
 d1:GAME01.SZ:24241	な、何するんですか…?	Wh-what are you doing...?	13	な、何するんですか…?	1
 d1:GAME01.SZ:1b98e	まあ、大変よく似合いますね。	Oh my, it looks lovely on you.	11	まあ、大変良く似合いますねぇ。	1
 d1:GAME01.SZ:21fd3	何で柄なんか編んでるんですか?早く編む競争なのに!	Why did you knit a pattern? It was a race to knit fast!	13	何で柄なんか編んでるんですか?速く編む競争なのに!	1
 d1:GAME01.SZ:80ca	せっかくですから、喜んでもらえる物をと思いまして。	Well, I thought I might as well make something you'd be happy to have.	11	せっかくですから喜んでもらえる物をと思いまして。	1
 d1:GAME01.SZ:9977	完全に私の負けですね…。 / 失礼します。	I totally lost... Excuse me...	13	完全に私の負けですね…。 失礼します…。	1
 d1:GAME01.SZ:1151d	私のマフラーがお気に召さなかったのでしょうか?	Did she not care for my scarf?	11	私のマフラーがお気に召さなかったのでしょうか?	1
-d1:GAME01.SZ:f533	そうでしょうか?それならよろしいのですが。	Do you think so? Then I'm glad.	11	そうでしょうか?それならよろしいのですが。	1
+d1:GAME01.SZ:f533	そうでしょうか?それならよろしいのですが。	Do you think so? Then I am glad.	11	そうでしょうか?それならよろしいのですが。	1
 d1:GAME01.SZ:d5a0	けれども、私より早く編み上げたのに / 秋穂さんが{b00b}負け」だとおっしゃっていたのは、なぜなのでしょうね…?	But I wonder why Akiho-san said she "lost," when she finished knitting before me...?	11	けれども、私より早く編み上げたのに、秋穂さんが「負け」だとおっしゃっていたのは、なぜなのでしょうね…?	1
 d1:GAME01.SZ:b7b0	はあ…。何のことでしょう?	Oh... Whatever do you mean?	11	はあ…、何のことでしょう?	1
 d1:GAME01.SZ:20466	やったな!大成功だ!	We did it! A huge success!	16	やったな!大成功だ!	1
@@ -1063,7 +1063,7 @@ d1:GAME04.SZ:60d8	いい加減にしなさい。どうも失礼しましたー�
 d1:GAME04.SZ:30b0	えへへ、じゃあね。	Hehe, see ya.	12	えへへ、じゃあね。	1
 d1:GAME04.SZ:12314	友達と新しく出来た喫茶店に行くの。じゃあね。	I'm going to a new cafe with my friends. See ya.	12	友達と新しく出来た喫茶店に行くの。じゃあね。	1
 d1:GAME04.SZ:10472	友達とカラオケに行くんだ。じゃあね。	I'm going to karaoke with my friends. See ya.	12	友達とカラオケ行くんだ。じゃあね。	1
-d1:GAME04.SZ:218f	はい、そうですよ。	Yes, that's right.	11	はい、そうですよ。	1
+d1:GAME04.SZ:218f	はい、そうですよ。	Yes, that is right.	11	はい、そうですよ。	1
 d1:GAME04.SZ:230	何か運動部にご用なのですか?では一緒にまいりましょう。	Do you have business with the sports clubs? What a coincidence. Then let us go together.	11	何か運動部にご用なのですか?偶然ですねぇ。では一緒にまいりましょう。	1
 d1:GAME04.SZ:114b5	失礼いたします。	Excuse me.	11	失礼いたします。	1
 d1:GAME04.SZ:16211	あ、先輩!こんにちは!	Oh, senpai! Hello!	13	あ、先輩!何してるんですか?	1
@@ -3518,8 +3518,8 @@ d1:GAME10.SZ:3ff0	あら。今、お帰りですか?	Oh my, are you heading home
 d1:GAME10.SZ:1f92	そうですね。一緒に帰りましょう。	Yes, let us go home together.	11	そうですね。一緒に帰りましょう。	1
 d1:GAME10.SZ:18	それでは、失礼いたします。	Well then, I shall take my leave.	11	それでは、失礼いたします。	1,2
 d1:GAME10.SZ:11321	編み物のお手伝いをしていただいて、本当にありがとうございます。	Thank you so much for helping me with the knitting.	11	編み物のお手伝いをしていただいて、本当にありがとうございます。	1
-d1:GAME10.SZ:f308	はい。とても初めてとは思えないデキですよ。	Yes, it's so well made, no one would believe it's your first time.	11	はい、とても初めてとは思えないデキですよ。	1
-d1:GAME10.SZ:d394	バザーに来てくださる方々にも、喜んでいただけると思いますよ。	I'm sure the people who come to the bazaar will be pleased.	11	バザーに来てくださる方々にも喜んでいただけると思いますよ。	1
+d1:GAME10.SZ:f308	はい。とても初めてとは思えないデキですよ。	Yes, it is so well made, no one would believe it is your first time.	11	はい、とても初めてとは思えないデキですよ。	1
+d1:GAME10.SZ:d394	バザーに来てくださる方々にも、喜んでいただけると思いますよ。	I am sure the people who come to the bazaar will be pleased.	11	バザーに来てくださる方々にも喜んでいただけると思いますよ。	1
 d1:GAME10.SZ:b5b6	間もなく文化祭ですね。	The festival is almost upon us.	11	間もなく文化祭ですねぇ。	1
 d1:GAME10.SZ:1b6e6	おかげさまで、素敵なバザーになりそうです。	Thanks to you, it will be a lovely bazaar.	11	お陰様で、素敵なバザーになりそうです。	1
 d1:GAME10.SZ:175ed	バンドの演奏も、がんばってくださいね。	Please do your best with the band performance, too.	11	バンドの演奏も、頑張ってくださいね。	1
@@ -3815,12 +3815,12 @@ d1:GAME1E.SZ:17971	もう来ないからね。	I'm never coming here again.	2	�
 d1:GAME1E.SZ:153ac	プール入らないの? / だったら、そろそろ他に行かない?	Not going in the pool? Then want to go somewhere else?	2	プール入らないの?だったらそろそろ他に行かない?	1
 d1:GAME1E.SZ:132ce	そろそろ他に行きましょ?	Let's go somewhere else soon?	2	そろそろ他に行きましょう?	1
 d1:GAME1E.SZ:251a6	さ、もう用は済んだでしょう? / そろそろ他に行きましょ?	Come on, we're done here, right? Let's go somewhere else soon?	2	さ、もう用は済んだでしょ?そろそろ他に行きましょう?	1,2
-d1:GAME1E.SZ:17a33	ハーイ、お待たせー! / あ、私、ここで待ってるから。あなたは好きなだけ泳いできて。	Hiii, sorry to keep you waiting! Oh, I'll wait here. You go swim as much as you like?	2	ハーイ、お待たせー! あ、私、ここで待ってるから。あなたは好きなだけ泳いできて?	1
+d1:GAME1E.SZ:17a33	ハーイ、お待たせー! / あ、私、ここで待ってるから。あなたは好きなだけ泳いできて。	Hiii, sorry to keep you waiting! Oh, I'll wait here. Go swim as much as you like.	2	ハーイ、お待たせー! あ、私、ここで待ってるから。あなたは好きなだけ泳いできて?	1
 d1:GAME1E.SZ:1546f	{536f}{7272}{79d0}{0290}{2c90}{3a81}{2f90}{70d0}{0282}{3182}{1981}{1981}{4b81}{4fd0}{0300} / べ、別に泳げないとかそういうことじゃないのよ?ただ…悪い予感がするの。 / う、占いにも今日は水に近寄らないようにって、あははは…。	Oh, I'm going to pass today. It's not like I can't swim or anything, okay? It's just that today... I have a bad feeling. M-my horoscope said to stay away from water today, ahahaha.	2	あ、今日は私、パスするわ。別に泳げないとかそういうことじゃないのよ? ただ今日は…悪い予感がするの。う、占いにも今日は水に近寄らないようにって、あははは。	1
 d1:GAME1E.SZ:13393	{5768}{6174}?な、なーに?	What? Wh-what is it?	2	な、何?	1
 d1:GAME1E.SZ:25286	{5768}{79c0}{3f81}{4fd0}{0290}{7081}{0c81}{1d81}{5381}{2a81}{4f81}{11d5}{5d81}{2a81}{0481}{18c1}{4381}{2a81}{04d0}{0300}	Why? M-me? That's... not true at all.	2	What? わ、私が?そんなわけ…ないじゃない。	1
 d1:GAME1E.SZ:2124a	残念ねぇ…{4974}{2773}{2074}{6f6f}{2062}{6164}{2e00} / 占いにあんなこと書いてなければ、{4f4b}だったのにねー。	Such a shame. If my horoscope hadn't said that, it would've been OK.	2	残念ねぇ。占いにあんなこと書いてなければOKだったのにねー。	1
-d1:GAME1E.SZ:1f1ff	遠慮しとくわ。 / {446f}{6e27}{7420}{776f}{7272}{79d0}{0281}{0481}{0481}{2e81}{48d0}{0390}{7081}{2e81}{1381}{2890}{5881}{2b81}{1781}{2a81}{0481}{27d0}{0291}{ae81}{0481}{2781}{0d81}{26c0}{3f00}	I'll pass.||Don't worry. It's fine, don't mind me, go for a swim?	2	遠慮しておくわ。いいのよ、私のこと気にしないで泳いできて?	1
+d1:GAME1E.SZ:1f1ff	遠慮しとくわ。 / {446f}{6e27}{7420}{776f}{7272}{79d0}{0281}{0481}{0481}{2e81}{48d0}{0390}{7081}{2e81}{1381}{2890}{5881}{2b81}{1781}{2a81}{0481}{27d0}{0291}{ae81}{0481}{2781}{0d81}{26c0}{3f00}	I'll pass.||Don't worry. It's fine, don't mind me, go for a swim.	2	遠慮しておくわ。いいのよ、私のこと気にしないで泳いできて?	1
 d1:GAME1E.SZ:81ee	あ!…うふっ、{4e6f}{6e2c}{206e}{6f6e}{2c20}{6e6f}{6ec0}{2100} / あなたねー、ただで私のナイスバディを見ようったって、世の中そーんなに甘くはないわよ?	Oh! ...Hee-hee, non, non, non!||You know, if you think you can see my nice body for free, the world's not that easy!	2	…ふう。…あ!…ふふふ。Non, non, non! あなたね。ただで私のナイスバディを見ようったって、世の中そーんなに甘くはないわよ?	1
 d1:GAME1E.SZ:447e	そうね、こうしましょう? / ここのプール、向こうの端まで…100メートルくらいかな? / この間を、息継ぎなしで潜ったまま泳いでいけたら、水着に着替えてあげてもいいわ!	...Let's see. How about this. This pool, to the far end over there... about 100 meters, I'd say. If you can swim all that way underwater without coming up for air, I might change into a swimsuit!	2	…そうね。こうしましょう。ここのプール、向こうの端まで…100メートルくらいかな。 この間を、息継ぎなしで潜ったまま泳いでいけたら、水着に着替えてあげてもいいわ!	1
 d1:GAME1E.SZ:1ba4b	どう?これなら{b00b}面白い」でしょ?	How about it? This makes it "fun," right?	2	どう?これなら「面白い」でしょ?	1
@@ -3830,7 +3830,7 @@ d1:GAME1E.SZ:133b6	100メートル…あるのよ?	It's 100 meters, you know?	2	
 d1:GAME1E.SZ:252bb	だって前に体育の先生が、潜水で100メートルなんて絶対無理だって…。 / オホン!そこまで言うなら、やってもらおうじゃない?	But my P.E. teacher once said swimming 100 meters underwater is totally impossible... Ahem! If you insist, then let's see you do it!	2	だって前に体育の先生が潜水で100メートルなんて絶対無理だって…。 オホン!そこまで言うならやってもらおうじゃない?	1
 d1:GAME1E.SZ:23443	{4168}{61d5}{5d91}{2a91}{6c81}{2890}{7990}{7a81}{2a81}{0481}{2e81}{2dd0}{06d0}{0300} / じゃ、仕方ないわね。私もここで、見てるだけにするわ。	Aha... You've got less guts than I thought.||Well, can't be helped. I'll just watch from here too.	2	Aha, 意外と根性ないのね。じゃ、仕方ないわねー。私もここで見てるだけにするわ!	1
 d1:GAME1E.SZ:452b	それは…もう一度チャレンジするってことね?	So that means you'll try the challenge again?	2	それはもう一度チャレンジするっていうことね?	1
-d1:GAME1E.SZ:1b95d	ふふふ…。できるものならやってみなさーい?	Hehehe... Try it if you can?	2	ふふふ…。出来るものならやってみなさい?	1
+d1:GAME1E.SZ:1b95d	ふふふ…。できるものならやってみなさーい?	Hehehe... Try it if you can!	2	ふふふ…。出来るものならやってみなさい?	1
 d1:GAME1E.SZ:17996	そ、それはもう一度チャレンジするっていうこと?	S-so that means you'll try the challenge again?	2	そ、それはもう一度チャレンジするっていうこと?	1
 d1:GAME1E.SZ:153dd	さ、さっきはちょっといいところまで行ったわね…。 / ま、ほどほどにガンバってね?	Y-you got pretty far last time... Well, don't try too hard, okay?	2	さ、さっきはちょっといいところまで行ったわね…。ま、ほどほどに頑張ってね?	1
 d1:GAME1E.SZ:21280	だから、向こうの端までの100メートル! / 息継ぎなしで潜ったまま泳いでいけたら、考えてもいいって言ってるじゃない。	Like I said. 100 meters to the far end. I said I'd think about it if you can swim underwater the whole way without coming up for air.	2	だから。向こうの端までの100メートル。 息継ぎなしで潜ったまま泳いでいけたら、考えてもいいって言ってるじゃない。	1
@@ -3888,7 +3888,7 @@ d1:GAME1F.SZ:102f1	ねえ。せっかくここまで出来た、あなたの曲�
 d1:GAME1F.SZ:e218	そして、いつまでも今のままのあなたでいて。 / 曲を作っているときの魅力的なあなたのままで…。	And... always stay as you are now.||The attractive you, writing your songs...	2	（回想）そして、いつまでも今のままのあなたでいて。曲を作っているときの魅力的なあなたのままで…。	1
 d1:GAME1F.SZ:c409	ねえ。それじゃいつか…。5年後でも10年後でもいいからこの先作ってよ。曲も一緒に。	Hey. Then someday... in five years, ten years, whenever, write the rest. The music too.	2	（回想）ねえ。それじゃいつか…。5年後でも10年後でもいいからこの先作ってよ。曲も一緒に。	1
 d1:GAME20.SZ:1848a	私買ってくるわ。何がいい?	I'll go buy it. What do you want?	2	私買ってくるわ。何がいい?	1
-d1:GAME20.SZ:1589d	いいの、いいの。今日は私にごちそうさせて。 / 何にする?	It's fine, it's fine. Let me treat you today? What'll you have?	2	いいの、いいの。今日は私にご馳走させて?何にする?	1
+d1:GAME20.SZ:1589d	いいの、いいの。今日は私にごちそうさせて。 / 何にする?	It's fine, it's fine. Why don't you let me treat you today? What'll you have?	2	いいの、いいの。今日は私にご馳走させて?何にする?	1
 d1:GAME20.SZ:25638	そんなにお腹減ってたんだ?だったらビッグバーガーね。	You were that hungry? Then the Big Burger.	2	そんなにお腹減ってたんだ?だったらビッグバーガーね。	1
 d1:GAME20.SZ:23886	ならチーズバーガーよ。OK?	Then a cheeseburger. OK?	2	ならチーズバーガーよ。OK?	1
 d1:GAME20.SZ:2174b	じゃ、ちょっと行ってくるわね。	Okay, be right back.	2	じゃ、ちょっと行ってくるわね。	1
@@ -3898,7 +3898,7 @@ d1:GAME20.SZ:4fcf	ん…? / {5768}{6174}?何?	Hm? What is it?	2	ん?何?	1
 d1:GAME20.SZ:1c4f3	そう? / それじゃ、食べましょっか。私もうお腹ペコペコ。いただきまーす!	Okay? Then let's eat. I'm starving! Itadakimasu, let's eat!	2	そう?それじゃ、食べましょうか。私もうお腹ペコペコ!いただきまーす!	1
 d1:GAME20.SZ:137fe	うん!そうしましょう。{4c65}{7427}{7320}{676f}!	Yeah! Let's do that!	2	うん!そうしましょう!	1
 d1:GAME20.SZ:18442	けっこう、長くいるわね。そろそろ帰ろうか?	We've been here quite a while. Shall we head home?	2	けっこう、長くいるわね。そろそろ帰ろうか?	1
-d1:GAME20.SZ:15890	そろそろ帰りましょう?	Let's head home soon?	2	そろそろ帰りましょう?	1
+d1:GAME20.SZ:15890	そろそろ帰りましょう?	Shall we head home soon?	2	そろそろ帰りましょう?	1
 d1:GAME20.SZ:158c8	ふふ、ついこの前のことなのに、なんだか遠い昔のことみたいね。	Hehe, it was just the other day, but it feels like ages ago.	2	ふふ、ついこの前のことなのになんだか遠い昔のことみたいね。	1
 d1:GAME20.SZ:13849	そんなに私が気になるの?	Am I that interesting to you?	2	そんなに私が気になるの?	1
 d1:GAME20.SZ:25683	そうね… / あの夕陽見た後の定番コースね。	Yeah. It's my usual stop after watching that sunset.	2	そうね。あの夕陽見た後の定番コースね。	1
@@ -3926,7 +3926,7 @@ d1:GAME21.SZ:216db	有名な建築賞をとった事もある建物だそうで�
 d1:GAME21.SZ:1f627	スタジオ自体は地下にあるみたいですね。	It seems the studio itself is underground.	3	スタジオ自体は地下にあるみたいですね。	1
 d1:GAME21.SZ:13792	もう入るんですか?	Going in already?	3	もう入るんですか?	1
 d1:GAME21.SZ:255d2	それはそうですけど…。	That's true, but...	3	それはそうですけど…。	1
-d1:GAME21.SZ:23814	いえ…そうじゃなくて…。 / いえ…やっぱりいいです。入りましょう。	No... it's not that... No... never mind. Let's go in?	3	いえ…そうじゃなくて…。いえ…やっぱりいいです。入りましょう?	1
+d1:GAME21.SZ:23814	いえ…そうじゃなくて…。 / いえ…やっぱりいいです。入りましょう。	No... it's not that... No... never mind. Shall we go in?	3	いえ…そうじゃなくて…。いえ…やっぱりいいです。入りましょう?	1
 d1:GAME21.SZ:181ce	そうですね。中で待ってましょうか。	Okay. Let's wait inside.	3	そうですね。中で待ってましょうか。	1
 d1:GAME21.SZ:255a3	巧実先輩、遅いですね…。	Takumi-senpai is late, isn't he...	3	巧実先輩、遅いですよね…。	1
 d1:GAME21.SZ:237cf	やっぱり中に入って待ってましょうか?康司先輩が心配してるかもしれないし…。	Should we go in and wait after all? Koji-senpai might be worried...	3	やっぱり中に入って待ってましょうか?康司先輩が心配してるかもしれないし…。	1
@@ -3934,7 +3934,7 @@ d1:GAME21.SZ:216ad	巧実先輩、遅いですね…。先輩、中で待ちま�
 d1:GAME21.SZ:1f5f0	巧実先輩…遅いですね。	Takumi-senpai... is late.	3	巧実先輩…遅いですね。	1
 d1:GAME21.SZ:896b	巧実先輩…まだでしょうか。	I wonder if Takumi-senpai... is here yet.	3	巧実先輩…まだでしょうか。	1
 d1:GAME21.SZ:4d0b	先輩、そろそろ練習しませんか?	Senpai, shall we practice soon?	3	先輩、そろそろ練習しませんか?	1
-d1:GAME21.SZ:1c176	先輩、そろそろ練習しましょう?	Senpai, let's practice soon?	3	先輩、そろそろ練習しましょう?	1
+d1:GAME21.SZ:1c176	先輩、そろそろ練習しましょう?	Senpai, shall we practice soon?	3	先輩、そろそろ練習しましょう?	1
 d1:GAME21.SZ:152fd	あ、それじゃ気が散りますよね。私どこかに行ってましょうか?	Oh, then I'd be a distraction, wouldn't I. Should I go somewhere else?	3	あ、それじゃ気が散りますよね。私どこかに行ってましょうか?	1
 d1:GAME21.SZ:1322b	はい。それじゃ…。	Okay. Then...	3	はい。それじゃ…。	1
 d1:GAME21.SZ:250fc	それじゃ…いていいですか?	Then... can I stay?	3	それじゃ…いていいですか?	1
@@ -3992,8 +3992,8 @@ d1:GAME22.SZ:792f	巧実はまだかな。	Is Takumi here yet?	5	巧実はまだ
 d1:GAME22.SZ:3dcf	どうした?早く曲作り始めたらどうだ。	What's up? Why not start writing the song?	5	どうした?早く曲作り始めたらどうだ。	1
 d1:GAME22.SZ:1e36	まだ曲は作り始めないのか?	Not starting on the song yet?	5	まだ曲は作り始めないのか?	1
 d1:GAME22.SZ:f1c8	そろそろ帰らないか?	Want to head home?	5	そろそろ帰らないか?	1
-d1:GAME22.SZ:d2c1	そろそろ帰ろう。	Let's head home?	5	そろそろ帰ろう?	1
-d1:GAME22.SZ:11203	そろそろ練習しよう。	Let's practice?	5	そろそろ練習しよう?	1
+d1:GAME22.SZ:d2c1	そろそろ帰ろう。	Shall we head home?	5	そろそろ帰ろう?	1
+d1:GAME22.SZ:11203	そろそろ練習しよう。	Shall we practice?	5	そろそろ練習しよう?	1
 d1:GAME22.SZ:ec3b	そろそろ帰ろうぜ?	Let's head home, huh?	4	そろそろ帰ろうぜ?	1
 d1:GAME22.SZ:cd34	そうだな。それじゃ上のソファんトコ、行ってるぞ。	Sure. Then I'll be at the sofa upstairs.	4	そうだな。それじゃ上のソファのトコ、行ってるぞ。	1
 d1:GAME22.SZ:1ecde	これで…完成と。 / 後は巧実が来るのを待つだけだな。	And that's... done. Now we just wait for Takumi to show up.	5	これで…完成と。後は巧実が来るのを待つだけだな。	1
@@ -4311,20 +4311,20 @@ d1:GAME31.SZ:113d3	えーと…どちら様でしたでしょうか?	Um... who m
 d1:GAME31.SZ:f3b3	ああ、思い出しました。今日は何かご用ですか?	Oh, now I remember. Is there something I can do for you today?	11	ああ、思い出しました。今日は何か御用ですか?	1
 d1:GAME31.SZ:d44f	そうなのですか。それはそれは。	Is that so. Well, well.	11	そうなのですか。それはそれは。	1
 d1:GAME31.SZ:b677	本日は、お天気が良くて、気持ちが良かったですね。	The weather was lovely today, and it felt so pleasant.	11	本日は、お天気が良くて、気持ちが良かったですねぇ。	1
-d1:GAME31.SZ:1b774	明日も晴れるとよろしいですね。	I do hope it's sunny tomorrow as well.	11	明日も晴れるとよろしいですねぇ。	1
+d1:GAME31.SZ:1b774	明日も晴れるとよろしいですね。	I do hope it is sunny tomorrow as well.	11	明日も晴れるとよろしいですねぇ。	1
 d1:GAME31.SZ:17f	今まで編み物を手伝っていただいて、ありがとうございました。	Thank you for helping me with the knitting all this time.	11	今まで編み物を手伝っていただいてありがとうございました。	1
 d1:GAME31.SZ:17740	まあ。本日は編み物を手伝っていただいて、まことにありがとうございました。	Oh my, thank you so very much for helping me with the knitting today.	11	まあ、本日は編み物を手伝っていただいて、まことにありがとうございました。	1
 d1:GAME31.SZ:7f3f	また、お暇がありましたら、手伝っていただけますでしょうか?	When you have time again, might you help me once more?	11	また、お暇がありましたら手伝っていただけますでしょうか?	1
-d1:GAME31.SZ:418e	おかげさまで、随分とはかどりました。	Thanks to you, it's gone much more quickly.	11	お陰様で随分と、はかどりました。	1
-d1:GAME31.SZ:20bd	もうすぐ、バザーに出す本数が編み上がりそうです。	I'm nearly done knitting the number needed for the bazaar.	11	もうすぐ、バザーに出す本数が編み上がりそうです。	1
+d1:GAME31.SZ:418e	おかげさまで、随分とはかどりました。	Thanks to you, it has gone much more quickly.	11	お陰様で随分と、はかどりました。	1
+d1:GAME31.SZ:20bd	もうすぐ、バザーに出す本数が編み上がりそうです。	I am nearly done knitting the number needed for the bazaar.	11	もうすぐ、バザーに出す本数が編み上がりそうです。	1
 d1:GAME31.SZ:f3ec	本日は、楽しかったですね。	Today was such fun.	11	本日は楽しかったですねぇ。	1
 d1:GAME31.SZ:b61d	この度は、いろいろとありがとうございました。	Thank you for everything this time.	11	この度は、色々とありがとうございました。	1
 d1:GAME31.SZ:d47d	ですけど、秋穂さんが悲しそうな顔をしていたのが、気になります…。	However, I am concerned that Akiho-san looked so sad...	11	ですけど、秋穂さんが悲しそうな顔をしていたのが気になるのですが…。	1
-d1:GAME31.SZ:b6a6	私の優しさ…ですか…? / よくわかりませんね。	My kindness...? I don't quite understand.	11	私の優しさ…ですか…?よく分かりませんねぇ。	1
+d1:GAME31.SZ:b6a6	私の優しさ…ですか…? / よくわかりませんね。	My kindness...? I do not quite understand.	11	私の優しさ…ですか…?よく分かりませんねぇ。	1
 d1:GAME31.SZ:4102	まだ、台本を覚えていないのですけど、この前のようなものでよろしいのでしょうか?	I have not memorized the script yet. Would it be all right to do it like last time?	11	まだ、台本を覚えていないのですけど、この前のような感じでよろしいのでしょうか?	1
 d1:GAME31.SZ:2060	そうですか。安心いたしました。	Is that so? What a relief.	11	そうですか、安心いたしました。	1
 d1:GAME31.SZ:9b	はあ、そのようですねぇ。	Well, so it would seem.	11	はあ、そのようですねぇ。	1
-d1:GAME31.SZ:d410	早速、明日にでも毛糸を選びに行こうと思っているんですよ。	I'm thinking of going to choose the yarn first thing tomorrow.	11	早速、明日にでも毛糸を選びに行こうと思っているんですよ。	1
+d1:GAME31.SZ:d410	早速、明日にでも毛糸を選びに行こうと思っているんですよ。	I am thinking of going to choose the yarn first thing tomorrow.	11	早速、明日にでも毛糸を選びに行こうと思っているんですよ。	1
 d1:GAME31.SZ:b63a	何かお好みの色がございましたら、おっしゃってください。	If you have a color you prefer, please do tell me.	11	何かお好みの色がございましたら、おっしゃってください。	1
 d1:GAME31.SZ:1b750	ああ、そうでしたね。	Oh, so it is.	11	ああ、そうでしたね。	1
 d1:GAME31.SZ:207b	{b00b}彩」さんの方はいかがですか?	How are things with Irodori?	11	「彩」さんの方はいかがですか?	1
@@ -4338,7 +4338,7 @@ d1:GAME31.SZ:40e8	まあ、もうこのようなお時間ですよ。	Oh my, loo
 d1:GAME31.SZ:203b	あら、随分と長い間、お話ししていたのですねぇ。	Oh, we've been talking for quite some time.	11	あら、随分と長い間、お話ししていたのですねぇ。	1
 d1:GAME31.SZ:78	お暇でしたら、また、編み物をしにいらしてくださいね。	If you have time, please do come knit again.	11	お暇でしたら、また、編み物をしにいらしてくださいね。	1
 d1:GAME31.SZ:176f5	はあ。今、お父様の会社の方々に手伝っていただいているのです。	Well... right now, people from Father's company are helping me.	11	はあ…、今、お父様の会社の方々に手伝っていただいているのです。	1
-d1:GAME31.SZ:7f0c	お気になさらないでください。今晩中にマフラーが500本程出来上がるそうですから。	Please don't worry about it. I'm told about 500 scarves will be finished by tonight.	11	お気になさらないでください。今晩中にマフラーが500本程出来上がるそうですから。	1
+d1:GAME31.SZ:7f0c	お気になさらないでください。今晩中にマフラーが500本程出来上がるそうですから。	Please do not worry about it. I am told about 500 scarves will be finished by tonight.	11	お気になさらないでください。今晩中にマフラーが500本程出来上がるそうですから。	1
 d1:GAME32.SZ:254ae	えっ…わ、私に何か用?	Huh, wh-what do you want with me?	2	えっ、わ、私に何か用?	1
 d1:GAME32.SZ:21555	ハーイ、片桐です。ただいま留守にしております。発信音の後にお名前とメッセージをお願いします。	Hello, this is the Katagiri residence. We're not home right now. Please leave your name and a message after the tone.	2	はい、片桐です。ただいま留守にしております。発信音の後にお名前とメッセージをお願いします。	1,2
 d1:GAME32.SZ:17efa	ハーイ、片桐です。	Hi, Katagiri residence.	2	ハイ、片桐です。	1
@@ -5097,7 +5097,7 @@ d2:GAME2.DPK:GAME1B.SZ:14f32	どこどこ? / あ、本当!うーん、ここが�
 d2:GAME2.DPK:GAME1B.SZ:12be9	どこどこ? / {4f68}!{596f}{7520}{7269}{6768}{74c0}{2190}{a290}{1581}{2dd0}{0300}	Where, where?||Oh! You're right! That's it.	2	どこどこ?…Oh! You right! 正解ね。	2
 d2:GAME2.DPK:GAME1B.SZ:12ba6	そこも同じよ…? / あー、ダメだわ。私、もうギブアップ!	That part's the same too...?||Ahh, I can't. I give up!	2	…そこも同じよ…。あーあ。ダメだわ。私もうギブアップ!	2
 d2:GAME2.DPK:GAME1B.SZ:24566	あなたも同じ絵のところばっかり選んでるじゃない。	You keep picking the same spots too!	2	あなたも同じ絵のところ場所ばっかり選んでるじゃない。	2
-d2:GAME2.DPK:GAME1B.SZ:225bf	ふう、{4927}{6d20}{6c69}{7474}{6c65}{2074}{6972}{6564}、ちょっと目が疲れたわ。一度休憩しましょ?	Phew, I'm a little tired, my eyes are worn out. Let's take a break?	2	ふう。ちょっと目が疲れたわ。一度休憩しましょう。	2
+d2:GAME2.DPK:GAME1B.SZ:225bf	ふう、{4927}{6d20}{6c69}{7474}{6c65}{2074}{6972}{6564}、ちょっと目が疲れたわ。一度休憩しましょ?	Phew, I'm a little tired, my eyes are worn out. Why don't we take a break?	2	ふう。ちょっと目が疲れたわ。一度休憩しましょう。	2
 d2:GAME2.DPK:GAME1B.SZ:1e9bb	{416c}{6c20}{7269}{6768}{74c0}{2181}{1d81}{0681}{1781}{3e81}{17c1}{47d0}{0300}	All right! Let's do that.	2	All right! そうしましょう。	2
 d2:GAME2.DPK:GAME1B.SZ:2458a	どこどこ? / あ、本当!すごいわねー、全部見つけたじゃない!	Where, where?||Oh, true! Amazing, you found them all!	2	どこどこ?…あ!本当!すごいわねー。全部見つけたじゃない!	2
 d2:GAME2.DPK:GAME1B.SZ:225f4	私も探してたのよー? / うーん、もうちょっと時間があったら私の方が先に見つけてたのにー!	I was looking too, you know?||Ugh, with a bit more time I'd have found it first!	2	私も探してたのよ?…うーん。もうちょっと時間があったら私の方が先に見つけてたのに…。	2
@@ -5147,12 +5147,12 @@ d2:GAME2.DPK:GAME1C.SZ:24f37	コーヒーください!	A coffee, please!	2	コ�
 d2:GAME2.DPK:GAME1C.SZ:20fec	あ、もう一つチョコレートパフェください!	Oh, one more chocolate parfait, please!	2	あ、もう一つチョコレートパフェください!	2
 d2:GAME2.DPK:GAME1C.SZ:2307d	店長スペシャルください!	The Manager's Special, please!	2	店長スペシャルください!	2
 d2:GAME2.DPK:GAME1C.SZ:159a6	え?まだ何も頼んでないわよ…。 / もしかしてこういうところ苦手だったの?	Huh? We haven't even ordered yet...||Are you not comfortable in places like this?	2	え?まだ何も頼んでないわよ…。もしかしてこういうところ苦手だったの?	2
-d2:GAME2.DPK:GAME1C.SZ:136b5	そっか…。{536f}{7272}{79d0}{0282}{1482}{4182}{5381}{2dd0}{0300} / じゃ、出ましょう?	I see... Sorry, gomen.||Let's go, then?	2	そっか…。Sorry、ゴメンね。じゃあ、出ましょう?	2
+d2:GAME2.DPK:GAME1C.SZ:136b5	そっか…。{536f}{7272}{79d0}{0282}{1482}{4182}{5381}{2dd0}{0300} / じゃ、出ましょう?	I see... Sorry, gomen.||Shall we go, then?	2	そっか…。Sorry、ゴメンね。じゃあ、出ましょう?	2
 d2:GAME2.DPK:GAME1C.SZ:24e66	そうだったんだ。じゃあ、出ましょう。	Oh, I see. Then let's go.	2	そうだったんだ。じゃあ、出ましょう?	2
 d2:GAME2.DPK:GAME1C.SZ:22f74	そう?落ちつかないの?	Really? You can't relax?	2	そう?落ちつかないの?	2
-d2:GAME2.DPK:GAME1C.SZ:20ef0	まだ頼んだものが来てないわよ。もう少しいましょう?	Our order hasn't come yet. Let's stay a bit longer?	2	まだ頼んだものが来てないわよ。もう少しいましょう?	2
+d2:GAME2.DPK:GAME1C.SZ:20ef0	まだ頼んだものが来てないわよ。もう少しいましょう?	Our order hasn't come yet. Why don't we stay a bit longer?	2	まだ頼んだものが来てないわよ。もう少しいましょう?	2
 d2:GAME2.DPK:GAME1C.SZ:1f123	まだ頼んだものが来てないわよ。	Our order hasn't come yet.	2	まだ頼んだものが来てないわよ。	2
-d2:GAME2.DPK:GAME1C.SZ:9116	そうね、たくさん{5461}{6c6b}もできたし楽しかったわ。 / さ、行きましょう?	Yeah, we got to talk a lot, it was fun.||Come on, let's go?	2	そうね、たくさんTalkもできたし楽しかったわ。さ、行きましょう?	2
+d2:GAME2.DPK:GAME1C.SZ:9116	そうね、たくさん{5461}{6c6b}もできたし楽しかったわ。 / さ、行きましょう?	Yeah, we got to talk a lot, it was fun.||Come on, shall we go?	2	そうね、たくさんTalkもできたし楽しかったわ。さ、行きましょう?	2
 d2:GAME2.DPK:GAME1C.SZ:585c	そうね、行きましょっか。	Sure, let's go.	2	そうね、行きましょうか?	2
 d2:GAME2.DPK:GAME1C.SZ:210cc	りょーかい。	Roger.	2	了解。	2
 d2:GAME2.DPK:GAME1C.SZ:59b2	それなら私の少しあげるわよ。他のにすれば?	Then I'll give you some of mine. Why not order something else?	2	それなら私の少しあげるわよ。他のにすれば?	2
