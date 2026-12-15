@@ -229,7 +229,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 228	この度は、色々とありがとうございました。	Thank you for everything this time.	11	dialogue		3	GAME00.SZ#271
 229	え…、ああ、編み物のこと?	Huh... oh, you mean the knitting?	1	dialogue		2	GAME00.SZ#272
 230	俺が編んだ量なんて、大したことないよ。	I hardly knitted anything.	1	dialogue		2	GAME00.SZ#273
-231	私、いつもボーっとしているものですから、一緒に編んでくださる方がいなかったら、きっと編むのを忘れていたと思うのです。	I'm always so absent-minded, so if no one had knitted with me, I'm sure I would have forgotten to knit at all.	11	dialogue		2	GAME00.SZ#274
+231	私、いつもボーっとしているものですから、一緒に編んでくださる方がいなかったら、きっと編むのを忘れていたと思うのです。	I am always so absent-minded, so if no one had knitted with me, I am sure I would have forgotten to knit at all.	11	dialogue		2	GAME00.SZ#274
 232	ま、まさか…。	N-no way...	1	dialogue		3	GAME00.SZ#275
 233	お陰様で、安心して文化祭を迎えることができます。	Thanks to you, I can face the festival without worry.	11	dialogue		2	GAME00.SZ#276
 234	ははは…。	Ha-ha-ha...	1	dialogue		8	GAME00.SZ#277
@@ -239,7 +239,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 238	び、ビル…。古式さん、本当にお礼なんていらないから…。	A b-building... Koshiki-san, really, I don't need any thanks...	1	dialogue		2	GAME00.SZ#281
 239	いいえ、そういうわけには参りません。	No, I couldn't possibly do that.	11	dialogue		2	GAME00.SZ#282
 240	でも、ビルなんてもらうわけにいかないし…。困ったな…。	But I can't accept a building... What do I do...	1	dialogue		2	GAME00.SZ#283
-241	お父様の申し出が気に入っていただけないのでは、困ってしまいましたね…。	Oh dear, if Father's offer does not please you, I'm at a loss...	11	dialogue		2	GAME00.SZ#284
+241	お父様の申し出が気に入っていただけないのでは、困ってしまいましたね…。	Oh dear, if Father's offer does not please you, I am at a loss...	11	dialogue		2	GAME00.SZ#284
 242	うーん…。	Hmm...	1,2	dialogue		13	GAME00.SZ#285
 243	そうだ…。	I know...	1	dialogue		2	GAME00.SZ#286
 244	古式さん。もしよかったら、俺のために1本マフラー編んでくれるとうれしいんだけど。	Koshiki-san. If you don't mind, I'd be really happy if you knitted me a scarf.	1	dialogue		2	GAME00.SZ#287
@@ -411,7 +411,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 410	サブプログラム7	Subprogram 7		fixed	16	1	GAME00.SZ#494
 411	サブプログラム8	Subprogram 8		fixed	16	1	GAME00.SZ#496
 412	オホン。	Ahem.	2	dialogue		2	GAME00.SZ#498
-413	♪日曜 昼さがり ありふれた風と 意味もなく歩く街角 キミを見つけた…。	~Sunday afternoon, the usual breeze, wandering the streets for no reason, I found you...	2	dialogue		2	GAME00.SZ#499
+413	♪日曜 昼さがり ありふれた風と 意味もなく歩く街角 キミを見つけた…。	~Sunday afternoon, a common breeze, wandering the streets for no reason, I found you...	2	dialogue		2	GAME00.SZ#499
 414	ほら!ちゃんと伴奏してよ!	Come on! Play along!	2	dialogue		2	GAME00.SZ#500
 415	はは…。ああ。	Ha-ha... Okay.	1	dialogue		2	GAME00.SZ#501
 416	一回聞いただけで…。すごい、すごい!	After hearing it just once... Amazing, amazing!	1	dialogue		1	GAME00.SZ#502
@@ -771,7 +771,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 770	ああ…。なんだ?いきなり。	Uh, sure... What's this all of a sudden?	1	dialogue		1	GAME01.SZ#138
 771	お前のバンドコンテストには、俺達の未来がかかってるんだからな!	Our future is riding on your band contest!	6	dialogue		1	GAME01.SZ#139
 772	はあ?	Huh?	1,4	dialogue		16	GAME01.SZ#140
-773	実はサッカー部のな…。	See, the soccer club...	6	dialogue		1	GAME01.SZ#141
+773	実はサッカー部のな…。	See, the soccer team...	6	dialogue		1	GAME01.SZ#141
 774	…ま、いいや。後の事はバンドコンテストで優勝したら、教えてやるよ。	...Eh, never mind. I'll tell you the rest once you win the band contest.	6	dialogue		1	GAME01.SZ#142
 775	なんだそれ?	What's that supposed to mean?	1	dialogue		2	GAME01.SZ#143
 776	…おっと!もうこんな時間だ。それじゃ、またな。	...Whoa! Look at the time. Catch you later.	6	dialogue		1	GAME01.SZ#144
@@ -1296,12 +1296,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1295	みんなとっても張り切ってるわよ。	Everyone's really fired up.	8	dialogue		2	GAME01.SZ#704
 1296	自分たちの力で不良の人たちを追い払ったでしょ。あれでみんな自信がついたみたい。	We drove those punks off on our own, right? That seems to have given everyone confidence.	8	dialogue		2	GAME01.SZ#705
 1297	学校について	School		fixed	12	26	GAME01.SZ#706
-1298	体育祭について	Sports day		fixed	14	19	GAME01.SZ#707
-1299	今年の体育祭は楽しかったな。	This year's sports festival was fun.	1	dialogue		2	GAME01.SZ#708
+1298	体育祭について	Sports Day		fixed	14	19	GAME01.SZ#707
+1299	今年の体育祭は楽しかったな。	This year's Sports Day was fun.	1	dialogue		2	GAME01.SZ#708
 1300	すごく盛り上がったよね。	It was so exciting, wasn't it?	8	dialogue		2	GAME01.SZ#709
 1301	詩織は運動神経がいいから、大活躍だったね。	You're so athletic, Shiori. You were a star out there.	1	dialogue		2	GAME01.SZ#710
 1302	え、そうだったかな?	Huh, was I?	8	dialogue		2	GAME01.SZ#711
-1303	今年の体育祭は盛り上がったな。	This year's sports festival was a blast.	1	dialogue		2	GAME01.SZ#712
+1303	今年の体育祭は盛り上がったな。	This year's Sports Day was a blast.	1	dialogue		2	GAME01.SZ#712
 1304	文化祭も負けないように頑張らないと…。	We have to make the school festival just as good...	8	dialogue		2	GAME01.SZ#713
 1305	修学旅行について	The school trip		fixed	16	25	GAME01.SZ#714
 1306	修学旅行は楽しかったね。	The school trip was fun.	1	dialogue		2	GAME01.SZ#715
@@ -1311,7 +1311,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1310	うーん、京都の寺巡りかな。	Hmm, touring the temples in Kyoto, I guess.	1	dialogue		2	GAME01.SZ#719
 1311	日本文化の建造物を見るのって、心が安らぐのよね。	Looking at traditional Japanese buildings is so soothing.	8	dialogue		2	GAME01.SZ#720
 1312	うーん、首里城跡かな。	Hmm, the ruins of Shuri Castle, I guess.	1	dialogue		2	GAME01.SZ#721
-1313	日本と中国の文化が一つになって、素敵な調和を産み出してたわね。	Japanese and Chinese culture came together there in such a beautiful harmony.	8	dialogue		2	GAME01.SZ#722
+1313	日本と中国の文化が一つになって、素敵な調和を産み出してたわね。	Japanese and Chinese culture came together there in such beautiful harmony.	8	dialogue		2	GAME01.SZ#722
 1314	うーん、札幌の時計塔かな	The Sapporo clock tower		fixed	24	2	GAME01.SZ#723
 1315	うーん、京都の寺巡りかな	Temples in Kyoto		fixed	24	2	GAME01.SZ#724
 1316	うーん、沖縄の首里城跡かな	Shuri Castle in Okinawa		fixed	26	2	GAME01.SZ#725
@@ -1706,8 +1706,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1705	私は一回だけと…	I said just once...	10	dialogue		2	GAME01.SZ#1115
 1706	まずそうさの説明よ	First, the controls.	10	dialogue		2	GAME01.SZ#1116
 1707	あなたの操作する機体、世界征服ロボプロトタイプには基本的に二つの兵装が用意されているわ。	Your unit, the World Conquest Robo Prototype, is basically equipped with two weapons.	10	dialogue		2	GAME01.SZ#1117
-1708	一つは左腕から繰り出される左パンチ。攻撃と同時に左腕がプラスの電荷を帯びるわ。	The first is the left punch, delivered by the left arm. When it strikes, the left arm takes on a positive charge.	10	dialogue		2	GAME01.SZ#1118
-1709	そしてもう一つはマイナスの電荷を帯びた右パンチ	The second is the right punch, which carries a negative charge.	10	dialogue		2	GAME01.SZ#1119
+1708	一つは左腕から繰り出される左パンチ。攻撃と同時に左腕がプラスの電荷を帯びるわ。	The first is the Left Punch, delivered by the left arm. When it strikes, the left arm takes on a positive charge.	10	dialogue		2	GAME01.SZ#1118
+1709	そしてもう一つはマイナスの電荷を帯びた右パンチ	The second is the Right Punch, which carries a negative charge.	10	dialogue		2	GAME01.SZ#1119
 1710	いい?このプラスとマイナスが重要なのよ	Listen carefully. The positive and negative are what matter.	10	dialogue		2	GAME01.SZ#1120
 1711	敵にもプラスの電荷を帯びた敵と	Some enemies carry a positive charge,	10	dialogue		2	GAME01.SZ#1121
 1712	マイナスの電荷を帯びた敵が存在して	and some enemies carry a negative charge.	10	dialogue		2	GAME01.SZ#1122
@@ -1737,7 +1737,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1736	まあ、そんなものでしょうね。私の戦闘員になるにはまだまだね。	Well, that's about what I expected. You have a long way to go before you can be one of my operatives.	10	dialogue		1	GAME01.SZ#1146
 1737	こういうゲームは苦手なんだよ。	I'm bad at games like this.	1	dialogue		1	GAME01.SZ#1147
 1738	このゲーム、前のより随分いいよ。	This game is way better than the last one.	1	dialogue		1	GAME01.SZ#1148
-1739	ゲームじゃないって言ってるでしょ!戦闘能力判定システムよ!	I told you it's not a game! It's a combat ability assessment system!	10	dialogue		2	GAME01.SZ#1149
+1739	ゲームじゃないって言ってるでしょ!戦闘能力判定システムよ!	I told you it's not a game! It's a combat power assessment system!	10	dialogue		2	GAME01.SZ#1149
 1740	ああ、ごめんごめん。	Oh, sorry, sorry.	1	dialogue		2	GAME01.SZ#1150
 1741	とにかく、文化祭当日はこのシステムで、かなりの人間の能力を試すことができるわね。	Anyway, on the day of the festival, I'll be able to test a great many people with this system.	10	dialogue		1	GAME01.SZ#1151
 1742	将来私の下僕となるべき、才能ある戦闘員を見いだせるわ。ふふふ、楽しみね。	I'll find talented operatives who will one day become my servants. Heh-heh, I can't wait.	10	dialogue		1	GAME01.SZ#1152
@@ -1840,7 +1840,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1839	うーん、しかし古式さん、ボケに対してボケで返す高等テクニックよく知ってたね?	Hmm, but Koshiki-san, how'd you know the advanced technique of answering a gag with another gag?	6	dialogue		1	GAME01.SZ#1253
 1840	高等…なんのことでしょう?	Advanced...? Whatever do you mean?	11	dialogue		1	GAME01.SZ#1254
 1841	ゆかりがそんな技知ってるわけないじゃん。だいたいネタもちゃんと覚えてなかったんだから。	There's no way Yukari knows a trick like that. She didn't even memorize the routine.	12	dialogue		1	GAME01.SZ#1255
-1842	申し訳ございません…。私も頑張ってはみたのですが…。	I'm terribly sorry... I did try my best...	11	dialogue		1	GAME01.SZ#1256
+1842	申し訳ございません…。私も頑張ってはみたのですが…。	I am terribly sorry... I did try my best...	11	dialogue		1	GAME01.SZ#1256
 1843	じゃあ、さっきの漫才は…?	Then that routine just now was...?	1	dialogue		1	GAME01.SZ#1257
 1844	全部アドリブ。っていうか、ゆかりの天然ボケのオンパレード。	All improv. Or rather, a parade of Yukari being Yukari.	12	dialogue		1	GAME01.SZ#1258
 1845	朝日奈さんが、普通にお話をしていればいいとおっしゃって下さったものですから。	Asahina-san told me I should simply talk normally.	11	dialogue		1	GAME01.SZ#1259
@@ -1875,7 +1875,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1874	ごめん…。	Sorry...	1	dialogue		2	GAME01.SZ#1289
 1875	ううん、仕方が無いよ。私が悪いんだし。	No, it can't be helped. It's my own fault.	12	dialogue		1	GAME01.SZ#1290
 1876	それにゆかりったら、全然台本覚えてなかったんだって。出場してもどーせダメだったって。	Besides, Yukari didn't memorize the script at all. Even if we went on, we'd have flopped anyway.	12	dialogue		1	GAME01.SZ#1292
-1877	申し訳ございません。私も頑張ってはみたのですが…。	I'm terribly sorry. I did try my best...	11	dialogue		1	GAME01.SZ#1293
+1877	申し訳ございません。私も頑張ってはみたのですが…。	I am terribly sorry. I did try my best...	11	dialogue		1	GAME01.SZ#1293
 1878	そうだったんだ…。	I see...	1	dialogue		1	GAME01.SZ#1294
 1879	ははは、じゃあ、恥かかずに済んだってことだな。良かったじゃないか。	Ha-ha-ha, so you got out of embarrassing yourselves. Good for you.	6	dialogue		1	GAME01.SZ#1295
 1880	好雄!	Yoshio!	1	dialogue		1	GAME01.SZ#1296
@@ -1919,7 +1919,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1918	はあ、勝負…ですか?	Oh... A showdown, you say?	11	dialogue		1	GAME01.SZ#1336
 1919	どちらが速くマフラーを編むことができるか勝負です!	Whoever knits a scarf the fastest wins!	13	dialogue		1	GAME01.SZ#1337
 1920	あのー、俺は?	Um, what about me?	1	dialogue		1	GAME01.SZ#1338
-1921	よろしかったら、ご一緒にいかがですか?	If you'd like, why don't you join us?	11	dialogue		1	GAME01.SZ#1339
+1921	よろしかったら、ご一緒にいかがですか?	If you would like, why do you not join us?	11	dialogue		1	GAME01.SZ#1339
 1922	もう!調子狂っちゃうな。	Geez! She throws me off every time.	13	dialogue		1	GAME01.SZ#1340
 1923	…それじゃあ、先輩も一応テニス部の代表として参加して下さい。	...Fine, senpai, you can take part too, as the tennis club's representative.	13	dialogue		1	GAME01.SZ#1341
 1924	どうあっても。先輩と私は戦わなければならない運命みたいですね!	No matter what, it looks like you and I are destined to fight, senpai!	13	dialogue		1	GAME01.SZ#1342
@@ -1928,7 +1928,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1927	不覚です…。まさか先輩に負けるなんて…。	I can't believe it... Losing to you, senpai...	13	dialogue		1	GAME01.SZ#1345
 1928	やったー!私の勝ちですね!	Yay! I win!	13	dialogue		1	GAME01.SZ#1346
 1929	古式さんはどう?	How about you, Koshiki-san?	1	dialogue		1	GAME01.SZ#1347
-1930	やっと出来上がりました。	I've finally finished.	11	dialogue		1	GAME01.SZ#1348
+1930	やっと出来上がりました。	I have finally finished.	11	dialogue		1	GAME01.SZ#1348
 1931	な、何するんですか…?	Wh-what are you doing...?	13	dialogue		1	GAME01.SZ#1349
 1932	まあ、大変良く似合いますねぇ。	Oh my, it looks lovely on you.	11	dialogue		1	GAME01.SZ#1350
 1933	何で柄なんか編んでるんですか?速く編む競争なのに!	Why did you knit a pattern? It was a race to knit fast!	13	dialogue		1	GAME01.SZ#1351
@@ -1939,7 +1939,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1938	みのりちゃん…。	Minori-chan...	1	dialogue		4	GAME01.SZ#1356
 1939	私のマフラーがお気に召さなかったのでしょうか?	Did she not care for my scarf?	11	dialogue		1	GAME01.SZ#1357
 1940	いや、すごく気に入ったんだと思うよ。	No, I think she really liked it.	1	dialogue		1	GAME01.SZ#1358
-1941	そうでしょうか?それならよろしいのですが。	Do you think so? Then I'm glad.	11	dialogue		1	GAME01.SZ#1359
+1941	そうでしょうか?それならよろしいのですが。	Do you think so? Then I am glad.	11	dialogue		1	GAME01.SZ#1359
 1942	けれども、私より早く編み上げたのに、秋穂さんが「負け」だとおっしゃっていたのは、なぜなのでしょうね…?	But I wonder why Akiho-san said she "lost," when she finished knitting before me...?	11	dialogue		1	GAME01.SZ#1360
 1943	ははは、誰も古式さんには勝てないよ。	Ha-ha-ha, nobody can beat you, Koshiki-san.	1	dialogue		1	GAME01.SZ#1361
 1944	はあ…、何のことでしょう?	Oh... Whatever do you mean?	11	dialogue		1	GAME01.SZ#1362
@@ -2916,7 +2916,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 2915	ほんのちょっと一緒にいただけなのに…。	Even though I was only with them for a little while...	9	dialogue		2	GAME03.SZ#789
 2916	演劇部員のみんなは、本当に気持ちのいい仲間だったみたいだね。	The drama club members seem like a really great bunch.	1	dialogue		2	GAME03.SZ#790
 2917	感謝の気持ちでいっぱいです。	I'm so grateful to them.	9	dialogue		2	GAME03.SZ#791
-2918	今年の体育祭は楽しかったね。	This year's sports festival was fun.	1	dialogue		2	GAME03.SZ#794
+2918	今年の体育祭は楽しかったね。	This year's Sports Day was fun.	1	dialogue		2	GAME03.SZ#794
 2919	ええ…、でも今年は競技に参加できなかったんです。	Yes... But I couldn't take part in any events this year.	9	dialogue		2	GAME03.SZ#795
 2920	え?どうして?	Huh? Why?	1	dialogue		3	GAME03.SZ#796
 2921	二人三脚に出る予定だったんですけど、相手の方が休んでしまって…。	I was supposed to do the three-legged race, but my partner was absent...	9	dialogue		2	GAME03.SZ#797
@@ -3198,7 +3198,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 3197	朝日奈さんが帰っちゃったんじゃ朝日奈さんの教室に行ってもしょうがないな。	No point going to Asahina-san's classroom if she's gone home.	1	dialogue		2	GAME04.SZ#246
 3198	朝日奈の教室に入る	Enter Yuko's class		fixed	18	2	GAME04.SZ#247
 3199	やあ、古式さん。これからクラブ?	Hi, Koshiki-san. Off to your club?	1	dialogue		1	GAME04.SZ#300
-3200	はい、そうですよ。	Yes, that's right.	11	dialogue		2	GAME04.SZ#301
+3200	はい、そうですよ。	Yes, that is right.	11	dialogue		2	GAME04.SZ#301
 3201	何か運動部にご用なのですか?偶然ですねぇ。では一緒にまいりましょう。	Do you have business with the sports clubs? What a coincidence. Then let us go together.	11	dialogue		1	GAME04.SZ#303
 3202	（古式さんに会いに行こうと思ってたんだけど…ま、いいか）	(I was actually going to see Koshiki-san... Oh well.)	1	dialogue		1	GAME04.SZ#304
 3203	失礼いたします。	Excuse me.	11	dialogue		3	GAME04.SZ#308
@@ -3962,7 +3962,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 3961	伊集院の秘密教えてよ。	Tell me Ijuin's secret.	1	dialogue		1	GAME05.SZ#788
 3962	お身体に障りますよ。	It would be bad for your health.	11	dialogue		1	GAME05.SZ#789
 3963	申し訳ございませんが、お答えいたしかねます。	I am terribly sorry, but I cannot answer that.	11	dialogue		1	GAME05.SZ#790
-3964	体育祭は楽しかったね。	Sports day was fun.	1	dialogue		1	GAME05.SZ#793
+3964	体育祭は楽しかったね。	Sports Day was fun.	1	dialogue		1	GAME05.SZ#793
 3965	はい、楽しかったですね。	Yes, it was fun.	11	dialogue		1	GAME05.SZ#794
 3966	古式さんは何の種目に出たの?	What event were you in, Koshiki-san?	1	dialogue		1	GAME05.SZ#795
 3967	私は借り物競走に参加いたしましたよ。	I took part in the borrowing race.	11	dialogue		1	GAME05.SZ#796
@@ -4371,7 +4371,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 4370	クリスマスライブについて	About the Christmas show		fixed	24	6	GAME06.SZ#319
 4371	鈴音ちゃんはクリスマスライブのこと聞いてる?	Suzune-chan, have you heard about the Christmas show?	1	dialogue		6	GAME06.SZ#320
 4372	私たちも参加できるんですよね。私、すごく楽しみにしてるんです。	We get to take part too, right? I'm really looking forward to it.	3	dialogue		6	GAME06.SZ#321
-4373	ライブハウス『ゼロ』のクリスマスライブってね、このへんの人気のあるバンドを集めてやるライブで…	The Christmas show at the club Zero brings together all the popular bands around here...	1	dialogue		6	GAME06.SZ#322
+4373	ライブハウス『ゼロ』のクリスマスライブってね、このへんの人気のあるバンドを集めてやるライブで…	The Christmas show at Club Zero brings together all the popular bands around here...	1	dialogue		6	GAME06.SZ#322
 4374	このライブで演奏させてもらえるバンドっていうのは実力を認められてるってことなんだよ。	Getting to play at that show means people recognize your talent.	1	dialogue		6	GAME06.SZ#323
 4375	それに参加できるってことは、先輩の曲が認められてる証拠ですよ。	Being able to take part proves your songs are recognized, senpai.	3	dialogue		6	GAME06.SZ#324
 4376	巧実の人気とテクニックが点数稼いでる気もするけど…。	I kind of feel like Takumi's popularity and technique earned us the points...	1	dialogue		6	GAME06.SZ#325
@@ -4380,7 +4380,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 4379	去年のライブはどんな感じだったんですか?	What was last year's show like?	3	dialogue		6	GAME06.SZ#329
 4380	鈴音ちゃん、朱美さんって聞いたことあるでしょ?	Suzune-chan, you've heard of Akemi-san, right?	1	dialogue		6	GAME06.SZ#330
 4381	ボーカルをやってた先輩ですね。今年卒業した。	The senpai who sang vocals. She graduated this year.	3	dialogue		6	GAME06.SZ#331
-4382	朱美さんってすごく強いノド持ってるんだけど、その朱美さんの声が枯れるくらいの盛り上がりだったよ。	Akemi-san has really tough pipes, but the crowd got so wild she sang herself hoarse.	1	dialogue		6	GAME06.SZ#332
+4382	朱美さんってすごく強いノド持ってるんだけど、その朱美さんの声が枯れるくらいの盛り上がりだったよ。	Akemi-san had really tough pipes, but the crowd got so wild she sang herself hoarse.	1	dialogue		6	GAME06.SZ#332
 4383	今年も頑張らないといけませんね。	We'll have to work hard this year too.	3	dialogue		6	GAME06.SZ#333
 4384	クリスマスライブも近づいてるんだよな…。	The Christmas show's coming up soon too...	1	dialogue		6	GAME06.SZ#334
 4385	私、すごく楽しみにしてるんです。	I'm really looking forward to it.	3	dialogue		6	GAME06.SZ#335
@@ -4512,7 +4512,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 4511	朱美さんのボーカルってすごかったんだよ。	Akemi-san's vocals were amazing.	1	dialogue		6	GAME06.SZ#473
 4512	力強い曲でも、バラード調の静かな曲でも完璧に歌ってた。	Powerful songs, quiet ballads, she sang them all perfectly.	1	dialogue		6	GAME06.SZ#474
 4513	その曲を先輩が書いてたんですよね?	And you were the one writing those songs, right?	3	dialogue		6	GAME06.SZ#475
-4514	朱美先輩、自分が歌う曲にはうるさかったから、よく書き直させられたよ。	Akemi-senpai was picky about what she sang, so she made me rewrite a lot.	1	dialogue		6	GAME06.SZ#476
+4514	朱美先輩、自分が歌う曲にはうるさかったから、よく書き直させられたよ。	Akemi-san was picky about what she sang, so she made me rewrite a lot.	1	dialogue		6	GAME06.SZ#476
 4515	巧実先輩が、今の先輩があるのは朱美さんのお陰なんだって言ってましたよ。	Takumi-senpai said you're who you are today thanks to Akemi-san.	3	dialogue		6	GAME06.SZ#477
 4516	うん…、それはそうかもしれないなぁ。	Yeah... Maybe that's true.	1	dialogue		6	GAME06.SZ#478
 4517	私も朱美さんに会ってみたいなぁ。	I'd love to meet Akemi-san.	3	dialogue		6	GAME06.SZ#479
@@ -5354,13 +5354,13 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 5353	紐緒さんには伊集院の私設軍隊なんて目じゃないんだ?	So Ijuin's private army is nothing to you, Himoo-san?	1	dialogue		2	GAME07.SZ#556
 5354	伊集院の金の使い方、どうにかなんないかな。	I wish Ijuin would do something about how he spends his money.	1	dialogue		2	GAME07.SZ#557
 5355	あの財力…、うまく味方に付ければ研究資金には事欠かないわね。	That wealth... If I could win it over, I'd never want for research funds.	10	dialogue		2	GAME07.SZ#558
-5356	今年の体育祭は楽しかったね?	This year's sports day was fun, huh?	1	dialogue		2	GAME07.SZ#561
+5356	今年の体育祭は楽しかったね?	This year's Sports Day was fun, huh?	1	dialogue		2	GAME07.SZ#561
 5357	筋力重視の競技ばかりで、くだらなかったわ。	It was all muscle-focused events. Ridiculous.	10	dialogue		2	GAME07.SZ#562
 5358	ドーピングを認めれば、少しはましになるのに…。	If they allowed doping, it might be a little better...	10	dialogue		2	GAME07.SZ#564
 5359	ド、ドーピング?	D-doping?	1	dialogue		2	GAME07.SZ#565
 5360	最も優れた薬品を競う大会にしたほうが面白いと思わない?	Don't you think a contest for the finest drugs would be more interesting?	10	dialogue		2	GAME07.SZ#566
 5361	思わないって…。	No, I don't...	1	dialogue		2	GAME07.SZ#567
-5362	紐緒さんは体育祭は嫌い?	Do you hate sports day, Himoo-san?	1	dialogue		2	GAME07.SZ#568
+5362	紐緒さんは体育祭は嫌い?	Do you hate Sports Day, Himoo-san?	1	dialogue		2	GAME07.SZ#568
 5363	あんなもの、頭脳で勝負できない筋肉馬鹿の為の祭典よ。興味が持てないわね。	That's a festival for muscle-headed fools who can't compete with their brains. It doesn't interest me.	10	dialogue		2	GAME07.SZ#569
 5364	そうだね	So true		fixed	8	2	GAME07.SZ#570
 5365	本当にそうだよね。	That's so true.	1	dialogue		2	GAME07.SZ#571
@@ -5709,7 +5709,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 5708	文集の展示なのに、俳句も展示してあるぞ…。	It's an anthology exhibit, but there's haiku on display too...	1	dialogue		1	GAME09.SZ#42
 5709	（これはエッセイみたいだな…）	(This looks like an essay...)	1	dialogue		1	GAME09.SZ#43
 5710	エッセイの展示が多いね。	There are a lot of essays on display.	1	dialogue		1	GAME09.SZ#44
-5711	身近なことをテーマにできますから、出展する人も一番多いみたいです。	You can write about everyday things, so it seems the most people submit those.	9	dialogue		1	GAME09.SZ#45
+5711	身近なことをテーマにできますから、出展する人も一番多いみたいです。	You can write about everyday things, so it seems most people submit those.	9	dialogue		1	GAME09.SZ#45
 5712	手軽にとりくめるんだね。	So they're easy to get into.	1	dialogue		1	GAME09.SZ#46
 5713	（エッセイが展示されている…）	(Essays on display...)	1	dialogue		1	GAME09.SZ#47
 5714	（展示のほとんどがエッセイみたいだな…）	(Most of the exhibit seems to be essays...)	1	dialogue		1	GAME09.SZ#48
@@ -6293,7 +6293,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 6292	…でも、みのりちゃんにとっては「補欠の先輩」なんだ。	...But to you, he's still the "benchwarmer senpai."	1	dialogue		1	GAME0A.SZ#498
 6293	そうですね、ふふ…。	That's right, hee-hee...	13	dialogue		1	GAME0A.SZ#499
 6294	「補欠の先輩」か…。みのりちゃんとは仲いいの?	The "benchwarmer senpai," huh... Are you two close?	1	dialogue		1	GAME0A.SZ#500
-6295	はい。夏休みに虹野先輩と私と三人で、プールとか遊園地とか、よく遊びに行きましたよ?	Yes. Over summer break, Nijino-senpai, him and I went to the pool and the amusement park and stuff a lot.	13	dialogue		1	GAME0A.SZ#501
+6295	はい。夏休みに虹野先輩と私と三人で、プールとか遊園地とか、よく遊びに行きましたよ?	Yes. Over summer break, Nijino-senpai, he and I went to the pool and the amusement park and stuff a lot.	13	dialogue		1	GAME0A.SZ#501
 6296	三人で、ね…。	The three of you, huh...	1	dialogue		1	GAME0A.SZ#502
 6297	でもね、聞いてくださいよ!その先輩ったらね、スケベだし、デリカシーがないし、	But listen to this! That senpai is such a perv, and he has zero tact,	13	dialogue		1	GAME0A.SZ#504
 6298	ホントたまにホッペタはたきたくなる事あるんですよ!まあ、2回に1回はホントにはたいてるんですけど。	sometimes I seriously want to slap him! Well, half the time I actually do.	13	dialogue		1	GAME0A.SZ#505
@@ -6431,7 +6431,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 6430	そう。じゃ、いいよ。	Okay. It's fine, then.	1	dialogue		1	GAME0B.SZ#92
 6431	またね、See you later!	Ja ne, see you later!	2	dialogue		1	GAME0B.SZ#93
 6432	ハーイ!ふふ…なんだか日課になってるわね。	Hiii! Hee-hee... This is turning into a daily routine.	2	dialogue		1	GAME0B.SZ#94
-6433	帰宅部は今の時間はヒマなんだ。	The go-home club has free time right now.	1	dialogue		1	GAME0B.SZ#95
+6433	帰宅部は今の時間はヒマなんだ。	The Go-Home Club has free time right now.	1	dialogue		1	GAME0B.SZ#95
 6434	Sorry、ごめんね。私、ちょっと忙しいわ。	Gomen, sorry. I'm kind of busy.	2	dialogue		1	GAME0B.SZ#96
 6435	わかってるよ。顔だけ見に来ただけだから。	I know. I just came to see your face.	1	dialogue		1	GAME0B.SZ#97
 6436	え…。あ…や、やだ…。何言い出すのよ、突然!	Huh... Oh... C-come on... What are you saying all of a sudden!	2	dialogue		1	GAME0B.SZ#98
@@ -6764,8 +6764,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 6763	うん、もう超楽しみ!	Yeah, I'm, like, sooo excited!	12	dialogue		1	GAME0C.SZ#380
 6764	もう、待ちきれないよね。	Jeez, I can't wait.	12	dialogue		1	GAME0C.SZ#382
 6765	今年は漫才大会に参加できるから、楽しさ倍増ね。	This year I get to be in the comedy contest, so it's double the fun.	12	dialogue		1	GAME0C.SZ#384
-6766	去年は帰宅部は見学しかできなかったもんね。	Last year the go-home club could only watch.	1	dialogue		1	GAME0C.SZ#385
-6767	帰宅部って気楽でいいんだけど、こういうイベントのときは、ちょろっとさびしかったのよね。	The go-home club's easygoing and all, but during events like this, it was kinda lonely.	12	dialogue		1	GAME0C.SZ#386
+6766	去年は帰宅部は見学しかできなかったもんね。	Last year the Go-Home Club could only watch.	1	dialogue		1	GAME0C.SZ#385
+6767	帰宅部って気楽でいいんだけど、こういうイベントのときは、ちょろっとさびしかったのよね。	The Go-Home Club's easygoing and all, but during events like this, it was kinda lonely.	12	dialogue		1	GAME0C.SZ#386
 6768	じゃ、今年は今までの分も楽しまないと。	Then this year you've got to make up for it.	1	dialogue		1	GAME0C.SZ#387
 6769	ふふ、ホントホント!	Hee-hee, totally!	12	dialogue		1	GAME0C.SZ#388
 6770	古式さんに聞いたけど、去年の屋上ライブ見に来てくれたらしいね。	Koshiki-san told me you came to see our rooftop concert last year.	1	dialogue		1	GAME0C.SZ#390
@@ -6943,7 +6943,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 6942	もっと景色のいいとこに移りたいなー。	I wanna move somewhere with a better view.	12	dialogue		1	GAME0C.SZ#582
 6943	朝日奈さんの誕生日っていつ?	When's your birthday, Asahina-san?	1	dialogue		1	GAME0C.SZ#584
 6944	あ、聞いてくれると思ってたのよね。超ラッキーって感じ!	Oh, I knew you'd ask. Total luck!	12	dialogue		1	GAME0C.SZ#585
-6945	私の誕生日は10月17日、もうすぐそこだよ。	My birthday's October 17th, it's right around the corner.	12	dialogue		1	GAME0C.SZ#586
+6945	私の誕生日は10月17日、もうすぐそこだよ。	My birthday's October 17th. It's right around the corner.	12	dialogue		1	GAME0C.SZ#586
 6946	あ、そうなんだ?	Oh, really?	1	dialogue		2	GAME0C.SZ#587
 6947	聞いたからにはちゃんとプレゼントしてよね。	Now that you asked, you'd better get me a present.	12	dialogue		1	GAME0C.SZ#588
 6948	はい…（余計なこと聞いちゃったな…）	Okay... (I shouldn't have asked...)	1	dialogue		1	GAME0C.SZ#589
@@ -7120,7 +7120,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7119	ふーん、何か苦労が多そうだね。	Hmm, sounds like you've got it rough.	12	dialogue		1	GAME0C.SZ#780
 7120	できれば一生、伊集院とは顔を合わせたくないよ…。	If I could, I'd never see Ijuin's face again for the rest of my life...	1	dialogue		1	GAME0C.SZ#781
 7121	でも、いなくなると淋しいタイプだと思うよ。	But I bet he's the type you'd miss if he was gone.	12	dialogue		1	GAME0C.SZ#782
-7122	体育祭は盛り上がったよね?	Sports day was a blast, huh?	1	dialogue		1	GAME0C.SZ#785
+7122	体育祭は盛り上がったよね?	Sports Day was a blast, huh?	1	dialogue		1	GAME0C.SZ#785
 7123	えー、そう?かったるかったじゃん?	Ehh, was it? Wasn't it a drag?	12	dialogue		1	GAME0C.SZ#786
 7124	運動が苦手なんでしょ?	You're bad at sports?		fixed	22	1	GAME0C.SZ#787
 7125	朝日奈さん、運動が苦手なんでしょ?	You're bad at sports, aren't you, Asahina-san?	1	dialogue		1	GAME0C.SZ#788
@@ -7131,7 +7131,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7130	授業があるよりはマシだよね	Better than having class		fixed	26	1	GAME0C.SZ#793
 7131	でも、授業があるよりはマシだよね。	But it's better than having class.	1	dialogue		1	GAME0C.SZ#794
 7132	それは、そうだけど。	Well, that's true.	12	dialogue		1	GAME0C.SZ#795
-7133	朝日奈さんは体育祭嫌いなんだ?	You hate sports day, Asahina-san?	1	dialogue		1	GAME0C.SZ#796
+7133	朝日奈さんは体育祭嫌いなんだ?	You hate Sports Day, Asahina-san?	1	dialogue		1	GAME0C.SZ#796
 7134	ま、授業があるよりはマシだけどね。	Well, it's better than having class.	12	dialogue		1	GAME0C.SZ#797
 7135	修学旅行は楽しかったよね。	The school trip was fun.	1	dialogue		1	GAME0C.SZ#799
 7136	うん、超楽しかったよね。でも写真たくさん撮りすぎちゃって、今、現像代でピーピーなの。	Yeah, it was super fun. But I took way too many pictures, and now I'm broke from developing them.	12	dialogue		1	GAME0C.SZ#800
@@ -7361,7 +7361,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7360	…そういうんじゃ、ないんだ。	...It's not like that.	1	dialogue		1	GAME0E.SZ#110
 7361	あれ?そうなのか?…ま、いいけどな。	Huh? Really? ...Well, whatever.	6	dialogue		1	GAME0E.SZ#111
 7362	さてと。それじゃ俺、教室に帰るわ。お前どうせいつもの屋上なんだろ?	All right. I'm heading back to the classroom. You're going to your usual roof, right?	6	dialogue		1	GAME0E.SZ#112
-7363	…サインの引き取り手は片桐さんか?いつでもいいな。仲とりもってやるぜぇー!	...So Katagiri-san wants your autograph? Anytime. I'll set you two up!	6	dialogue		1	GAME0E.SZ#114
+7363	…サインの引き取り手は片桐さんか?いつでもいいな。仲とりもってやるぜぇー!	...So Katagiri-san's the one getting your autograph, huh? Just say the word. I'll set you two up!	6	dialogue		1	GAME0E.SZ#114
 7364	間違ってもお前にだけは頼まないよ!	You're the last person I'd ever ask!	1	dialogue		1	GAME0E.SZ#115
 7365	昼休みになったな…。さてと…。	It's lunch break... Well then...	1	dialogue		1	GAME0E.SZ#116
 7366	よう!パン買いに行こうぜ。	Hey! Let's go buy bread.	6	dialogue		1	GAME0E.SZ#117
@@ -7447,7 +7447,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7446	あ、私のことは気にしないで。曲作り続けてて?	Oh, don't mind me. Keep working on your song.	2	dialogue		1	GAME0E.SZ#203
 7447	ハーイ!どう?曲作りの方は進んでる?	Hiii! How's it going? Making progress on your song?	2	dialogue		1	GAME0E.SZ#204
 7448	Fine! あ、続けて、続けて?	Yokatta, great! Oh, keep going, keep going.	2	dialogue		1	GAME0E.SZ#206
-7449	ハーイ!（順調に進んでる?の英語）順調に進んでる?	Hiii! Is it going smoothly?	2	dialogue		1	GAME0E.SZ#207
+7449	ハーイ!（順調に進んでる?の英語）順調に進んでる?	Hiii! How's it going? Is it going smoothly?	2	dialogue		1	GAME0E.SZ#207
 7450	ぼちぼち…かな。	Bochi-bochi... I guess.	1	dialogue		1	GAME0E.SZ#208
 7451	それは関西語で順調に進んでいます、っていう意味ね。	That's Kansai dialect for "going smoothly," right?	2	dialogue		1	GAME0E.SZ#209
 7452	関西語ね。ハハ…。そうだね。	Kansai dialect, huh. Ha... Sure.	1	dialogue		1	GAME0E.SZ#210
@@ -8291,7 +8291,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8290	D組よ。	Class D.	2	dialogue		11	GAME0E.SZ#1135
 8291	ああ、そうか。巧実と同じクラスだ。	Oh, right. Same class as Takumi.	1	dialogue		11	GAME0E.SZ#1136
 8292	ええ。…あなたはA組よね。うらやましいわ。	Yes. ...You're in Class A, right? I'm jealous.	2	dialogue		11	GAME0E.SZ#1137
-8293	A組の窓からって、伝説の樹や桜並木が見えるじゃない?あそこからの眺めって、校内でも有数のベストスポットなのよ。	From Class A's windows you can see the legendary tree and the cherry trees, right? That view is one of the best spots in the whole school.	2	dialogue		11	GAME0E.SZ#1138
+8293	A組の窓からって、伝説の樹や桜並木が見えるじゃない?あそこからの眺めって、校内でも有数のベストスポットなのよ。	From Class A's windows you can see the Legendary Tree and the cherry trees, right? That view is one of the best spots in the whole school.	2	dialogue		11	GAME0E.SZ#1138
 8294	へえ…そうだったのか。	Huh... I didn't know that.	1	dialogue		11	GAME0E.SZ#1139
 8295	絵を描いてたら、授業中でも退屈しないですむでしょう?	If I could paint, I'd never get bored, even during class.	2	dialogue		11	GAME0E.SZ#1140
 8296	ははは…そうだね。	Ha-ha-ha... I guess not.	1	dialogue		11	GAME0E.SZ#1141
@@ -8313,16 +8313,16 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8312	それだったら美術室で待ってなんてないわ…あ!	If that were true, I wouldn't be waiting in the art room... Oh!	2	dialogue		11	GAME0E.SZ#1157
 8313	あははは。今のなし!…聞かなかったことにして。	Ahahaha. Forget that! ...Pretend you didn't hear it.	2	dialogue		11	GAME0E.SZ#1158
 8314	遊びには来ないでね。来て欲しいけど。	Don't come visit, okay? Even though I want you to.	2	dialogue		11	GAME0E.SZ#1159
-8315	#片桐さん#、『伝説の樹』について知ってる?	#片桐さん#, do you know about the "legendary tree"?	1	dialogue		11	GAME0E.SZ#1161
+8315	#片桐さん#、『伝説の樹』について知ってる?	#片桐さん#, do you know about the "Legendary Tree"?	1	dialogue		11	GAME0E.SZ#1161
 8316	卒業式の日にあの樹の下で女の子から告白して結ばれたカップルは永遠に幸せになれる。…素敵な話よね。	On graduation day, couples who come together when the girl confesses under that tree will be happy forever. ...It's a lovely story.	2	dialogue		11	GAME0E.SZ#1162
-8317	#片桐さん#も、やっぱり卒業式の日には『伝説の樹』で誰かに告白するの?	#片桐さん#, are you going to confess to someone at the "legendary tree" on graduation day too?	1	dialogue		11	GAME0E.SZ#1163
+8317	#片桐さん#も、やっぱり卒業式の日には『伝説の樹』で誰かに告白するの?	#片桐さん#, are you going to confess to someone at the "Legendary Tree" on graduation day too?	1	dialogue		11	GAME0E.SZ#1163
 8318	卒業式か…。まだまだ先の話ね。…わからないわ。	Graduation... That's still a long way off. ...I don't know.	2	dialogue		11	GAME0E.SZ#1164
 8319	そりゃそうか。	I guess so.	1	dialogue		13	GAME0E.SZ#1165
-8320	「伝説の樹」か…。いい話だね。	The "legendary tree"... It's a nice story.	1	dialogue		11	GAME0E.SZ#1166
-8321	「卒業式の日にあの樹の下で女の子から告白して生まれたカップルは永遠に幸せになれる」…。信じる信じないは別として、きっかけにはなるわよね。バレンタインデーみたいなもので	"On graduation day, couples born when the girl confesses under that tree will be happy forever"... Whether you believe it or not, it's a good excuse. Like Valentine's Day.	2	dialogue		11	GAME0E.SZ#1167
+8320	「伝説の樹」か…。いい話だね。	The "Legendary Tree"... It's a nice story.	1	dialogue		11	GAME0E.SZ#1166
+8321	「卒業式の日にあの樹の下で女の子から告白して生まれたカップルは永遠に幸せになれる」…。信じる信じないは別として、きっかけにはなるわよね。バレンタインデーみたいなもので	"On graduation day, couples formed when the girl confesses under that tree will be happy forever"... Whether you believe it or not, it's a good excuse. Like Valentine's Day.	2	dialogue		11	GAME0E.SZ#1167
 8322	そっか…。そう考えると現実的な意味もあるんだな。	I see... When you think of it that way, it actually serves a practical purpose.	1	dialogue		11	GAME0E.SZ#1168
 8323	そうね。できれば、もっと早い時にしてほしかったわね。楽しい高校生活を送るためには	True. I wish it happened sooner, though. For the sake of a fun high school life.	2	dialogue		11	GAME0E.SZ#1169
-8324	「伝説の樹」か。いい話だな…。	The "legendary tree"... It's a nice story...	1	dialogue		11	GAME0E.SZ#1170
+8324	「伝説の樹」か。いい話だな…。	The "Legendary Tree"... It's a nice story...	1	dialogue		11	GAME0E.SZ#1170
 8325	本当だといいわね。	I hope it's true.	2	dialogue		11	GAME0E.SZ#1171
 8326	卒業式の日にあの樹の下で…ふう、卒業式かぁ。	On graduation day, under that tree... Sigh, graduation...	2	dialogue		11	GAME0E.SZ#1172
 8327	ううん、なんでもない。もう言ってる間に卒業式だな、って。	No, nothing. Just thinking graduation will be here before we know it.	2	dialogue		11	GAME0E.SZ#1174
@@ -8335,9 +8335,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8334	そうね。…それに、ちょっとうらやましい話よね。	Right. ...And it's kind of an enviable story.	2	dialogue		11	GAME0E.SZ#1181
 8335	だって…好きな人に想いを告げられるんだもの。うらやましいわよ。	Because... you get to tell the person you love how you feel. That's enviable.	2	dialogue		11	GAME0E.SZ#1183
 8336	まあ…そういうもんかな。	Well... I guess so.	1	dialogue		11	GAME0E.SZ#1184
-8337	体育祭は春か…待ち遠しいな。	Sports day's in the spring... I can't wait.	1	dialogue		11	GAME0E.SZ#1186
-8338	文化祭もまだなのに、もう体育祭の話?ふふ…お祭り好きなのね。	The festival hasn't even happened yet and you're already talking about sports day? Hee-hee... You love festivals, huh.	2	dialogue		11	GAME0E.SZ#1187
-8339	#片桐さん#は体育祭のあとのフォークダンス参加した?	#片桐さん#, did you join the folk dance after sports day?	1	dialogue		11	GAME0E.SZ#1188
+8337	体育祭は春か…待ち遠しいな。	Sports Day's in the spring... I can't wait.	1	dialogue		11	GAME0E.SZ#1186
+8338	文化祭もまだなのに、もう体育祭の話?ふふ…お祭り好きなのね。	The festival hasn't even happened yet and you're already talking about Sports Day? Hee-hee... You love festivals, huh.	2	dialogue		11	GAME0E.SZ#1187
+8339	#片桐さん#は体育祭のあとのフォークダンス参加した?	#片桐さん#, did you join the folk dance after Sports Day?	1	dialogue		11	GAME0E.SZ#1188
 8340	もちろんよ。私、フォークダンスって大好き。本当に楽しい気分になれるのよね?	Of course. I love folk dancing. It puts you in such a happy mood, right?	2	dialogue		11	GAME0E.SZ#1189
 8341	そうだよね。（来年は#片桐さん#と踊りたいなあ…）	It does. (Next year I want to dance with #片桐さん#...)	1	dialogue		11	GAME0E.SZ#1190
 8342	フォークダンスが、でしょ?	You mean folk dancing, right?	2	dialogue		11	GAME0E.SZ#1191
@@ -8548,7 +8548,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8547	ところで、お前新曲の方はもう諦めてるんだろうな?	By the way, you've given up on the new song, right?	4	dialogue		1	GAME0F.SZ#49
 8548	なんだ?まだ諦めてないのか?お前な、文化祭まで後何日あるか分かってんのか?	What? You still haven't given up? Do you even know how many days are left until the festival?	4	dialogue		1	GAME0F.SZ#51
 8549	全く…。俺は別に新曲が悪いって言ってるんじゃないぜ?文化祭が終わってからでも、演奏するチャンスなんていくらでもあるだろうが。	Geez... I'm not saying the new song is bad, okay? There'll be plenty of chances to play it after the festival.	4	dialogue		1	GAME0F.SZ#53
-8550	体育祭あとのミニコンサートの時もそうだったけど、お前はいつも無理無理なんだよ。	It was the same with the mini concert after sports day. You always push things too far.	4	dialogue		1	GAME0F.SZ#54
+8550	体育祭あとのミニコンサートの時もそうだったけど、お前はいつも無理無理なんだよ。	It was the same with the mini-concert after Sports Day. You always push things too far.	4	dialogue		1	GAME0F.SZ#54
 8551	それはそうだけど…。でもやっぱり辛いよ。自分で納得できないもの発表するのは。	That's true, but... it's still hard. Putting out something I'm not happy with.	1	dialogue		1	GAME0F.SZ#55
 8552	そりゃ、わかるけどさ…。	I get that, but...	4	dialogue		1	GAME0F.SZ#56
 8553	片桐さんとも言ってたんだけど…今の曲は、やっぱり俺にとっては、人マネの他人の曲なんだよ。	I was talking about it with Katagiri-san too... The current song really is a copycat song, someone else's song, to me.	1	dialogue		1	GAME0F.SZ#57
@@ -9280,8 +9280,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9279	私の力を示す日が刻一刻と近づいているわね。	The day I show the world my power draws ever nearer.	10	dialogue		1	GAME10.SZ#196
 9280	文化祭のことよ。あのレーザーの力を見せつけてやるわ。	I mean the festival. I'll show them the power of that laser.	10	dialogue		1	GAME10.SZ#197
 9281	ああ、あれね…。本当に実演するんだ?	Oh, that... You're really going to demonstrate it?	1	dialogue		1	GAME10.SZ#198
-9282	ふふふ、楽しみだわ。	Heh heh heh, I can't wait.	10	dialogue		1	GAME10.SZ#199
-9283	戦闘能力判定システムを試す日が近づいてるわね。	The day to test my combat ability rating system is drawing near.	10	dialogue		1	GAME10.SZ#201
+9282	ふふふ、楽しみだわ。	Heh-heh-heh, I can't wait.	10	dialogue		1	GAME10.SZ#199
+9283	戦闘能力判定システムを試す日が近づいてるわね。	The day to test my combat power assessment system is drawing near.	10	dialogue		1	GAME10.SZ#201
 9284	紐緒さん、嬉しそうだね。	You look happy, Himoo-san.	1	dialogue		1	GAME10.SZ#202
 9285	文化祭の日まで、待ちきれないわね。	I can hardly wait for the festival.	10	dialogue		1	GAME10.SZ#203
 9286	もう、すぐじゃない。	It's right around the corner.	1	dialogue		1	GAME10.SZ#204
@@ -9310,9 +9310,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9309	それでは、失礼いたします。	Well then, I shall take my leave.	11	dialogue		2	GAME10.SZ#262
 9310	編み物のお手伝いをしていただいて、本当にありがとうございます。	Thank you so much for helping me with the knitting.	11	dialogue		1	GAME10.SZ#263
 9311	俺の編んだようなヤツでいいのかな?	Is something I knitted really okay?	1	dialogue		1	GAME10.SZ#264
-9312	はい、とても初めてとは思えないデキですよ。	Yes, it's so well made, no one would believe it's your first time.	11	dialogue		1	GAME10.SZ#265
+9312	はい、とても初めてとは思えないデキですよ。	Yes, it is so well made, no one would believe it is your first time.	11	dialogue		1	GAME10.SZ#265
 9313	そう?ならいいんだけど。	Really? Then that's fine.	1	dialogue		1	GAME10.SZ#266
-9314	バザーに来てくださる方々にも喜んでいただけると思いますよ。	I'm sure the people who come to the bazaar will be pleased.	11	dialogue		1	GAME10.SZ#267
+9314	バザーに来てくださる方々にも喜んでいただけると思いますよ。	I am sure the people who come to the bazaar will be pleased.	11	dialogue		1	GAME10.SZ#267
 9315	間もなく文化祭ですねぇ。	The festival is almost upon us.	11	dialogue		1	GAME10.SZ#268
 9316	バザーの準備も万全だし、楽しみだね。	The bazaar's all ready, so I'm looking forward to it.	1	dialogue		1	GAME10.SZ#269
 9317	お陰様で、素敵なバザーになりそうです。	Thanks to you, it will be a lovely bazaar.	11	dialogue		1	GAME10.SZ#270
@@ -9321,7 +9321,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9320	ありがとう、がんばるよ。	Thanks, I will.	1	dialogue		1	GAME10.SZ#273
 9321	（あっ、みのりちゃんがいるぞ）	(Oh, there's Minori-chan.)	1	dialogue		1	GAME10.SZ#298
 9322	おーい、みのりちゃん。	Hey, Minori-chan.	1	dialogue		1	GAME10.SZ#299
-9323	あ、先輩。今、お帰りですか?	Oh, Senpai. Heading home now?	13	dialogue		1	GAME10.SZ#300
+9323	あ、先輩。今、お帰りですか?	Oh, senpai. Heading home now?	13	dialogue		1	GAME10.SZ#300
 9324	ええ、いいですよ。一緒に帰りましょう。	Sure, okay. Let's go home together.	13	dialogue		1	GAME10.SZ#301
 9325	よし、帰ろう。	All right, let's go.	1	dialogue		1	GAME10.SZ#302
 9326	ああ じゃお先に	See you later		fixed	16	1	GAME10.SZ#303
@@ -9335,17 +9335,17 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9334	そうですね。うん、がんばってみます!	You're right. Okay, I'll give it a shot!	13	dialogue		1	GAME10.SZ#311
 9335	文化祭まで、もうすぐだね。	The festival's almost here.	1	dialogue		1	GAME10.SZ#313
 9336	バンドコンテスト。お互いにがんばりましょうね。	The band contest. Let's both do our best.	13	dialogue		1	GAME10.SZ#314
-9337	サッカー部でやるバザーの方は、もう準備終わったの?	Is the soccer club's bazaar all ready?	1	dialogue		1	GAME10.SZ#316
+9337	サッカー部でやるバザーの方は、もう準備終わったの?	Is the soccer team's bazaar all ready?	1	dialogue		1	GAME10.SZ#316
 9338	ええ。もう大丈夫みたいです。私の分のマフラーも、もう出来あがっていますし。	Yeah. Looks like it's all set. My scarves are already done too.	13	dialogue		1	GAME10.SZ#317
 9339	後は当日を待つばかり、と。	So now we just wait for the big day.	1	dialogue		1	GAME10.SZ#318
 9340	あ、それじゃ。ここで…。	Oh, well then. This is my stop...	1	dialogue		1	GAME10.SZ#320
 9341	はい。…いよいよ明後日ですね、文化祭。	Okay. ...The festival's the day after tomorrow.	13	dialogue		1	GAME10.SZ#321
-9342	先輩の方は、新曲出来ました?	Did you finish your new song, Senpai?	13	dialogue		1	GAME10.SZ#322
+9342	先輩の方は、新曲出来ました?	Did you finish your new song, senpai?	13	dialogue		1	GAME10.SZ#322
 9343	うん。…もうとっくの前に出来てたヤツ。そのままでいくよ。	Yeah. ...I'm going with one I finished a long time ago, as is.	1	dialogue		1	GAME10.SZ#323
 9344	なんだ。もう出来てたんですか。	Oh. So it was already done.	13	dialogue		1	GAME10.SZ#324
 9345	本当は、何かちょっと違う気がしてるんだけど…	Honestly, something about it feels a little off...	1	dialogue		1	GAME10.SZ#325
 9346	何が違うのか、まだよくわからないんだ。	but I still don't really know what.	1	dialogue		1	GAME10.SZ#326
-9347	スランプってやつですか?先輩でもそんなことあるんですね。	You mean a slump? So even you get those, Senpai.	13	dialogue		1	GAME10.SZ#327
+9347	スランプってやつですか?先輩でもそんなことあるんですね。	You mean a slump? So even you get those, senpai.	13	dialogue		1	GAME10.SZ#327
 9348	俺なんて、年がら年中スランプばかりさ。	Me? I'm in a slump all year round.	1	dialogue		1	GAME10.SZ#328
 9349	でも、この何日間かのみのりちゃんを見ていて、俺思ったんだ。	But watching you these past few days, Minori-chan, it hit me.	1	dialogue		1	GAME10.SZ#329
 9350	そういえば、俺も昔、今のみのりちゃんみたいに、苦しんで苦しんで…	Come to think of it, a long time ago I was suffering and suffering just like you are now...	1	dialogue		1	GAME10.SZ#330
@@ -9353,16 +9353,16 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9352	「一番強く思っている事」わかってなかったのは俺の方なんだよ。	I'm the one who didn't understand "the thing you feel most strongly about."	1	dialogue		1	GAME10.SZ#332
 9353	偉そうにみのりちゃんに教えられるような立場じゃなかったんだ。	I was in no position to lecture you like that.	1	dialogue		1	GAME10.SZ#333
 9354	…ふふ。先輩?	...Hehe. Senpai?	13	dialogue		1	GAME10.SZ#334
-9355	先輩は、私を救ってくれたんですよ?ずっと泣いてた私に、逃げてちゃダメだぞって…応援してくれたんですよ?	You saved me, Senpai, you know? When I was crying all the time, you told me running away wasn't okay... you cheered me on, didn't you?	13	dialogue		1	GAME10.SZ#335
+9355	先輩は、私を救ってくれたんですよ?ずっと泣いてた私に、逃げてちゃダメだぞって…応援してくれたんですよ?	You saved me, senpai, you know? When I was crying all the time, you told me running away wasn't okay... you cheered me on, didn't you?	13	dialogue		1	GAME10.SZ#335
 9356	「偉そうに」教えてくれて、ありがとうございました!	Thank you for "lecturing" me!	13	dialogue		1	GAME10.SZ#336
 9357	がんばって、自分が本当に作りたい曲、作ってください。今度は私が応援してあげますから。	Hang in there, and write the song you really want to write. This time I'll be the one cheering you on.	13	dialogue		1	GAME10.SZ#338
-9358	それじゃ、先輩。	Well then, Senpai.	13	dialogue		1	GAME10.SZ#340
+9358	それじゃ、先輩。	Well then, senpai.	13	dialogue		1	GAME10.SZ#340
 9359	明後日は敵同士ですからね?	The day after tomorrow, we're rivals, okay?	13	dialogue		1	GAME10.SZ#341
 9360	ふふふ…。	Hehehe...	2,13	dialogue		3	GAME10.SZ#343
-9361	今思ったんですけど先輩って、私の大好きだった…補欠の先輩に似てるような気がする。	I just thought of this, but you kind of remind me of the bench-warmer senpai I used to love.	13	dialogue		1	GAME10.SZ#345
+9361	今思ったんですけど先輩って、私の大好きだった…補欠の先輩に似てるような気がする。	I just thought of this, but you kind of remind me of the benchwarmer senpai I used to love.	13	dialogue		1	GAME10.SZ#345
 9362	一生懸命なところとか…。なんとなくですけどね。	How you try so hard and stuff... It's just a feeling, though.	13	dialogue		1	GAME10.SZ#347
 9363	そう?	Really?	1	dialogue		1	GAME10.SZ#348
-9364	ふふ…。それじゃ、先輩。	Hehe... Well then, Senpai.	13	dialogue		1	GAME10.SZ#349
+9364	ふふ…。それじゃ、先輩。	Hehe... Well then, senpai.	13	dialogue		1	GAME10.SZ#349
 9365	バイバイ!	Bye-bye!	13	dialogue		1	GAME10.SZ#350
 9366	黙って歩く	Stay quiet		fixed	10	2	GAME11.SZ#1
 9367	…。「つまらないのね」か…。	... "How boring," huh...	1	dialogue		1	GAME11.SZ#3
@@ -9408,7 +9408,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9407	ごめん。…。	Sorry.......	1	dialogue		1	GAME11.SZ#56
 9408	そういうわけには…いかないよ。	I can't... do that.	1	dialogue		1	GAME11.SZ#58
 9409	先輩は…。	Senpai, you...	3	dialogue		1	GAME11.SZ#60
-9410	先輩はもっと自信をもっていいと思います!	I think you should have more confidence in yourself, Senpai!	3	dialogue		1	GAME11.SZ#61
+9410	先輩はもっと自信をもっていいと思います!	I think you should have more confidence in yourself, senpai!	3	dialogue		1	GAME11.SZ#61
 9411	「彩」が人気あるのだって、巧実先輩がいるからだけじゃ絶対にないです!	Irodori isn't popular just because of Takumi-senpai! No way!	3	dialogue		1	GAME11.SZ#62
 9412	先輩の曲が好きで…先輩に憧れて…。	People love your songs... they look up to you...	3	dialogue		1	GAME11.SZ#64
 9413	鈴音ちゃん…どうしたの…?	Suzune-chan... what's wrong...?	1	dialogue		1	GAME11.SZ#65
@@ -9566,7 +9566,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9565	毎週土曜日、「栗林みえのクーリーメイク{40}{81}クラブ」か…。	Every Saturday, "Mie Kuribayashi's Cooly Make Club," huh...	1	dialogue		1	GAME12.SZ#147
 9566	これは最新号だな…。	This is the latest issue...	1	dialogue		1	GAME12.SZ#148
 9567	お、栗林みえちゃんの特集があるぞ…。	Oh, there's a feature on Mie Kuribayashi...	1	dialogue		1	GAME12.SZ#149
-9568	直筆サイン色紙を9名にプレゼントか…。	They're giving away signed autograph boards to 9 people, huh...	1	dialogue		1	GAME12.SZ#150
+9568	直筆サイン色紙を9名にプレゼントか…。	They're giving away autograph boards to 9 people, huh...	1	dialogue		1	GAME12.SZ#150
 9569	9名…。	9 people...	1	dialogue		1	GAME12.SZ#151
 9570	中途半端な…。	What an odd number...	1	dialogue		1	GAME12.SZ#152
 9571	俺が色紙もらっちゃったからかな…。	Maybe because I got one of the boards...	1	dialogue		1	GAME12.SZ#153
@@ -9680,7 +9680,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9679	あ…#高見#ですけど…。	Oh... it's #高見#...	1	dialogue		1	GAME12.SZ#267
 9680	…。あ…はい…。	... Oh... okay...	3	dialogue		1	GAME12.SZ#268
 9681	あの…これ…。忘れてたカバン…	Um... this... the bag you forgot...	1	dialogue		1	GAME12.SZ#269
-9682	どうしたんですか、先輩?…私に話があるなんて。	What is it, Senpai? ...You wanted to talk to me?	3	dialogue		1	GAME12.SZ#272
+9682	どうしたんですか、先輩?…私に話があるなんて。	What is it, senpai? ...You wanted to talk to me?	3	dialogue		1	GAME12.SZ#272
 9683	…先輩、憶えてます?私が初めてステージで演奏した時のこと。	...Senpai, do you remember? The first time I played on stage.	3	dialogue		1	GAME12.SZ#275
 9684	体育祭のちょっと後に開いたミニコンサートだった。	It was the mini-concert we held right after Sports Day.	3	dialogue		1	GAME12.SZ#277
 9685	私、体育祭で転んで左腕を捻挫して…本当は腕が上げられないくらい痛かったんです。	I fell at Sports Day and sprained my left arm... It actually hurt so much I could barely lift it.	3	dialogue		1	GAME12.SZ#278
@@ -9691,7 +9691,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9690	ステージの三日前だったかな…。先輩が急に新しい譜面持ってきて、アレンジ変えたからって。	It was three days before the show, I think... You suddenly brought a new score, saying you'd changed the arrangement.	3	dialogue		1	GAME12.SZ#283
 9691	巧実先輩、やっぱりこの前みたいに、「今から変更なんか出来るわけないだろ!」って、ブーブー言ってましたよね…。	Takumi-senpai grumbled like the other day, "There's no way we can change things now!"	3	dialogue		1	GAME12.SZ#284
 9692	その時、先輩は何も言わなかったけど…。私、嬉しかった。あのアレンジの変更って…私の左手を気遣ってのことだったんですよね。	You didn't say anything then, but... I was so happy. That arrangement change... it was for my left hand, wasn't it?	3	dialogue		1	GAME12.SZ#286
-9693	黙ってたのに、みんな気がつかなかったのに…先輩だけは気がついてくれてた…。	I kept quiet, and nobody else noticed... but you did, Senpai...	3	dialogue		1	GAME12.SZ#287
+9693	黙ってたのに、みんな気がつかなかったのに…先輩だけは気がついてくれてた…。	I kept quiet, and nobody else noticed... but you did, senpai...	3	dialogue		1	GAME12.SZ#287
 9694	本当はコンサートなんてやめようって言いたかったんだけどな…。	Honestly, I wanted to say we should cancel the concert...	1	dialogue		1	GAME12.SZ#288
 9695	ふふ。そんな事したら、私意地でも演奏しましたよ?	Hehe. If you'd done that, I would've played out of sheer stubbornness, you know?	3	dialogue		1	GAME12.SZ#289
 9696	その時、私思ったんです。ずっと、「彩」でやっていこう。ずっと…この人についていこうって…。	That's when I thought, I'll stay with Irodori forever. I'll follow this person... forever...	3	dialogue		1	GAME12.SZ#290
@@ -9700,12 +9700,12 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9699	そしたら、廊下で先輩と巧実先輩が口げんかしてるところ聞いちゃったんです。	Then I overheard you and Takumi-senpai arguing in the hallway.	3	dialogue		1	GAME12.SZ#294
 9700	巧実先輩は連れてけばいいじゃん、って言ってたけど、先輩、噂だけでも女の子傷ものにできるか!って、大反対。	Takumi-senpai said just bring her, but you were totally against it. "Even a rumor could ruin a girl's reputation!"	3	dialogue		1	GAME12.SZ#295
 9701	…ふふ。私、それで行こうって決めたんですけどね。	...Hehe. That's what made me decide to go, though.	3	dialogue		1	GAME12.SZ#296
-9702	先輩はいつだって私にやさしかった…。私のことを本当に考えてくれてた…。	You were always kind to me, Senpai... You really thought about me...	3	dialogue		1	GAME12.SZ#297
+9702	先輩はいつだって私にやさしかった…。私のことを本当に考えてくれてた…。	You were always kind to me, senpai... You really thought about me...	3	dialogue		1	GAME12.SZ#297
 9703	鈴音ちゃん、あの…話があるんだ…。	Suzune-chan, um... I need to talk to you...	1	dialogue		1	GAME12.SZ#298
 9704	あのね…その…。	Listen... um...	1	dialogue		2	GAME12.SZ#299
 9705	…。どうして…。	... Why...	3	dialogue		1	GAME12.SZ#300
 9706	どうして私じゃダメなんですか…?どうして、片桐さんじゃなきゃダメなんですか…?	Why can't it be me...? Why does it have to be Katagiri-san...?	3	dialogue		1	GAME12.SZ#302
-9707	ねえ先輩…どうして私じゃダメなんですか!?ねえ、どうして!?	Hey, Senpai... why can't it be me!? Tell me, why!?	3	dialogue		1	GAME12.SZ#303
+9707	ねえ先輩…どうして私じゃダメなんですか!?ねえ、どうして!?	Hey, senpai... why can't it be me!? Tell me, why!?	3	dialogue		1	GAME12.SZ#303
 9708	私は妹なんかじゃない…妹なんかじゃ…。	I'm not your little sister... I'm not your little sister...	3	dialogue		1	GAME12.SZ#305
 9709	片桐さんより私の方が…私の方がずっと先輩のこと好きなのに!!	I love you... so much more than Katagiri-san does!!	3	dialogue		1	GAME12.SZ#306
 9710	文化祭まで…あと2日…。	Two more days... until the festival...	1	dialogue		1	GAME12.SZ#311
@@ -10174,7 +10174,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10173	そんなこといってもなぁ。	Well, what can I say.	1	dialogue		1	GAME15.SZ#208
 10174	じゃあ、いいわ。私のと同じのにしましょう。御利益2倍ね。	Then fine. Let's make it the same as mine. Double the luck.	2	dialogue		1	GAME15.SZ#209
 10175	はあ。…いや、いいけど、何お願いしたのさ。	Huh. ...I mean, okay, but what did you wish for?	1	dialogue		1	GAME15.SZ#210
-10176	へっへっへ。かなったら教えてあげる。	Heh heh heh. I'll tell you if it comes true.	2	dialogue		1	GAME15.SZ#211
+10176	へっへっへ。かなったら教えてあげる。	Heh-heh-heh. I'll tell you if it comes true.	2	dialogue		1	GAME15.SZ#211
 10177	#片桐さん#と仲良くなれるようにってね。	To get closer to #片桐さん#.	1	dialogue		1	GAME15.SZ#213
 10178	そうかな?…ねえ、#片桐さん#は何お願いしたのさ。	Really? ...Hey, what did you wish for, #片桐さん#?	1	dialogue		1	GAME15.SZ#214
 10179	偶然ね。実は私も…。	What a coincidence. Actually, I wished...	2	dialogue		1	GAME15.SZ#215
@@ -10183,7 +10183,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10182	へえ。殊勝なのね。	Huh. How admirable.	2	dialogue		1	GAME15.SZ#219
 10183	…ねえ。	...Hey.	2	dialogue		1	GAME15.SZ#220
 10184	今日はこっちの道から帰らない?	Want to go home this way today?	2	dialogue		1	GAME15.SZ#221
-10185	え?だってこっちの方が近いよ?	Huh? But this way is shorter.	1	dialogue		1	GAME15.SZ#222
+10185	え?だってこっちの方が近いよ?	Huh? But the usual way is shorter.	1	dialogue		1	GAME15.SZ#222
 10186	そうだけど…。あ、あのね。今日の占いに出てたのよ、こっちの方がいいって!	I know, but... Oh, um. Today's horoscope said this way is better!	2	dialogue		1	GAME15.SZ#223
 10187	占い?#片桐さん#って占い信じてないんじゃなかったっけ?	Horoscope? I thought you didn't believe in horoscopes, #片桐さん#?	1	dialogue		1	GAME15.SZ#224
 10188	へえ。#片桐さん#って占い信じる方なんだ。	Huh. So you believe in horoscopes, #片桐さん#.	1	dialogue		1	GAME15.SZ#225
@@ -10243,7 +10243,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10242	あ、ああ。たしか午後3時丁度だって。	Oh, uh, yeah. I think it was 3 p.m. on the dot.	6	dialogue		1	GAME16.SZ#54
 10243	午後3時…。今ならギリギリで間に合うわ…。先輩。行かなくていいんですか?	3 p.m.... If you go now, you can just make it... Senpai. Aren't you going?	3	dialogue		1	GAME16.SZ#55
 10244	そうだよ!見送りにくらい行ってやれよ!	That's right! At least go see her off!	6	dialogue		1	GAME16.SZ#57
-10245	行ってください、先輩!行かないと、後悔しますよ?	Please go, Senpai! If you don't, you'll regret it, you know?	3	dialogue		1	GAME16.SZ#59
+10245	行ってください、先輩!行かないと、後悔しますよ?	Please go, senpai! If you don't, you'll regret it, you know?	3	dialogue		1	GAME16.SZ#59
 10246	ね?	Okay?	3	dialogue		1	GAME16.SZ#60
 10247	…。いや…やっぱり行けないよ。	... No... I can't go after all.	1	dialogue		1	GAME16.SZ#61
 10248	先輩…私に気をつかっているのなら…。	Senpai... if it's because you're worried about me...	3	dialogue		1	GAME16.SZ#63
@@ -10271,7 +10271,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10270	ゴメンナサイ。	Gomen nasai. I'm sorry.	2	dialogue		1	GAME16.SZ#90
 10271	私はパリに留学することにしました。	I've decided to go study in Paris.	2	dialogue		1	GAME16.SZ#91
 10272	あなたと離れるのは本当に残念だけど…実はここんとこ、ずーっとずーっと悩んでたんだけど…{40}{81}やっぱり留学することに決めました。	I'm really sad to be apart from you... Actually, I've been agonizing over it for a long, long time... but I've decided to go after all.	2	dialogue		1	GAME16.SZ#92
-10273	…少しくらいは、あなたも寂しがってくれてるって自信持っていいわよね?	...I can be confident that you'll miss me at least a little, right?	2	dialogue		1	GAME16.SZ#93
+10273	…少しくらいは、あなたも寂しがってくれてるって自信持っていいわよね?	...I'm sure you'll miss me at least a little, right?	2	dialogue		1	GAME16.SZ#93
 10274	だから…。ゴメンナサイ。	So... Gomen nasai. I'm sorry.	2	dialogue		1	GAME16.SZ#94
 10275	いつだったか、水彩画のコンクールの時の話したと思います。最後にその時の話をさせてください。	I think I told you once about the watercolor contest. Let me tell you about it one last time.	2	dialogue		1	GAME16.SZ#95
 10276	私はあの時、友達の顔の絵を描いて入選しました。自分でもけっこう自信作だったから、すごくうれしかった。	Back then, I painted a portrait of a friend and won a prize. I was really proud of it myself, so I was so happy.	2	dialogue		1	GAME16.SZ#96
@@ -10340,7 +10340,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10339	投票の結果、俺達「彩」は、辛くも優勝を射止める事ができた。	When the votes were counted, Irodori barely managed to take first place.	1	dialogue		1	GAME16.SZ#164
 10340	大方の予想では「彩」の人気がダントツだろう、との話だったが…	Most people had expected Irodori to win by a landslide, but...	1	dialogue		1	GAME16.SZ#165
 10341	俺達と同じく校内人気のアマチュアバンド「フォーチュン」と…	apparently the popular school band Fortune, just like us...	1	dialogue		1	GAME16.SZ#166
-10342	そして全くの伏兵だったサッカー部代表が健闘したためらしい。	and the soccer club entry, a total dark horse, put up a good fight.	1	dialogue		1	GAME16.SZ#167
+10342	そして全くの伏兵だったサッカー部代表が健闘したためらしい。	and the soccer team entry, a total dark horse, put up a good fight.	1	dialogue		1	GAME16.SZ#167
 10343	そして文化祭は終了した。	And then the festival was over.	1	dialogue		1	GAME16.SZ#168
 10344	よかったのかな…。これで…。	Was it... really okay like this...	1	dialogue		1	GAME16.SZ#169
 10345	おい。	Hey.	4	dialogue		1	GAME16.SZ#170
@@ -10361,8 +10361,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10360	おもしろそうだね、見に行ってみようか?	Sounds fun. Want to go check it out?	1	dialogue		1	GAME17.SZ#9
 10361	せっかくだから、「参加」しに行きましょうよ。	Since we're here, let's go "join in."	2	dialogue		1	GAME17.SZ#10
 10362	参加って…カメラ持ってないよ?	Join in... I don't have a camera.	1	dialogue		1	GAME17.SZ#11
-10363	そんなのなんとかなるわよ。	We'll figure something out.	2	dialogue		1	GAME17.SZ#12
-10364	なんとかって…。はいはい。	Figure something out... Okay, okay.	1	dialogue		1	GAME17.SZ#13
+10363	そんなのなんとかなるわよ。	We'll manage somehow.	2	dialogue		1	GAME17.SZ#12
+10364	なんとかって…。はいはい。	Manage somehow... Okay, okay.	1	dialogue		1	GAME17.SZ#13
 10365	駅前に戻ってきたぞ。	We're back in front of the station.	1	dialogue		1	GAME17.SZ#14
 10366	ねえ。美術館行きましょうよ。	Hey. Let's go to the museum.	2	dialogue		1	GAME17.SZ#15
 10367	写真コンテスト、行かない?	Want to go to the photo contest?	2	dialogue		1	GAME17.SZ#16
@@ -10397,7 +10397,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10396	う、うん…。（なんか納得できないなあ）	O-okay... (Somehow I'm not convinced.)	1	dialogue		1	GAME17.SZ#50
 10397	ゴメン!!寝坊しちゃった。	Sorry!! I overslept.	1	dialogue		1	GAME17.SZ#51
 10398	ホントに悪かったって思ってる?	Do you really feel bad?	2	dialogue		1	GAME17.SZ#52
-10399	思ってる!ゴメン!	I do! Sorry!	1	dialogue		1	GAME17.SZ#53
+10399	思ってる!ゴメン!	I am! Sorry!	1	dialogue		1	GAME17.SZ#53
 10400	ゴメン!	Sorry!	1	dialogue		1	GAME17.SZ#54
 10401	…。じゃ、いいわ。今日のところは許してあげる!	... Okay, fine. I'll forgive you for today!	2	dialogue		1	GAME17.SZ#55
 10402	待ち合わせ時間過ぎちゃったけど、#片桐さん#来ないなぁ。	It's past our meeting time, but #片桐さん# isn't here...	1	dialogue		1	GAME17.SZ#56
@@ -10566,7 +10566,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10565	え!…そ、そんなのいるの!	What! ...Y-you need one of those!?	1	dialogue		1	GAME18.SZ#8
 10566	Just a Joke! 冗談よ。決まってるじゃない。	Joudan, just a joke! Obviously.	2	dialogue		1	GAME18.SZ#9
 10567	お、脅かすなよ…。	D-don't scare me like that...	1	dialogue		1	GAME18.SZ#10
-10568	大丈夫よ!そんなに堅く考えないで。Take it easy. もっと気楽に行きましょう?	It's fine! Don't take it so seriously. Take it easy. Let's relax a little?	2	dialogue		1	GAME18.SZ#11
+10568	大丈夫よ!そんなに堅く考えないで。Take it easy. もっと気楽に行きましょう?	It's fine! Don't take it so seriously. Take it easy. Why don't we relax a little?	2	dialogue		1	GAME18.SZ#11
 10569	…。うん。わかったよ。	... Okay. Got it.	1	dialogue		1	GAME18.SZ#12
 10570	美術館に戻ったぞ。	I'm back at the museum.	1	dialogue		1	GAME18.SZ#13
 10571	キレイな建物だなぁ…。	What a beautiful building...	1	dialogue		1	GAME18.SZ#15
@@ -10771,7 +10771,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10770	よく出来た贋作は本物と区別がつかないっていうからねー。	They say a well-made forgery can't be told apart from the real thing.	2	dialogue		1	GAME1B.SZ#28
 10771	えっと…説明書きによると…。	Let's see... according to the description...	1	dialogue		1	GAME1B.SZ#29
 10772	…。へえ、でもこの右と左の絵、5つも目で見てわかる違いがあるんだって。	... Huh, but it says these left and right paintings have five differences you can see with your eyes.	1	dialogue		1	GAME1B.SZ#30
-10773	へえ…。どこだろ?	Huh... Where?	2	dialogue		1	GAME1B.SZ#31
+10773	へえ…。どこだろ?	Huh... Where are they?	2	dialogue		1	GAME1B.SZ#31
 10774	うーん…。わからないなぁ…。	Hmm... I can't tell...	1	dialogue		1	GAME1B.SZ#32
 10775	ねえねえ。それじゃ、どちらが先に違いを見付けるか競争しない?	Hey, hey. Then want to race to see who finds the differences first?	2	dialogue		1	GAME1B.SZ#33
 10776	お、いいね。	Oh, sounds good.	1	dialogue		1	GAME1B.SZ#34
@@ -10806,7 +10806,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10805	一回休憩しよう。	Let's take a break.	1	dialogue		1	GAME1B.SZ#63
 10806	そうね。そうしましょう。	Sure. Let's do that.	2	dialogue		1	GAME1B.SZ#64
 10807	どこどこ?…あ!本当だ!すごいすごい!私には全然わからなかったわー。	Where, where? ...Oh! You're right! Amazing! I couldn't tell at all.	2	dialogue		1	GAME1B.SZ#65
-10808	ふっふっふ。これで後4つだな。	Heh heh heh. Four to go.	1	dialogue		1	GAME1B.SZ#66
+10808	ふっふっふ。これで後4つだな。	Heh-heh-heh. Four to go.	1	dialogue		1	GAME1B.SZ#66
 10809	どこどこ?…あ!本当だ!	Where, where? ...Oh! You're right!	2	dialogue		1	GAME1B.SZ#67
 10810	これで後3つ。	Three to go.	1	dialogue		1	GAME1B.SZ#68
 10811	どこどこ?…あ!本当!うーん。ここが違うって言われたらわかるんだけど…。	Where, where? ...Oh! You're right! Hmm. When you point it out, I can tell, but...	2	dialogue		1	GAME1B.SZ#69
@@ -10838,7 +10838,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10837	うーむ。俺もよくわからないなぁ…。一度休憩するか。	Hmm. I can't tell either... Let's take a break.	1	dialogue		1	GAME1B.SZ#95
 10838	All right! そうしましょう。	All right! Let's do that.	2	dialogue		1	GAME1B.SZ#96
 10839	どこどこ?…あ!本当!すごいわねー。全部見つけたじゃない!	Where, where? ...Oh! You're right! Amazing. You found them all!	2	dialogue		1	GAME1B.SZ#97
-10840	へっへっへ。#片桐さん#一つも見つけてないんじゃない?	Heh heh heh. You didn't find a single one, #片桐さん#, did you?	1	dialogue		1	GAME1B.SZ#98
+10840	へっへっへ。#片桐さん#一つも見つけてないんじゃない?	Heh-heh-heh. You didn't find a single one, #片桐さん#, did you?	1	dialogue		1	GAME1B.SZ#98
 10841	私も探してたのよ?…うーん。もうちょっと時間があったら私の方が先に見つけてたのに…。	I was looking too, you know? ...Hmm. With a little more time, I'd have found them first...	2	dialogue		1	GAME1B.SZ#99
 10842	ふふ…。残念でした。	Heh... Too bad.	1	dialogue		1	GAME1B.SZ#100
 10843	…さてさて。それじゃご褒美は何くれるのかな?確かパーフェクト賞は…。	...Now then. So what's my reward? I believe the prize for a perfect score is...	1	dialogue		1	GAME1B.SZ#101
@@ -10852,7 +10852,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10851	キスでしょう。	A kiss, of course.	1	dialogue		1	GAME1B.SZ#109
 10852	キ、キス!?何言ってるのよ、もう…。	A k-kiss!? What are you saying, geez...	2	dialogue		1	GAME1B.SZ#110
 10853	ダメか、やっぱり…。	No good, huh...	1	dialogue		1	GAME1B.SZ#111
-10854	あったりまえでしょう!?	Of course not!?	2	dialogue		1	GAME1B.SZ#112
+10854	あったりまえでしょう!?	Of course not!	2	dialogue		1	GAME1B.SZ#112
 10855	なーんだ。	Aw, shucks.	1	dialogue		1	GAME1B.SZ#113
 10856	はい。聞くだけ聞いたから、これでおしまいね。	Okay. I heard you out, so that's that.	2	dialogue		1	GAME1B.SZ#114
 10857	ちぇ!	Darn!	1	dialogue		1	GAME1B.SZ#115
@@ -10868,7 +10868,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10867	そんなわけないじゃない。	Of course not.	2	dialogue		1	GAME1B.SZ#126
 10868	はい。もうおしまい。聞くだけ聞いたからね?	Okay. That's that. I heard you out, right?	2	dialogue		1	GAME1B.SZ#128
 10869	どこどこ?…あ!本当!すごーい。また全部見つけた!	Where, where? ...Oh! You're right! Amazing. You found them all again!	2	dialogue		1	GAME1B.SZ#129
-10870	ふっふっふ。簡単だね!	Heh heh heh. Easy!	1	dialogue		1	GAME1B.SZ#130
+10870	ふっふっふ。簡単だね!	Heh-heh-heh. Easy!	1	dialogue		1	GAME1B.SZ#130
 10871	…さてさて。それじゃ今度こそご褒美は何くれるのかな?確かパーフェクト賞は…。	...Now then. So this time what's my reward? I believe the prize for a perfect score is...	1	dialogue		1	GAME1B.SZ#131
 10872	だ{40}{81}か{40}{81}ら。誰もそんなこと言ってな{40}{81}い{40}{81}の!	Like I s-a-i-d. Nobody said anything about that!	2	dialogue		1	GAME1B.SZ#132
 10873	なーんだ。…がっくり。	Aw, shucks... How disappointing.	1	dialogue		1	GAME1B.SZ#133
@@ -10973,7 +10973,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10972	え?まだ何も頼んでないわよ…。もしかしてこういうところ苦手だったの?	Huh? We haven't ordered anything yet... Are you not comfortable in places like this?	2	dialogue		1	GAME1C.SZ#103
 10973	うん ちょっとね	Yeah, a bit		fixed	16	1	GAME1C.SZ#104
 10974	うん。ちょっとね。	Yeah. A bit.	1	dialogue		1	GAME1C.SZ#105
-10975	そっか…。Sorry、ゴメンね。じゃあ、出ましょう?	I see... Gomen, sorry. Let's go, then?	2	dialogue		1	GAME1C.SZ#106
+10975	そっか…。Sorry、ゴメンね。じゃあ、出ましょう?	I see... Gomen, sorry. Shall we go, then?	2	dialogue		1	GAME1C.SZ#106
 10976	ノドかわいてなかったんだ	I wasn't thirsty		fixed	24	1	GAME1C.SZ#107
 10977	ノドかわいてなかったんだ。また来よう。	I wasn't thirsty. Let's come again.	1	dialogue		1	GAME1C.SZ#108
 10978	そうだったんだ。じゃあ、出ましょう?	Oh, I see. Let's go, then?	2	dialogue		1	GAME1C.SZ#109
@@ -10981,9 +10981,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10980	そんなことないよ。やっぱりいよう。	It's not that. Let's stay.	1	dialogue		1	GAME1C.SZ#111
 10981	そう?落ちつかないの?	Really? Can't relax?	2	dialogue		1	GAME1C.SZ#112
 10982	ちょっとね。あんまり喫茶店とか来ないから。	A little. I don't go to cafes much.	1	dialogue		1	GAME1C.SZ#113
-10983	まだ頼んだものが来てないわよ。もう少しいましょう?	Our order hasn't come yet. Let's stay a little longer?	2	dialogue		1	GAME1C.SZ#114
+10983	まだ頼んだものが来てないわよ。もう少しいましょう?	Our order hasn't come yet. Why don't we stay a little longer?	2	dialogue		1	GAME1C.SZ#114
 10984	まだ頼んだものが来てないわよ。	Our order hasn't come yet.	2	dialogue		1	GAME1C.SZ#115
-10985	そうね、たくさんTalkもできたし楽しかったわ。さ、行きましょう?	Sure, we got to talk a lot, it was fun. Come on, let's go?	2	dialogue		1	GAME1C.SZ#116
+10985	そうね、たくさんTalkもできたし楽しかったわ。さ、行きましょう?	Sure, we got to talk a lot, it was fun. Come on, shall we go?	2	dialogue		1	GAME1C.SZ#116
 10986	そうね、行きましょうか?	Sure, shall we go?	2	dialogue		1	GAME1C.SZ#117
 10987	コーヒーかな	Coffee		fixed	12	1	GAME1C.SZ#118
 10988	チョコレートパフェかな	Chocolate parfait		fixed	22	1	GAME1C.SZ#119
@@ -11072,7 +11072,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11071	きれいな空だ。日当たりもいいし、格好の撮影日和だな。	What a pretty sky. It's sunny, too. Perfect weather for photos.	1	dialogue		1	GAME1D.SZ#30
 11072	うーん、他のみんながライバルに見えてくるな。	Hmm, everyone else is starting to look like a rival.	1	dialogue		1	GAME1D.SZ#31
 11073	みんなどのあたりで写真を撮ってるんだろう。	Where is everyone taking their pictures?	1	dialogue		1	GAME1D.SZ#32
-11074	写真コンテストの参加者みたいだな。	Seem to be people in the photo contest.	1	dialogue		1	GAME1D.SZ#33
+11074	写真コンテストの参加者みたいだな。	They seem to be entering the photo contest.	1	dialogue		1	GAME1D.SZ#33
 11075	写真コンテストに参加する人、結構多いみたいだな。	Lots of people seem to be entering the photo contest.	1	dialogue		1	GAME1D.SZ#34
 11076	ここで受付をしているみたいだな。	Seems this is where you sign up.	1	dialogue		1	GAME1D.SZ#35
 11077	ほら、参加しましょう?すみませーん!	Come on, let's enter? Excuse me!	2	dialogue		1	GAME1D.SZ#36
@@ -11266,7 +11266,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11265	やっぱり着替えてないなあ。	She still hasn't changed.	1	dialogue		1	GAME1E.SZ#52
 11266	残念ねぇ。占いにあんなこと書いてなければOKだったのにねー。	Such a shame. If my horoscope hadn't said that, it would've been OK.	2	dialogue		1	GAME1E.SZ#53
 11267	#片桐さん#、一緒に泳ごうよ。	#片桐さん#, come swim with me.	1	dialogue		1	GAME1E.SZ#54
-11268	遠慮しておくわ。いいのよ、私のこと気にしないで泳いできて?	I'll pass. It's fine, don't worry about me, go swim?	2	dialogue		1	GAME1E.SZ#55
+11268	遠慮しておくわ。いいのよ、私のこと気にしないで泳いできて?	I'll pass. It's fine, don't worry about me, go swim.	2	dialogue		1	GAME1E.SZ#55
 11269	面白くないなぁ。	This is no fun.	1	dialogue		1	GAME1E.SZ#56
 11270	…ふう。…あ!…ふふふ。Non, non, non!	...Phew. ...Ah! ...Hehehe. Non, non, non!	2	dialogue		1	GAME1E.SZ#57
 11271	あなたね。ただで私のナイスバディを見ようったって、世の中そーんなに甘くはないわよ?	You know, if you think you can see my nice body for free, the world's not that easy, okay?	2	dialogue		1	GAME1E.SZ#58
@@ -11291,7 +11291,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11290	#片桐さん#、やっぱり一緒に泳ごうよ。	#片桐さん#, come swim with me after all.	1	dialogue		1	GAME1E.SZ#79
 11291	それはもう一度チャレンジするっていうことね?	So that means you'll try the challenge again?	2	dialogue		1	GAME1E.SZ#80
 11292	仕方ないなぁ…。よーし。今度こそ!	Oh, fine... All right. This time for sure!	1	dialogue		1	GAME1E.SZ#81
-11293	ふふふ…。出来るものならやってみなさい?	Hehehe... Try it if you can?	2	dialogue		1	GAME1E.SZ#82
+11293	ふふふ…。出来るものならやってみなさい?	Hehehe... Try it if you can!	2	dialogue		1	GAME1E.SZ#82
 11294	そ、それはもう一度チャレンジするっていうこと?	S-so that means you'll try the challenge again?	2	dialogue		1	GAME1E.SZ#83
 11295	うん!今度こそやるぞ!	Yeah! This time I'll do it!	1	dialogue		1	GAME1E.SZ#84
 11296	さ、さっきはちょっといいところまで行ったわね…。ま、ほどほどに頑張ってね?	Y-you got pretty far last time... Well, don't try too hard, okay?	2	dialogue		1	GAME1E.SZ#85
@@ -11326,7 +11326,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11325	う、うん…。気合い入ってるなぁ。	O-okay... You're really psyched up.	1	dialogue		1	GAME1E.SZ#123
 11326	当たり前じゃない!	Of course!	2	dialogue		1	GAME1E.SZ#124
 11327	…ああー!	...Aaah!	2	dialogue		1	GAME1E.SZ#125
-11328	ここ!足つかない!	Here! I can't touch the bottom!	2	dialogue		1	GAME1E.SZ#127
+11328	ここ!足つかない!	It's deep here! I can't touch the bottom!	2	dialogue		1	GAME1E.SZ#127
 11329	大丈夫だって!!	It's fine!!	1	dialogue		1	GAME1E.SZ#128
 11330	もう…仕方ないなぁ…。	Geez... oh well...	2	dialogue		1	GAME1E.SZ#129
 11331	ちょ、ちょっと。私から離れないでよ?手離しちゃダメよ?	H-hey. Don't leave me, okay? Don't let go of my hand!	2	dialogue		1	GAME1E.SZ#130
@@ -11399,7 +11399,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11398	え…はは…。#片桐さん#は…今日は元気なんだね。	Huh... haha... You're... in a good mood today, #片桐さん#.	1	dialogue		1	GAME1F.SZ#11
 11399	私?ええ、元気よ。どうして?	Me? Yeah, I'm good. Why?	2	dialogue		1	GAME1F.SZ#12
 11400	だって…最近…。	Well... lately...	1	dialogue		1	GAME1F.SZ#13
-11401	…ま、昔の事はもういいじゃない!さてと。それじゃ行きましょうか!	...Oh, forget about the past! Okay. Shall we go, then!	2	dialogue		1	GAME1F.SZ#15
+11401	…ま、昔の事はもういいじゃない!さてと。それじゃ行きましょうか!	...Oh, forget about the past! Okay. Shall we go, then?	2	dialogue		1	GAME1F.SZ#15
 11402	…。どこへ?	... Where?	1	dialogue		1	GAME1F.SZ#16
 11403	デートよ。デ{40}{81}エ{40}{81}ト!言ったでしょ?	On a date. A d-a-t-e! I told you, didn't I?	2	dialogue		1	GAME1F.SZ#17
 11404	あのね。今日はもう行く場所決めてるのよ。まず、映画見て、喫茶店行って、買い物して…。	Listen. I already decided where we're going today. First a movie, then a cafe, then shopping...	2	dialogue		1	GAME1F.SZ#18
@@ -11451,7 +11451,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11450	もう次行くの?	On to the next place already?	1	dialogue		1	GAME1F.SZ#79
 11451	ふふ…。いろいろ考えちゃう時はね。動き回ってる方がいいのよ。さ、行くわよ?	Hehe... When you've got a lot on your mind, it's better to keep moving. Come on, let's go?	2	dialogue		1	GAME1F.SZ#80
 11452	（回想）どうして私じゃダメなんですか…?どうして、片桐さんじゃなきゃダメなんですか…?	Why can't it be me...? Why does it have to be Katagiri-san...?	3	dialogue		1	GAME1F.SZ#81
-11453	（回想）ねえ先輩…どうして私じゃダメなんですか!?ねえ、どうして!?	Hey, Senpai... why can't it be me!? Tell me, why!?	3	dialogue		1	GAME1F.SZ#82
+11453	（回想）ねえ先輩…どうして私じゃダメなんですか!?ねえ、どうして!?	Hey, senpai... why can't it be me!? Tell me, why!?	3	dialogue		1	GAME1F.SZ#82
 11454	…。確かにそうだ…。もう、考えるのはよそう…。	... She's right... I'll stop thinking about it...	1	dialogue		1	GAME1F.SZ#83
 11455	それから俺達は夕方までいろいろなところに遊びに行った。	After that, we went all over the place until evening.	1	dialogue		1	GAME1F.SZ#84
 11456	ゲームセンター、アイスクリーム屋、ギターショップ…。	The arcade, an ice cream shop, a guitar shop...	1	dialogue		1	GAME1F.SZ#85
@@ -11522,7 +11522,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11521	（回想）俺はお前の作る歌は好きだぜ。だから、お前にまかせてるんだ。	I like the songs you write. That's why I leave it to you.	5	dialogue		1	GAME1F.SZ#158
 11522	俺の歌…。俺の作りたい歌…。	My song... The song I want to write...	1	dialogue		1	GAME1F.SZ#159
 11523	（回想）お前に言われたかねぇって言ってんだよ!だいたい、何でこういう雰囲気になってるか、わかってんのかよ!	I'm saying I don't want to hear it from you! Do you even get why things are like this!	4	dialogue		1	GAME1F.SZ#160
-11524	（回想）どうして私じゃダメなんですか…?ねえ先輩…どうして私じゃダメなんですか!?	Why can't it be me...? Hey, Senpai... why can't it be me!?	3	dialogue		1	GAME1F.SZ#161
+11524	（回想）どうして私じゃダメなんですか…?ねえ先輩…どうして私じゃダメなんですか!?	Why can't it be me...? Hey, senpai... why can't it be me!?	3	dialogue		1	GAME1F.SZ#161
 11525	…。やっぱり…歌は最後まで作ろう。	... I'll finish the song after all.	1	dialogue		1	GAME1F.SZ#162
 11526	自分勝手かもしれないけど、これくらいでしか…	It might be selfish, but this is the only way...	1	dialogue		1	GAME1F.SZ#163
 11527	せめてこの歌を本当に納得できるものに仕上げることくらいしか…	The only thing I can do... is finish this song so I'm truly satisfied with it...	1	dialogue		1	GAME1F.SZ#164
@@ -11578,7 +11578,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11577	俺達の…思い出の曲だ。	It's our... song of memories.	1	dialogue		1	GAME1F.SZ#221
 11578	一番最初に見て欲しいのは…やっぱり彼女だ。	The person I want to see it first... is her, after all.	1	dialogue		1	GAME1F.SZ#222
 11579	まだ起きてる時間じゃないとは思うけど…	I doubt she's awake yet, but...	1	dialogue		1	GAME1F.SZ#223
-11580	その時は郵便受けにでもいれてくればいい。彼女に渡しに行こう。#N…どうせもう眠れやしない。	if so, I can just put it in her mailbox. I'll go give it to her.|...I can't sleep now anyway.	1	dialogue		1	GAME1F.SZ#224
+11580	その時は郵便受けにでもいれてくればいい。彼女に渡しに行こう。#N…どうせもう眠れやしない。	if she isn't, I can just put it in her mailbox. I'll go give it to her.|...I can't sleep now anyway.	1	dialogue		1	GAME1F.SZ#224
 11581	…まだ起きてないか。当然だな…。	...She's not up yet. Of course...	1	dialogue		1	GAME1F.SZ#225
 11582	やっぱり、もう一度アイツらのところに行こう。	I'll go see those guys one more time after all.	1	dialogue		1	GAME1F.SZ#226
 11583	もう一度行って…	I'll go one more time...	1	dialogue		1	GAME1F.SZ#227
@@ -11586,7 +11586,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11585	よいしょっと…。さてと何食べようかな。	Hup... Now, what should I eat?	1	dialogue		1	GAME20.SZ#1
 11586	私買ってくるわ。何がいい?	I'll go buy it. What do you want?	2	dialogue		1	GAME20.SZ#2
 11587	あ、俺が行くよ。	Oh, I'll go.	1	dialogue		1	GAME20.SZ#3
-11588	いいの、いいの。今日は私にご馳走させて?何にする?	It's fine, it's fine. Let me treat you today? What'll you have?	2	dialogue		1	GAME20.SZ#4
+11588	いいの、いいの。今日は私にご馳走させて?何にする?	It's fine, it's fine. Why don't you let me treat you today? What'll you have?	2	dialogue		1	GAME20.SZ#4
 11589	普通のハンバーガーを	A regular burger		fixed	20	1	GAME20.SZ#6
 11590	とにかくボリュームがあるヤツ	Something big and filling		fixed	28	1	GAME20.SZ#7
 11591	#片桐さん#と同じのでいいよ	Same as #片桐さん#		fixed	28	1	GAME20.SZ#8
@@ -11638,7 +11638,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11637	そろそろ帰ろうかと思ったけど…もう少し話をしようかな。	I thought about heading home, but... maybe I'll talk a little longer.	1	dialogue		1	GAME20.SZ#59
 11638	#片桐さん#…まだかな…?	Is #片桐さん#... back yet...?	1	dialogue		1	GAME20.SZ#60
 11639	けっこう、長くいるわね。そろそろ帰ろうか?	We've been here quite a while. Shall we head home?	2	dialogue		1	GAME20.SZ#61
-11640	そろそろ帰りましょう?	Let's head home soon?	2	dialogue		1	GAME20.SZ#62
+11640	そろそろ帰りましょう?	Shall we head home soon?	2	dialogue		1	GAME20.SZ#62
 11641	（#片桐さん#だ。屋上ではどんなコなんだ?とか思ってたけど、誤解だったんだな）	(It's #片桐さん#. On the roof I wondered what kind of girl she was, but I had her wrong.)	1	dialogue		1	GAME20.SZ#64
 11642	いや、#片桐さん#と屋上で会った時のことを思い出していたんだ。	No, I was just remembering when I met you on the roof, #片桐さん#.	1	dialogue		1	GAME20.SZ#66
 11643	ふふ、ついこの前のことなのになんだか遠い昔のことみたいね。	Hehe, it was just the other day, but it feels like ages ago.	2	dialogue		1	GAME20.SZ#67
@@ -11682,7 +11682,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11681	Yes! 大好きなの。	Yes! Daisuki, I love them.	2	dialogue		1	GAME20.SZ#105
 11682	…ここか、康司の言ってたスタジオって…。ずいぶんキレイなスタジオだなあ…。	...So this is the studio Koji was talking about... What a nice studio...	1	dialogue		1	GAME21.SZ#1
 11683	みんなは…あ、鈴音ちゃん、康司!	Where is everyone... oh, Suzune-chan, Koji!	1	dialogue		1	GAME21.SZ#2
-11684	先輩、おはようございます。	Good morning, Senpai.	3	dialogue		1	GAME21.SZ#3
+11684	先輩、おはようございます。	Good morning, senpai.	3	dialogue		1	GAME21.SZ#3
 11685	鈴音ちゃん…（今日は元気だな…）	Suzune-chan... (She seems cheerful today...)	1	dialogue		1	GAME21.SZ#4
 11686	おはよう。巧実は…。#Nおい、康司?巧実はまだか?	Morning. Takumi is...|Hey, Koji? Isn't Takumi here yet?	1	dialogue		1	GAME21.SZ#5
 11687	ま、いつものことだ。	Well, same as always.	5	dialogue		1	GAME21.SZ#6
@@ -11719,7 +11719,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11718	康司も中で待ってろっていったし…大丈夫だろ。	Koji said to wait inside... it should be fine.	1	dialogue		1	GAME21.SZ#43
 11719	それはそうですけど…。	That's true, but...	3	dialogue		1	GAME21.SZ#44
 11720	どうしたの?巧実が心配?	What's wrong? Worried about Takumi?	1	dialogue		1	GAME21.SZ#45
-11721	いえ…そうじゃなくて…。いえ…やっぱりいいです。入りましょう?	No... it's not that... No... never mind. Let's go in?	3	dialogue		1	GAME21.SZ#46
+11721	いえ…そうじゃなくて…。いえ…やっぱりいいです。入りましょう?	No... it's not that... No... never mind. Shall we go in?	3	dialogue		1	GAME21.SZ#46
 11722	そろそろ中に入ろうか。	Shall we go inside?	1	dialogue		1	GAME21.SZ#48
 11723	そうですね。中で待ってましょうか。	Okay. Let's wait inside.	3	dialogue		1	GAME21.SZ#49
 11724	そろそろ中に入ろう。	Let's go inside.	1	dialogue		1	GAME21.SZ#51
@@ -11735,7 +11735,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11734	遅いな…。こうしてても仕方ないし、新曲の方仕上げるとするかな。	He's late... No use just waiting. Maybe I'll finish up the new song.	1	dialogue		2	GAME21.SZ#62
 11735	遅いな…。待合い室に戻ってみるかな。	He's late... Maybe I'll go back to the waiting room.	1	dialogue		2	GAME21.SZ#63
 11736	先輩、そろそろ練習しませんか?	Senpai, shall we practice soon?	3	dialogue		3	GAME21.SZ#64
-11737	先輩、そろそろ練習しましょう?	Senpai, let's practice soon?	3	dialogue		3	GAME21.SZ#65
+11737	先輩、そろそろ練習しましょう?	Senpai, shall we practice soon?	3	dialogue		3	GAME21.SZ#65
 11738	巧実遅いな…。康司に聞いてみようかな。何か連絡があったかもしれないし。	Takumi's late... Maybe I'll ask Koji. Maybe he heard something.	1	dialogue		2	GAME21.SZ#66
 11739	巧実遅いな…。こうしてても仕方ないし、新曲の方仕上げるとするかな。	Takumi's late... No use just waiting. Maybe I'll finish up the new song.	1	dialogue		2	GAME21.SZ#67
 11740	巧実遅いな…。待合い室に戻ってみるかな。	Takumi's late... Maybe I'll go back to the waiting room.	1	dialogue		2	GAME21.SZ#68
@@ -11756,7 +11756,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11755	あ、別にどちらでもいいけど…。	Oh, either's fine, really...	1	dialogue		3	GAME21.SZ#648
 11756	いえ。…じゃ、います。	No. ...Then I'll stay.	3	dialogue		3	GAME21.SZ#649
 11757	それじゃ…先輩。がんばってください。	Well then... Senpai. Good luck.	3	dialogue		3	GAME21.SZ#650
-11758	…。へえ、先輩いつもそうやって曲をつくってたんですね。	... Wow, so this is how you always write songs, Senpai.	3	dialogue		3	GAME21.SZ#652
+11758	…。へえ、先輩いつもそうやって曲をつくってたんですね。	... Wow, so this is how you always write songs, senpai.	3	dialogue		3	GAME21.SZ#652
 11759	まあね。…恥ずかしいな。	Pretty much. ...It's embarrassing.	1	dialogue		3	GAME21.SZ#653
 11760	そんな事ないです。…とてもいい曲だと思います…。	Not at all. ...I think it's a really good song...	3	dialogue		3	GAME21.SZ#654
 11761	あ、鈴音ちゃん…。	Oh, Suzune-chan...	1	dialogue		3	GAME21.SZ#656
@@ -11766,7 +11766,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11765	へえ、そうなのか…。俺達がいつも使ってるとことは大違いだな。	Huh, really... It's way different from the place we usually use.	1	dialogue		3	GAME21.SZ#660
 11766	俺達がいつも使ってるとことは大違いだな。	It's way different from the place we usually use.	1	dialogue		3	GAME21.SZ#661
 11767	ふふ…。そうですね。	Hehe... It sure is.	3	dialogue		3	GAME21.SZ#662
-11768	別に…。先輩どうしてるのかなって思って…。	Nothing... I just wondered how you were doing, Senpai...	3	dialogue		3	GAME21.SZ#664
+11768	別に…。先輩どうしてるのかなって思って…。	Nothing... I just wondered how you were doing, senpai...	3	dialogue		3	GAME21.SZ#664
 11769	元気だよ。	I'm good.	1	dialogue		3	GAME21.SZ#665
 11770	ふふ…。そうみたいですね。	Hehe... Seems like it.	3	dialogue		3	GAME21.SZ#666
 11771	やあ、鈴音ちゃん。	Hey, Suzune-chan.	1	dialogue		3	GAME21.SZ#667
@@ -11801,7 +11801,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11800	座ってると寝てしまいそうなソファがあるな。	There's a sofa that looks like it'd put you to sleep.	1	dialogue		1	GAME22.SZ#32
 11801	ふふ…。先輩、眠いんですか?	Hehe... Senpai, are you sleepy?	3	dialogue		1	GAME22.SZ#33
 11802	どんなに眠くなくても、あそこ座ったら2秒で寝るな。自信あるよ。	No matter how awake I am, I'd be asleep in two seconds on that. I guarantee it.	1	dialogue		1	GAME22.SZ#34
-11803	じゃあ、先輩はここにいてください。	Then you'd better stay right here, Senpai.	3	dialogue		1	GAME22.SZ#35
+11803	じゃあ、先輩はここにいてください。	Then you'd better stay right here, senpai.	3	dialogue		1	GAME22.SZ#35
 11804	気持ちよさそうなソファがある。	There's a comfy-looking sofa.	1	dialogue		1	GAME22.SZ#36
 11805	鈴音ちゃんがソファに座っている。	Suzune-chan's sitting on the sofa.	1	dialogue		1	GAME22.SZ#37
 11806	康司がソファに座っている。	Koji's sitting on the sofa.	1	dialogue		1	GAME22.SZ#39
@@ -11859,7 +11859,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11858	康司!	Koji!	1	dialogue		1	GAME22.SZ#99
 11859	おお。どうした?	Yeah. What's up?	5	dialogue		1	GAME22.SZ#100
 11860	巧実はまだなのかな。	Is Takumi still not here?	1	dialogue		1	GAME22.SZ#101
-11861	ああ…。俺達が来るちょっと前に連絡あったらしいけど、寝てたから今から来るとさ。	Yeah... Apparently he called a little before we got here. He was asleep, so he's coming now.	5	dialogue		1	GAME22.SZ#102
+11861	ああ…。俺達が来るちょっと前に連絡あったらしいけど、寝てたから今から来るとさ。	Yeah... Apparently he called a little before we got here. He overslept, so he's on his way now.	5	dialogue		1	GAME22.SZ#102
 11862	まったくアイツは…。	That guy, honestly...	1	dialogue		1	GAME22.SZ#103
 11863	ま、今日は夕方まで十分時間とってるから、待つとしようか。	Well, we've booked plenty of time today, until evening, so let's wait.	5	dialogue		1	GAME22.SZ#104
 11864	仕方ないな。	Can't be helped.	1	dialogue		1	GAME22.SZ#105
@@ -11896,8 +11896,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11895	どうした?早く曲作り始めたらどうだ。	What's up? Why not start writing the song?	5	dialogue		1	GAME22.SZ#140
 11896	まだ曲は作り始めないのか?	Not starting on the song yet?	5	dialogue		1	GAME22.SZ#141
 11897	そろそろ帰らないか?	Want to head home?	4,5	dialogue		1	GAME22.SZ#142
-11898	そろそろ帰ろう?	Let's head home?	5	dialogue		1	GAME22.SZ#143
-11899	そろそろ練習しよう?	Let's practice?	5	dialogue		1	GAME22.SZ#145
+11898	そろそろ帰ろう?	Shall we head home?	5	dialogue		1	GAME22.SZ#143
+11899	そろそろ練習しよう?	Shall we practice?	5	dialogue		1	GAME22.SZ#145
 11900	そろそろ帰ろうぜ?	Let's head home, huh?	4	dialogue		1	GAME22.SZ#146
 11901	…。さてと練習を始めるぞ。スタジオNo.2は…ここだな。	... Okay, let's start practice. Studio No. 2 is... here.	1	dialogue		1	GAME22.SZ#148
 11902	…。さてと練習を始めるぞ。	... Okay, let's start practice.	1	dialogue		1	GAME22.SZ#149
@@ -12118,7 +12118,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12117	えっと…	Let's see...	1,9	dialogue		2	GAME2B.SZ#1
 12118	うわ、次の人が使ってるみたいだな…。	Whoa, looks like the next people are using it...	1	dialogue		1	GAME2B.SZ#2
 12119	まいったな…。これじゃ、スタジオに入りづらいぞ…。	Oh, man... That makes it hard to go into the studio...	1	dialogue		1	GAME2B.SZ#3
-12120	（あれ?あそこに座ってるコが見てるのは…）	(Huh? What that girl sitting over there is looking at...)	1	dialogue		1	GAME2B.SZ#5
+12120	（あれ?あそこに座ってるコが見てるのは…）	(Huh? What's that girl sitting over there looking at...?)	1	dialogue		1	GAME2B.SZ#5
 12121	（俺の作曲ノートじゃないか…）	(Isn't that my songwriting notebook...)	1	dialogue		1	GAME2B.SZ#6
 12122	すいませーん。	Excuse me.	1	dialogue		1	GAME2B.SZ#7
 12123	はい、何ですか?	Yes, what is it?	14	dialogue		1	GAME2B.SZ#8
@@ -12237,7 +12237,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12236	仕事について	Her work		fixed	12	1	GAME2B.SZ#141
 12237	今日の仕事について	Today's work		fixed	18	1	GAME2B.SZ#142
 12238	今日は新曲のレコーディング?	Are you recording a new song today?	1	dialogue		1	GAME2B.SZ#143
-12239	レコーディングは随分前に終わってるんです。今日はデビューイベントに向けてのレッスンなんですよ。	The recording finished a long time ago. Today's a lesson for my debut event.	14	dialogue		1	GAME2B.SZ#144
+12239	レコーディングは随分前に終わってるんです。今日はデビューイベントに向けてのレッスンなんですよ。	The recording finished a long time ago. Today's a rehearsal for my debut event.	14	dialogue		1	GAME2B.SZ#144
 12240	へえ、リハーサルか…。	Huh, a rehearsal...	1	dialogue		1	GAME2B.SZ#145
 12241	色々調整してくださってるみたいで、今、休憩中なんです。	They seem to be adjusting all sorts of things, so I'm on break right now.	14	dialogue		1	GAME2B.SZ#146
 12242	（ずっと調節してくれてるといいな…）	(I hope they keep adjusting forever...)	1	dialogue		1	GAME2B.SZ#147
@@ -12430,10 +12430,10 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12429	俺も詩織が作ったステージでライブするの楽しみだよ。	I'm looking forward to playing on the stage you built, Shiori.	1	dialogue		1	GAME2D.SZ#76
 12430	（俺達はしばらくバンドコンテストの話をした。そして…）	(We talked for a while about the band contest. And then...)	1	dialogue		3	GAME2D.SZ#77
 12431	詩織は今日は何してたの?	What did you do today, Shiori?	1	dialogue		1	GAME2D.SZ#78
-12432	お友達と末賀（すえが）高校の文化祭を見てきたの。	I went with friends to see the festival at Sueka High.	8	dialogue		1	GAME2D.SZ#79
-12433	へえ、末賀は今日が文化祭だったのか…。どうだった?	Huh, Sueka's festival was today... How was it?	1	dialogue		1	GAME2D.SZ#80
+12432	お友達と末賀（すえが）高校の文化祭を見てきたの。	I went with friends to see the festival at Suega High.	8	dialogue		1	GAME2D.SZ#79
+12433	へえ、末賀は今日が文化祭だったのか…。どうだった?	Huh, Suega's festival was today... How was it?	1	dialogue		1	GAME2D.SZ#80
 12434	うん、結構規模が大きくて…	Well, it was pretty big...	8	dialogue		1	GAME2D.SZ#81
-12435	（詩織から、末賀高校の文化祭の話を聞いた。そして…）	(Shiori told me about the Sueka High festival. And then...)	1	dialogue		1	GAME2D.SZ#82
+12435	（詩織から、末賀高校の文化祭の話を聞いた。そして…）	(Shiori told me about the Suega High festival. And then...)	1	dialogue		1	GAME2D.SZ#82
 12436	私は、屋外ステージの設営作業に行ってたわよ。	I went to help set up the outdoor stage.	8	dialogue		1	GAME2D.SZ#83
 12437	へえ、休みの日も行ってるんだ?	Wow, even on your day off?	1	dialogue		1	GAME2D.SZ#84
 12438	一日でも時間が惜しいから…	Every day counts...	8	dialogue		1	GAME2D.SZ#85
@@ -12559,9 +12559,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12558	今日やらされ…やらせてもらったゲーム、すごくいいデキだったよ。	The game you made me... let me play today was really well done.	1	dialogue		1	GAME2F.SZ#19
 12559	ゲームじゃないって言わなかったかしら。	Didn't I tell you it's not a game?	10	dialogue		1	GAME2F.SZ#20
 12560	ああ、えーと…	Oh, uh...	1	dialogue		1	GAME2F.SZ#21
-12561	戦闘能力判定システムよ。いい加減、覚えなさいよね。	It's a combat ability rating system. Learn it already.	10	dialogue		1	GAME2F.SZ#22
+12561	戦闘能力判定システムよ。いい加減、覚えなさいよね。	It's a combat power assessment system. Learn it already.	10	dialogue		1	GAME2F.SZ#22
 12562	ごめんごめん…。	Sorry, sorry...	1	dialogue		1	GAME2F.SZ#23
-12563	（俺達はしばらく戦闘能力判定システムについて話をした。そして…）	(We talked for a while about the combat ability rating system. And then...)	1	dialogue		1	GAME2F.SZ#24
+12563	（俺達はしばらく戦闘能力判定システムについて話をした。そして…）	(We talked for a while about the combat power assessment system. And then...)	1	dialogue		1	GAME2F.SZ#24
 12564	そう?私はそうでもなかったわ。	Was it? Not particularly for me.	10	dialogue		1	GAME2F.SZ#26
 12565	冗談よ。あなたと一緒に帰れて良かったわ。	I'm joking. I'm glad I walked home with you.	10	dialogue		1	GAME2F.SZ#28
 12566	あの子のこと忘れられそうよ。野望の達成に専念できるわ。	I think I can forget about it now. I can devote myself to achieving my ambition.	10	dialogue		1	GAME2F.SZ#30
@@ -12576,8 +12576,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12575	悪いけど、誰とも話したくないのよ…。またにしてくれない。	Sorry, but I don't want to talk to anyone... Could you make it another time?	10	dialogue		1	GAME2F.SZ#39
 12576	何か落ち込んでるみたいだな…。	She seems kind of down...	1	dialogue		1	GAME2F.SZ#41
 12577	いよいよ、明日だね、文化祭。	The festival's finally tomorrow.	1	dialogue		1	GAME2F.SZ#42
-12578	ふふ、楽しみだわ。いよいよ戦闘能力判定システムが試せるのね。	Heh heh, I can't wait. At last I can test the combat ability rating system.	10	dialogue		1	GAME2F.SZ#43
-12579	ふふ、楽しみだわ。集まった民衆達に私の力を見せつけるのよよ!	Heh heh, I can't wait. I'll show the gathered masses my power!	10	dialogue		1	GAME2F.SZ#44
+12578	ふふ、楽しみだわ。いよいよ戦闘能力判定システムが試せるのね。	Heh-heh, I can't wait. At last I can test the combat power assessment system.	10	dialogue		1	GAME2F.SZ#43
+12579	ふふ、楽しみだわ。集まった民衆達に私の力を見せつけるのよよ!	Heh-heh, I can't wait. I'll show the gathered masses my power!	10	dialogue		1	GAME2F.SZ#44
 12580	そういえば、電脳部は何を展示するのか、聞いてなかったわね…。	Come to think of it, I never heard what the computer club is exhibiting...	10	dialogue		1	GAME2F.SZ#45
 12581	そのようね。	So it seems.	10	dialogue		1	GAME2F.SZ#46
 12582	そういえば、電脳部は何を展示するのか聞いてなかったわね…。	Come to think of it, I never heard what the computer club is exhibiting...	10	dialogue		1	GAME2F.SZ#47
@@ -12591,7 +12591,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12590	そうよ。そして今も研究中なの。悪いけど切るわよ。	That's right. And I'm researching right now. Sorry, but I'm hanging up.	10	dialogue		1	GAME2F.SZ#55
 12591	紐緒さんは電脳部に移ったの?	Did you move to the computer club, Himoo-san?	1	dialogue		1	GAME2F.SZ#56
 12592	ええ、すんなり入れてもらえたわ。	Yes, they let me in without a fuss.	10	dialogue		1	GAME2F.SZ#57
-12593	ふふ、あの哀れな電脳部は私の才能が欲しくてたまらなかったそうよ。	Heh heh, it seems that pitiful computer club was desperate for my talent.	10	dialogue		1	GAME2F.SZ#59
+12593	ふふ、あの哀れな電脳部は私の才能が欲しくてたまらなかったそうよ。	Heh-heh, it seems that pitiful computer club was desperate for my talent.	10	dialogue		1	GAME2F.SZ#59
 12594	（俺達はしばらく電脳部の話をした。そして…）	(We talked for a while about the computer club. And then...)	1	dialogue		1	GAME2F.SZ#61
 12595	（俺達はしばらく電脳部について話をした。そして…）	(We talked for a while about the computer club. And then...)	1	dialogue		1	GAME2F.SZ#66
 12596	電脳部、気に入ってないみたいだけど、もうちょっと頑張ってみようよ。	You don't seem to like the computer club, but try to stick with it a bit longer.	1	dialogue		1	GAME2F.SZ#67
@@ -12604,7 +12604,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12603	プラの調子はどう?	How's Pla doing?	1	dialogue		1	GAME2F.SZ#75
 12604	つぼみがついたのよ。あの子にふさわしい、直径が195.67センチもある巨大なつぼみよ。	It's grown a bud. A giant bud, 195.67 centimeters across, worthy of it.	10	dialogue		1	GAME2F.SZ#78
 12605	あ、ずっと観察してるんだね。	Oh, so you've been watching it the whole time.	1	dialogue		1	GAME2F.SZ#80
-12606	ふふ、今日帰ったらまた成長していたわ。	Heh heh, when I got home today, it had grown again.	10	dialogue		1	GAME2F.SZ#82
+12606	ふふ、今日帰ったらまた成長していたわ。	Heh-heh, when I got home today, it had grown again.	10	dialogue		1	GAME2F.SZ#82
 12607	そ、そう…。（どれくらいになってるんだろう…）	O-oh... (How big is it now...)	1	dialogue		1	GAME2F.SZ#83
 12608	（俺達はしばらくプラの話をした。そして…）	(We talked for a while about Pla. And then...)	1	dialogue		1	GAME2F.SZ#85
 12609	そ、そうだね…。（成功しそうなのか…恐いな…）	Y-yeah... (So it might work... Scary...)	1	dialogue		1	GAME2F.SZ#88
@@ -12715,7 +12715,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12714	いや、これと言って用事は無いんだけど…。	No, it's nothing in particular...	1	dialogue		1	GAME31.SZ#13
 12715	本日は、お天気が良くて、気持ちが良かったですねぇ。	The weather was lovely today, and it felt so pleasant.	11	dialogue		1	GAME31.SZ#14
 12716	うん、そうだね。	Yeah, it was.	1	dialogue		1	GAME31.SZ#15
-12717	明日も晴れるとよろしいですねぇ。	I do hope it's sunny tomorrow as well.	11	dialogue		1	GAME31.SZ#16
+12717	明日も晴れるとよろしいですねぇ。	I do hope it is sunny tomorrow as well.	11	dialogue		1	GAME31.SZ#16
 12718	（俺達は、ぼーっと天気の話をした。そして…）	(We absent-mindedly talked about the weather. And then...)	1	dialogue		1	GAME31.SZ#17
 12719	今まで編み物を手伝っていただいてありがとうございました。	Thank you for helping me with the knitting all this time.	11	dialogue		1	GAME31.SZ#18
 12720	気にしなくていいよ。とにかく、ノルマ達成おめでとう。	Don't worry about it. Anyway, congratulations on reaching your quota.	1	dialogue		1	GAME31.SZ#19
@@ -12724,16 +12724,16 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12723	いや、俺も楽しかったし…。	No, I had fun too...	1	dialogue		1	GAME31.SZ#23
 12724	また、お暇がありましたら手伝っていただけますでしょうか?	When you have time again, might you help me once more?	11	dialogue		1	GAME31.SZ#24
 12725	ああ、もちろんだよ。	Yeah, of course.	1	dialogue		1	GAME31.SZ#25
-12726	お陰様で随分と、はかどりました。	Thanks to you, it's gone much more quickly.	11	dialogue		1	GAME31.SZ#26
+12726	お陰様で随分と、はかどりました。	Thanks to you, it has gone much more quickly.	11	dialogue		1	GAME31.SZ#26
 12727	それはよかった。	That's great.	1	dialogue		1	GAME31.SZ#27
-12728	もうすぐ、バザーに出す本数が編み上がりそうです。	I'm nearly done knitting the number for the bazaar.	11	dialogue		1	GAME31.SZ#28
+12728	もうすぐ、バザーに出す本数が編み上がりそうです。	I am nearly done knitting the number needed for the bazaar.	11	dialogue		1	GAME31.SZ#28
 12729	頑張ろうね。	Let's keep at it.	1	dialogue		1	GAME31.SZ#29
 12730	本日は楽しかったですねぇ。	Today was such fun.	11	dialogue		1	GAME31.SZ#30
 12731	楽しかった…?ああ、編み物対決ね。	Fun...? Oh, the knitting showdown.	1	dialogue		1	GAME31.SZ#31
 12732	…?ああ、編み物対決のことね。結構楽しかったよね。	...? Oh, you mean the knitting showdown. That was pretty fun.	1	dialogue		1	GAME31.SZ#33
 12733	ですけど、秋穂さんが悲しそうな顔をしていたのが気になるのですが…。	However, I am concerned that Akiho-san looked so sad...	11	dialogue		1	GAME31.SZ#34
 12734	大丈夫だよ。あれは古式さんの優しさに感動していたんだから。	It's fine. She was just moved by your kindness, Koshiki-san.	1	dialogue		1	GAME31.SZ#35
-12735	私の優しさ…ですか…?よく分かりませんねぇ。	My kindness...? I don't quite understand.	11	dialogue		1	GAME31.SZ#36
+12735	私の優しさ…ですか…?よく分かりませんねぇ。	My kindness...? I do not quite understand.	11	dialogue		1	GAME31.SZ#36
 12736	（俺達はしばらく編み物対決の話をした。そして…）	(We talked for a while about the knitting showdown. And then...)	1	dialogue		1	GAME31.SZ#37
 12737	（俺達はしばらく古式さんの料理について話をした。そして…）	(We talked for a while about Koshiki-san's cooking. And then...)	1	dialogue		1	GAME31.SZ#41
 12738	虹野さんってどんな人だったの?	What was Nijino-san like?	1	dialogue		1	GAME31.SZ#42
@@ -12741,7 +12741,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12740	はあ、そのようですねぇ。	Well, so it would seem.	11	dialogue		1	GAME31.SZ#54
 12741	そうですねぇ。	Let me see.	11	dialogue		1	GAME31.SZ#59
 12742	でも、本当にマフラー編んでもらっていいのかな?	But is it really okay for you to knit me a scarf?	1	dialogue		1	GAME31.SZ#60
-12743	早速、明日にでも毛糸を選びに行こうと思っているんですよ。	I'm thinking of going to choose the yarn first thing tomorrow.	11	dialogue		1	GAME31.SZ#61
+12743	早速、明日にでも毛糸を選びに行こうと思っているんですよ。	I am thinking of going to choose the yarn first thing tomorrow.	11	dialogue		1	GAME31.SZ#61
 12744	あ、そうなんだ。	Oh, I see.	1	dialogue		1	GAME31.SZ#62
 12745	何かお好みの色がございましたら、おっしゃってください。	If you have a color you prefer, please do tell me.	11	dialogue		1	GAME31.SZ#63
 12746	好みの色か…、そうだなぁ…	A color I like... let's see...	1	dialogue		1	GAME31.SZ#64
@@ -12774,7 +12774,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12773	編み物のことなんだけど…。間に合いそう…?	About the knitting... will you make it in time...?	1	dialogue		1	GAME31.SZ#99
 12774	はあ…、今、お父様の会社の方々に手伝っていただいているのです。	Well... right now, people from Father's company are helping me.	11	dialogue		1	GAME31.SZ#100
 12775	そ、そうなんだ…。俺が手伝わなかったから…。	O-oh, I see... Because I didn't help...	1	dialogue		1	GAME31.SZ#101
-12776	お気になさらないでください。今晩中にマフラーが500本程出来上がるそうですから。	Please don't worry about it. I'm told about 500 scarves will be finished by tonight.	11	dialogue		1	GAME31.SZ#102
+12776	お気になさらないでください。今晩中にマフラーが500本程出来上がるそうですから。	Please do not worry about it. I am told about 500 scarves will be finished by tonight.	11	dialogue		1	GAME31.SZ#102
 12777	ご、500本…。	F-five hundred...	1	dialogue		1	GAME31.SZ#103
 12778	古式さんちって、一体…。	Just what is the Koshiki family...	1	dialogue		1	GAME31.SZ#104
 12779	えっ、わ、私に何か用?	Huh, wh-what do you want with me?	2	dialogue		1	GAME32.SZ#2
@@ -12842,7 +12842,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12841	ホントごめんね。私、絵のことになると見境が無くて…。（FO開始）実はこの前も部活の時にね…（FO）	I'm really sorry. When it comes to painting, I lose all sense... Actually, the other day at club...	2	dialogue		1	GAME32.SZ#72
 12842	（しばらく絵に熱中したときの失敗話で盛り上がった…）	(We got excited for a while talking about her mishaps when she gets absorbed in painting...)	1	dialogue		1	GAME32.SZ#73
 12843	今日は猫逃がしちゃってごめんね。	Sorry I let the cat get away today.	1	dialogue		1	GAME32.SZ#74
-12844	猫…?ああ、いいのよ。別に珍しい物でもないんだし。	The cat...? Oh, it's fine. It's not like it was rare or anything.	2	dialogue		1	GAME32.SZ#75
+12844	猫…?ああ、いいのよ。別に珍しい物でもないんだし。	The cat...? Oh, it's fine. It's not like it was anything special.	2	dialogue		1	GAME32.SZ#75
 12845	#片桐さん#って、猫好きなの?	Do you like cats, #片桐さん#?	1	dialogue		1	GAME32.SZ#76
 12846	特に猫が好きって訳じゃないけど、動物って絵になるじゃない。（FO開始）最近見た絵でね…（FO）	Not cats in particular, but animals make good pictures, right? In a painting I saw recently...	2	dialogue		1	GAME32.SZ#77
 12847	（しばらく#片桐さん#と動物を描いた絵の話で盛り上がった。そして…）	(#片桐さん# and I got excited for a while talking about paintings of animals. And then...)	1	dialogue		1	GAME32.SZ#78
@@ -13001,7 +13001,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13000	特に用事じゃないんだけど…。	It's nothing in particular, but...	1	dialogue		1	GAME32.SZ#247
 13001	作曲の気分転換ね?	A break from songwriting?	2	dialogue		1	GAME32.SZ#248
 13002	まあ、そんなとこかな。	Well, something like that.	1	dialogue		1	GAME32.SZ#249
-13003	いいわよ。私で良ければ、いつでも付き合ってあげる。	Sure. If I'll do, I'll keep you company anytime.	2	dialogue		1	GAME32.SZ#250
+13003	いいわよ。私で良ければ、いつでも付き合ってあげる。	Sure. If you'll have me, I'll keep you company anytime.	2	dialogue		1	GAME32.SZ#250
 13004	そうそう、今日さ…	Oh, right, today...	1	dialogue		1	GAME32.SZ#251
 13005	（俺は今日あったことを#片桐さん#に話した。そして…）	(I told #片桐さん# about what happened today. And then...)	1	dialogue		1	GAME32.SZ#252
 13006	あら、もう随分おしゃべりしてるわね。	Oh, we've been chatting for quite a while.	2	dialogue		1	GAME32.SZ#253
@@ -13040,8 +13040,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13039	もうちょっと話してたいけど、作曲の邪魔しちゃ悪いから、もう切るわね。	I'd like to talk a little longer, but I shouldn't get in the way of your songwriting, so I'll hang up.	2	dialogue		1	GAME32.SZ#290
 13040	うん、それじゃあ、お休み。	Okay, well, good night.	1	dialogue		1	GAME32.SZ#291
 13041	作曲の邪魔しちゃ悪いから、もう切るわよ。	I shouldn't get in the way of your songwriting, so I'm hanging up.	2	dialogue		1	GAME32.SZ#292
-13042	あ、先輩、どうしたんですか?	Oh, Senpai, what's up?	3	dialogue		1	GAME33.SZ#1
-13043	はい、美咲です。ただいま留守にしています。発信音の後にお名前とご用件をお願いします。	Hello, this is the Misaki residence. We're not home right now. Please leave your name and message after the tone.	3	dialogue		1	GAME33.SZ#2
+13042	あ、先輩、どうしたんですか?	Oh, senpai, what's up?	3	dialogue		1	GAME33.SZ#1
+13043	はい、美咲です。ただいま留守にしています。発信音の後にお名前とご用件をお願いします。	Hello, this is the Misaki residence. We're not home right now. Please leave your name and a message after the tone.	3	dialogue		1	GAME33.SZ#2
 13044	ハイ、美咲です。	Hello, Misaki residence.	3	dialogue		1	GAME33.SZ#3
 13045	今日は巧実のファンに責められて困ったよ。	Takumi's fans gave me a hard time today.	1	dialogue		1	GAME33.SZ#5
 13046	すごい迫力でしたよね。	They were really intense, weren't they.	3	dialogue		1	GAME33.SZ#6
@@ -13049,7 +13049,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13048	ふふふ、気にしないでください。今はダマされて良かったなって思ってますから。	Hehehe, don't worry about it. Now I'm glad he tricked me.	3	dialogue		1	GAME33.SZ#8
 13049	まったく巧実ときたら前にも…	Honestly, that Takumi, even before...	1	dialogue		1	GAME33.SZ#9
 13050	（俺は巧実のいい加減さを幾つか実例を挙げて紹介した。そして…）	(I gave a few examples of how careless Takumi is. And then...)	1	dialogue		1	GAME33.SZ#10
-13051	あ、先輩…。	Oh, Senpai...	3,13	dialogue		2	GAME33.SZ#11
+13051	あ、先輩…。	Oh, senpai...	3,13	dialogue		2	GAME33.SZ#11
 13052	鈴音ちゃん、今日はごめんね。	Suzune-chan, sorry about today.	1	dialogue		1	GAME33.SZ#12
 13053	いえ…私こそ泣いちゃったりして…ごめんなさい。	No... I'm the one who should apologize, for crying...	3	dialogue		1	GAME33.SZ#13
 13054	鈴音ちゃん、俺のこと心配してくれてるんだね…。うれしかったよ。	Suzune-chan, you're worried about me... I was happy.	1	dialogue		1	GAME33.SZ#14
@@ -13084,7 +13084,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13083	鈴音ちゃんは今日は何をしてたの?	What did you do today, Suzune-chan?	1	dialogue		1	GAME33.SZ#49
 13084	私は、エレクトーンでバンドコンテストの練習をしてました。	I practiced for the band contest on my electric organ.	3	dialogue		1	GAME33.SZ#50
 13085	おお、さすがだね。	Wow, that's dedication.	1	dialogue		1	GAME33.SZ#51
-13086	先輩は、何をしてたんですか?	What did you do, Senpai?	3	dialogue		1	GAME33.SZ#52
+13086	先輩は、何をしてたんですか?	What did you do, senpai?	3	dialogue		1	GAME33.SZ#52
 13087	今日はちょっとね。（さすがにデートしていたとは言えないな…）	Today was... a few things. (I really can't tell her I was on a date...)	1	dialogue		1	GAME33.SZ#53
 13088	（俺は今日の出来事を#片桐さん#のことには触れずにザッと話した。そして…）	(I quickly went over my day without mentioning #片桐さん#. And then...)	1	dialogue		1	GAME33.SZ#54
 13089	今日は同じマンションの子にピアノを教えてたんです。	Today I taught piano to a girl in my apartment building.	3	dialogue		1	GAME33.SZ#55
@@ -13097,7 +13097,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13096	そ、そう。じゃあ、そろそろ切るよ。（全然話してないけどな…）	O-oh. Then I'll hang up. (We barely talked...)	1	dialogue		1	GAME33.SZ#64
 13097	ごめんなさい…。	I'm sorry...	3	dialogue		1	GAME33.SZ#65
 13098	とにかく、みんなが納得できる曲を書いてみせるよ。	Anyway, I'll write a song everyone's happy with.	1	dialogue		1	GAME33.SZ#69
-13099	先輩がそうしたいんなら…	If that's what you want, Senpai...	3	dialogue		1	GAME33.SZ#70
+13099	先輩がそうしたいんなら…	If that's what you want, senpai...	3	dialogue		1	GAME33.SZ#70
 13100	今度の新曲のことなんだけど。	It's about the new song.	1	dialogue		1	GAME33.SZ#78
 13101	あ、はい、何ですか?	Oh, yes, what is it?	3	dialogue		1	GAME33.SZ#79
 13102	鈴音ちゃんは、あの曲どう思う?	What do you think of that song, Suzune-chan?	1	dialogue		1	GAME33.SZ#80
@@ -13265,7 +13265,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13264	朝日奈、朝日奈…と。…あった、あった。耳かっぽじってよく聞けよ。	Asahina, Asahina... Found it, found it. Clean out your ears and listen up.	6	dialogue		1	GAME34.SZ#150
 13265	えっと…。朝日奈夕子。2年I組。誕生日は10月17日で、天秤座のB型。	Let's see... Yuko Asahina. Class 2-I. Birthday October 17th, a Libra, blood type B.	6	dialogue		1	GAME34.SZ#151
 13266	電話番号は◯Δ◯ー×Δ◯Δだな。	Her phone number is o^o-x^o^.	6	dialogue		1	GAME34.SZ#152
-13267	スリーサイズは上から83ー60ー86。俺達と同じでクラブには入ってない。いわゆる帰宅部だな。	Measurements, top to bottom: 83-60-86. Like us, she's not in a club. The go-home club, basically.	6	dialogue		1	GAME34.SZ#153
+13267	スリーサイズは上から83ー60ー86。俺達と同じでクラブには入ってない。いわゆる帰宅部だな。	Measurements, top to bottom: 83-60-86. Like us, she's not in a club. The Go-Home Club, basically.	6	dialogue		1	GAME34.SZ#153
 13268	趣味は遊ぶことと流行を追いかけること。感情をストレートに表すタイプで、自己中心的…と。ま、そんなとこだな。	Hobbies: having fun and chasing trends. Wears her feelings on her sleeve, self-centered... and so on. Well, that's about it.	6	dialogue		1	GAME34.SZ#154
 13269	古式ゆかりの情報	Yukari's info		fixed	16	1	GAME34.SZ#155
 13270	古式さんのことなんだけど…	It's about Koshiki-san...	1	dialogue		1	GAME34.SZ#156
@@ -13279,7 +13279,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13278	虹野、虹野…と。	Nijino, Nijino...	6	dialogue		1	GAME34.SZ#164
 13279	えっと…。虹野沙希。2年E組。1月13日生まれの山羊座で、血液型はA型。	Let's see... Saki Nijino. Class 2-E. Born January 13th, a Capricorn, blood type A.	6	dialogue		1	GAME34.SZ#165
 13280	電話番号はΔ×◯-ΔΔ××だな。	Her phone number is ^xo-^^xx.	6	dialogue		1	GAME34.SZ#166
-13281	スリーサイズは上から82-59-83。クラブはサッカー部のマネージャー。	Measurements, top to bottom: 82-59-83. Club: soccer club manager.	6	dialogue		1	GAME34.SZ#167
+13281	スリーサイズは上から82-59-83。クラブはサッカー部のマネージャー。	Measurements, top to bottom: 82-59-83. Club: soccer team manager.	6	dialogue		1	GAME34.SZ#167
 13282	運動部のアイドルで、趣味は料理。運動はやるより見るタイプ…と。まあ、そんなとこだな。	The idol of the sports clubs, hobby: cooking. More the type to watch sports than play them... and so on. Well, that's about it.	6	dialogue		1	GAME34.SZ#168
 13283	秋穂みのりの情報	Minori's info		fixed	16	1	GAME34.SZ#169
 13284	みのりちゃんのことなんだけど…。	It's about Minori-chan...	1	dialogue		1	GAME34.SZ#170
@@ -13287,7 +13287,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13286	秋穂、秋穂…と。	Akiho, Akiho...	6	dialogue		1	GAME34.SZ#172
 13287	えっと…。秋穂みのり。1年A組。誕生日は4月16日の牡羊座で、血液型はO型。	Let's see... Minori Akiho. Class 1-A. Birthday April 16th, an Aries, blood type O.	6	dialogue		1	GAME34.SZ#173
 13288	電話番号は××Δ-Δ◯×Δだな	Her phone number is xx^-^ox^.	6	dialogue		1	GAME34.SZ#174
-13289	スリーサイズは上から78-56-80。クラブはサッカー部のマネージャー。	Measurements, top to bottom: 78-56-80. Club: soccer club manager.	6	dialogue		1	GAME34.SZ#175
+13289	スリーサイズは上から78-56-80。クラブはサッカー部のマネージャー。	Measurements, top to bottom: 78-56-80. Club: soccer team manager.	6	dialogue		1	GAME34.SZ#175
 13290	趣味はウィンドウショッピングと編み物。思ったことをずけずけと言うタイプ…と。まあ、そんなとこだな。	Hobbies: window shopping and knitting. The type to say whatever's on her mind... and so on. Well, that's about it.	6	dialogue		1	GAME34.SZ#176
 13291	美咲鈴音の情報	Suzune's info		fixed	14	1	GAME34.SZ#177
 13292	鈴音ちゃんのことなんだけど…	It's about Suzune-chan...	1	dialogue		1	GAME34.SZ#178
@@ -13331,7 +13331,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13330	あ、俺、#高見#っていいますけど…。	Oh, my name's #高見#...	1	dialogue		1	GAME35.SZ#2
 13331	ああ、「彩」の…。どうしたの?	Oh, from Irodori... What's up?	15	dialogue		1	GAME35.SZ#3
 13332	用ってわけじゃないんだけど…。	It's nothing in particular, but...	1	dialogue		1	GAME35.SZ#4
-13333	バンドコンテスト、頑張ってね!サッカー部もだけど、「彩」も応援してるから!	Good luck at the band contest! I'm rooting for the soccer club, but I'm rooting for Irodori too!	15	dialogue		1	GAME35.SZ#5
+13333	バンドコンテスト、頑張ってね!サッカー部もだけど、「彩」も応援してるから!	Good luck at the band contest! I'm rooting for the soccer team, but I'm rooting for Irodori too!	15	dialogue		1	GAME35.SZ#5
 13334	うん!…なんか虹野さんに言われると力入るなぁ。	Yeah! ...Somehow hearing it from you gets me fired up, Nijino-san.	1	dialogue		1	GAME35.SZ#6
 13335	…何か言おうと思ったんだけど忘れたちゃった。それじゃ。	...I was going to say something, but I forgot. Well, bye.	1	dialogue		1	GAME35.SZ#8
 13336	ええ。お休みなさい。	Okay. Good night.	15	dialogue		1	GAME35.SZ#9
@@ -13359,15 +13359,15 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13358	…。ふう。こりゃダメだな。直接会うしかないか…。	... *Sigh*. This is hopeless. I'll have to talk to her in person...	1	dialogue		1	GAME35.SZ#35
 13359	…。先輩、しつこいですよ?	... Senpai, you're being persistent.	13	dialogue		1	GAME35.SZ#36
 13360	あ…ちょっと話を…。	Oh... just let me talk for a...	1	dialogue		1	GAME35.SZ#37
-13361	あ、先輩。どうしたんですか?	Oh, Senpai. What's up?	13	dialogue		1	GAME35.SZ#38
+13361	あ、先輩。どうしたんですか?	Oh, senpai. What's up?	13	dialogue		1	GAME35.SZ#38
 13362	あ、別に用ってほどじゃないんだけど…今日、なんか古式さんと勝負とか言ってたけど…。	Oh, it's nothing much, but... today you said something about a contest with Koshiki-san...	1	dialogue		1	GAME35.SZ#39
 13363	ああ、あれですね。…ちょっとね。	Oh, that. ...It's kind of a thing.	13	dialogue		1	GAME35.SZ#40
-13364	まあ、いいじゃないですか。あれはテニス部とサッカー部の話ですから。	Well, never mind that. That's between the tennis club and the soccer club.	13	dialogue		1	GAME35.SZ#42
+13364	まあ、いいじゃないですか。あれはテニス部とサッカー部の話ですから。	Well, never mind that. That's between the tennis club and the soccer team.	13	dialogue		1	GAME35.SZ#42
 13365	そう…。ま、いいけどね。	I see... Well, okay.	1	dialogue		1	GAME35.SZ#43
 13366	そうそう。クラブの事といえばね?…。	Oh, right. Speaking of clubs...	13	dialogue		1	GAME35.SZ#44
 13367	（俺達はクラブの話をした）	(We talked about clubs.)	1	dialogue		1	GAME35.SZ#45
 13368	あ、別に用ってほどじゃないんだけど…なんか編み物勝負で、気落ちして帰っちゃったみたいだから…。	Oh, it's nothing much, but... after the knitting contest, you seemed down when you went home...	1	dialogue		1	GAME35.SZ#46
-13369	あ、別に先輩は気にしなくていいですよ。…いい人ですよね。古式先輩って。	Oh, you don't need to worry about it, Senpai. ...She's a good person, isn't she. Koshiki-senpai.	13	dialogue		1	GAME35.SZ#47
+13369	あ、別に先輩は気にしなくていいですよ。…いい人ですよね。古式先輩って。	Oh, you don't need to worry about it, senpai. ...She's a good person, isn't she. Koshiki-senpai.	13	dialogue		1	GAME35.SZ#47
 13370	そうだね。俺の知ってる古式さんはね…。	Yeah. The Koshiki-san I know...	1	dialogue		1	GAME35.SZ#48
 13371	（俺達は古式さんの話をした）	(We talked about Koshiki-san.)	1	dialogue		1	GAME35.SZ#49
 13372	あ、別に用ってほどじゃないんだけど…編み物サークルの方はどう?	Oh, it's nothing much, but... how's the knitting circle?	1	dialogue		1	GAME35.SZ#50
@@ -13380,24 +13380,24 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13379	どう?作詞の方。	How's the lyric writing?	1	dialogue		1	GAME35.SZ#59
 13380	難しいですね…。あ、でも…何かつかめそうな感じはあるんですけど…。ちょっと質問していいですか?あのね。	It's hard... Oh, but... I feel like I'm about to get it... Can I ask you something? So...	13	dialogue		1	GAME35.SZ#60
 13381	コンテストの準備の方、どう?	How are the contest preparations?	1	dialogue		1	GAME35.SZ#61
-13382	順調ですよ。先輩は?	Going smoothly. What about you, Senpai?	13	dialogue		1	GAME35.SZ#62
+13382	順調ですよ。先輩は?	Going smoothly. What about you, senpai?	13	dialogue		1	GAME35.SZ#62
 13383	…。まあまあかな。	... So-so, I guess.	1	dialogue		1	GAME35.SZ#63
-13384	なんだ。そんな事じゃサッカー部が勝っちゃいますよ?	What? At that rate, the soccer club's going to win, you know?	13	dialogue		1	GAME35.SZ#64
+13384	なんだ。そんな事じゃサッカー部が勝っちゃいますよ?	What? At that rate, the soccer team's going to win, you know?	13	dialogue		1	GAME35.SZ#64
 13385	そうだねー。	Guess so.	1	dialogue		1	GAME35.SZ#65
 13386	冗談ですよ!ああ、コンテストの準備といえばね?	Just kidding! Oh, speaking of contest preparations...	13	dialogue		1	GAME35.SZ#66
 13387	（俺達はコンテストの準備の話をした）	(We talked about preparing for the contest.)	1	dialogue		1	GAME35.SZ#67
-13388	別に用ってほどじゃないけど。サッカー部の方はどう?	It's nothing much, but how's the soccer club?	1	dialogue		1	GAME35.SZ#68
+13388	別に用ってほどじゃないけど。サッカー部の方はどう?	It's nothing much, but how's the soccer team?	1	dialogue		1	GAME35.SZ#68
 13389	あいかわらずです。インターハイいけるといいんですけどね。…あ、インターハイといえばね?…。	Same as always. I hope we make it to the Inter-High. ...Oh, speaking of the Inter-High...	13	dialogue		1	GAME35.SZ#69
 13390	（俺達はインターハイの事について話をした）	(We talked about the Inter-High.)	1	dialogue		1	GAME35.SZ#70
 13391	その…なんて言ったらいいかわからないけど…。もう大丈夫?	Um... I don't know how to put it, but... are you okay now?	1	dialogue		1	GAME35.SZ#71
 13392	ああ…。はい!大丈夫です!ご心配をおかけしました!	Oh... Yes! I'm okay! Sorry to make you worry!	13	dialogue		1	GAME35.SZ#72
 13393	いや。俺は何もしてないけど…。	No, I didn't do anything...	1	dialogue		1	GAME35.SZ#73
-13394	虹野先輩とも、例の補欠の先輩とも、これまで通り、仲良くやっていきますから。	I'll keep getting along with Nijino-senpai, and with that bench-warmer senpai, just like before.	13	dialogue		1	GAME35.SZ#74
+13394	虹野先輩とも、例の補欠の先輩とも、これまで通り、仲良くやっていきますから。	I'll keep getting along with Nijino-senpai, and with that benchwarmer senpai, just like before.	13	dialogue		1	GAME35.SZ#74
 13395	あ、そうそう。虹野先輩といえばね?…。	Oh, right. Speaking of Nijino-senpai...	13	dialogue		1	GAME35.SZ#76
 13396	（俺達は虹野さんの話をした）	(We talked about Nijino-san.)	1	dialogue		1	GAME35.SZ#77
 13397	あ!もうこんな時間!	Ah! Look at the time!	13	dialogue		1	GAME35.SZ#78
 13398	ああ、ごめんごめん。ずいぶん長電話しちゃったね。	Oh, sorry, sorry. We talked for so long.	1	dialogue		1	GAME35.SZ#79
-13399	別に構いませんよ。…それじゃ、先輩。お休みなさい。	I don't mind. ...Well, Senpai. Good night.	13	dialogue		1	GAME35.SZ#80
+13399	別に構いませんよ。…それじゃ、先輩。お休みなさい。	I don't mind. ...Well, senpai. Good night.	13	dialogue		1	GAME35.SZ#80
 13400	ああ、またね。お休み。	Yeah, see you. Good night.	1	dialogue		1	GAME35.SZ#81
 13401	あ…もうこんな時間か。	Oh... it's this late already.	1	dialogue		1	GAME35.SZ#82
 13402	あ、本当だ。ずいぶん長く話しこんじゃいましたね。	Oh, you're right. We talked for a long time.	13	dialogue		1	GAME35.SZ#83
@@ -13413,7 +13413,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13412	気にしないで。それじゃ、また。	Don't worry about it. See you.	1	dialogue		1	GAME35.SZ#97
 13413	…。その…なんて言ったらいいかよくわからないけど…。	... Um... I don't really know how to put it, but...	1	dialogue		1	GAME35.SZ#99
 13414	その…明日、がんばれ。	Um... good luck tomorrow.	1	dialogue		1	GAME35.SZ#101
-13415	はい。ありがとうございます。…なんか一杯先輩に話したい事あるんだけど…。リハーサルが終わったら…また言いますね。	Okay. Thank you. ...There's so much I want to tell you, Senpai... After the rehearsal... I'll tell you.	13	dialogue		1	GAME35.SZ#102
+13415	はい。ありがとうございます。…なんか一杯先輩に話したい事あるんだけど…。リハーサルが終わったら…また言いますね。	Okay. Thank you. ...There's so much I want to tell you, senpai... After the rehearsal... I'll tell you.	13	dialogue		1	GAME35.SZ#102
 13416	…。あ、それじゃ。また明日。必ず行くから。	... Oh, well. See you tomorrow. I'll definitely be there.	1	dialogue		1	GAME35.SZ#104
 13417	はい。待ってます。	Okay. I'll be waiting.	13	dialogue		1	GAME35.SZ#105
 13418	それじゃ、お休み。	Well, good night.	1	dialogue		1	GAME35.SZ#106
@@ -13498,7 +13498,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 13497	ハハ…。何言ってるんだ。それじゃ、そろそろ切るぞ?	Haha... What are you saying. Well, I'm going to hang up, okay?	5	dialogue		1	GAME36.SZ#85
 13498	ああ。それじゃまたな。	Yeah. See you.	1	dialogue		1	GAME36.SZ#86
 13499	…うーん。やっぱり悩み相談室になってるなあ…。	...Hmm. It turned into an advice hotline again...	1	dialogue		1	GAME36.SZ#87
-13500	悩み事の多いヤツだ。少しは巧実を見習えよ。	You worry about a lot. Learn a thing or two from Takumi.	5	dialogue		1	GAME36.SZ#88
+13500	悩み事の多いヤツだ。少しは巧実を見習えよ。	You worry too much. Learn a thing or two from Takumi.	5	dialogue		1	GAME36.SZ#88
 13501	アイツみたいにはなりたくないさ。	I don't want to be like him.	1	dialogue		1	GAME36.SZ#89
 13502	ハハ…。それじゃな。そろそろ切るぞ。	Haha... See you. I'm going to hang up.	5	dialogue		1	GAME36.SZ#90
 13503	おお。曲作り、がんばれよ?	Yeah. Good luck with the song, okay?	5	dialogue		1	GAME36.SZ#91
