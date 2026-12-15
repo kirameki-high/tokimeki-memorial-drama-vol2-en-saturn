@@ -493,3 +493,35 @@ the boxes itself, and on confirm writes the Vol. 3 block format (count, magic 0x
 into the name blocks; `DISPLAY.BIN`'s substitution routine at 0x06039b48 (the same code as Vol. 3's
 0x0603b2c8) reads it back. The code is linked at 0x06055700, just past the original `SUBS1.BIN`.
 SH-2 pitfall: a PC-relative load (`mov.l label`, `mova`) in a branch delay slot loads the wrong address.
+
+## Mini-game graphics (tools/minigfx.py)
+
+All in `SHOTPAC.DPK`, two container kinds:
+
+- `MINI_TIM.xxx`, `KULT_B`, `RPG_BG`, `BAN_TIM`: u32 count, u32 offsets, then big-endian PS-style TIMs
+  (flags 8 = 4 bpp + CLUT, 9 = 8 bpp, 2 = 16 bpp direct).
+- `.TTP` (version 4 header): u32 entry count at 0x14, data size at 0x1c (data starts at file size - data size),
+  40-byte entries from 0x20: name[16] at +4, w/h at +24, mode at +36 (0x28 bits = 16 bpp, else 4 bpp) and end
+  (in 8-byte units) at +38. The data is one stream in entry order; a 4 bpp entry carries its own 32-byte CLUT
+  first when its slot has room, otherwise it shows the previous one. The first sprite of a group
+  (part_ak0, syou0102) holds a stray CLUT in its slot and is shown with its group's palette.
+  TOTYO/TEST/T_TEST.TTP use a version 2 header (shooter assets, nothing to translate).
+
+| Pack | Mini-game | Pictures redrawn |
+|---|---|---|
+| GUITAR.TTP | Guitar | git_7c "Lボタンはなせ!!" -> RELEASE L!! |
+| GTCOMPO.TTP | Guitar (composing) | part_* Aメロ前半/後半, Bメロ, サビ -> Verse 1st/2nd half, Pre-chorus, Chorus; syou* 第n〜m小節 -> Bars n-m |
+| MINI_TIM.001 / .006 | Knitting (two duels) | 引き分け DRAW, おわり END, 完成 DONE, 勝ち WIN, 負け LOSE (all blink variants), the あみ目 sign -> KNIT in the 16 bpp backdrops |
+| MINI_TIM.002 | Dance lesson | 練習/初級/中級/上級 -> Drill/Easy/Med/Hard, 失敗 meter -> MISS |
+| MINI_TIM.100 | Cultman show | 九伊豆戦隊カルトマン logo (two 144x144 halves) -> QUIZ SQUADRON CULTMAN, 四天王 -> FOUR GENERALS, the two title bars |
+| MINI_TIM.101 / .106 | Cultman fight | スタート! -> START! |
+| MINI_TIM.003 / .007 / .103 | RPG battle | commands, items, the three shout lines, おしまい -> THE END, 国語辞典 cover, window names (Punks, Shiori, Boss). .007 and .103 reuse .003's pictures at other slots, so they are matched by pixels |
+
+Nothing to do: PHOTO, TITLE/TXTSHOT/BG*/CH0/STA/FON/TOTYO (Star Crusher and Conquer are already in English),
+MINI_TIM.000/.004/.102/.104, KULT_B, RPG_BG, BAN_TIM. Left: MANZAI.TTP backdrops (漫才 banner, 漫才練習 chalkboard
+painted into the scene art) and GTHELP nameid (mode 0x48, not decoded).
+
+Big words are drawn with a heavy face and recoloured from the original: each outline ring takes the colour the
+original uses at that depth from its edge, the letter core takes the original's core colour, both by relative
+height, so gradients and outlines carry over in the original palette. Each file is checked against its Disc 1
+MD5 before it is touched.

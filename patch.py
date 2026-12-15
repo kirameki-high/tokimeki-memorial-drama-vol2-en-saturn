@@ -22,6 +22,7 @@ import build_dpk                         # sets TM_GLYPHS to the Vol. 2 glyph ta
 import build_disc, relocate, dpk, sz, iso, vox, voicemap, cdsector, wrap
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'names'))
 import apply_names2                      # English name entry: up to 8 letters per name
+import minigfx                           # English mini-game graphics in SHOTPAC.DPK
 
 def disc_number(img):
     """Both discs carry GAME1.DPK and GAME2.DPK; the voice archive (PN_VOX1/2.PAC) tells them apart."""
@@ -85,6 +86,7 @@ def build2(orig, out, tl=None, log=print):
     wrap.load_font(dict(dpk.read(font)[1])['KPRFONT.MDB'])
     patch_voice(orig, out, tl or os.path.join(ROOT, 'translations'), log=log)
     apply_names2.apply(out, log=log)
+    minigfx.apply(out, log=log)
 
 
 def cue_files(cue):
