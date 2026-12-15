@@ -2,8 +2,8 @@
 
 - Menu graphics (title, options, date and season cards, name-entry tabs, disc-change screens) are still in Japanese.
 - Mini-game graphics are in English but not yet seen in the running game: the Extras menu is locked on a new save,
-  so they were checked by decoding the patched files. The `nameid` tag in the guitar help screen (GTHELP.TTP) is
-  left as it is: its format is not decoded.
+  so they were checked by decoding the patched files. The `nameid` picture in the guitar help screen (GTHELP.TTP) is
+  a blank 40x15 speaker-plate frame with no text, so it is left as it is.
 - The patched game hasn't been played through from start to finish yet.
 - id 9604: CD track title 海 (Sea) has a 2-byte slot, left in Japanese.
 - Player names: up to 8 Latin letters each. A Japanese name still has the game's 3-character limit.

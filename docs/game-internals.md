@@ -515,11 +515,12 @@ All in `SHOTPAC.DPK`, two container kinds:
 | MINI_TIM.002 | Dance lesson | 練習/初級/中級/上級 -> Drill/Easy/Med/Hard, 失敗 meter -> MISS |
 | MINI_TIM.100 | Cultman show | 九伊豆戦隊カルトマン logo (two 144x144 halves) -> QUIZ SQUADRON CULTMAN, 四天王 -> FOUR GENERALS, the two title bars |
 | MINI_TIM.101 / .106 | Cultman fight | スタート! -> START! |
+| MANZAI.TTP | Comedy | 16 bpp backdrops (two 144x144 halves each): stage sign 漫才 -> COMEDY, chalkboard 漫才練習 -> Comedy Practice |
 | MINI_TIM.003 / .007 / .103 | RPG battle | commands, items, the three shout lines, おしまい -> THE END, 国語辞典 cover, window names (Punks, Shiori, Boss). .007 and .103 reuse .003's pictures at other slots, so they are matched by pixels |
 
 Nothing to do: PHOTO, TITLE/TXTSHOT/BG*/CH0/STA/FON/TOTYO (Star Crusher and Conquer are already in English),
-MINI_TIM.000/.004/.102/.104, KULT_B, RPG_BG, BAN_TIM. Left: MANZAI.TTP backdrops (漫才 banner, 漫才練習 chalkboard
-painted into the scene art) and GTHELP nameid (mode 0x48, not decoded).
+MINI_TIM.000/.004/.102/.104, KULT_B, RPG_BG, BAN_TIM. GTHELP nameid (mode 0x48) is a 40x15 speaker-plate frame, the same size as the
+name tabs, with stray pixels inside and no text.
 
 Big words are drawn with a heavy face and recoloured from the original: each outline ring takes the colour the
 original uses at that depth from its edge, the letter core takes the original's core colour, both by relative

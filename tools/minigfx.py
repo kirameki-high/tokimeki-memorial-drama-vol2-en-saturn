@@ -554,6 +554,7 @@ JOBS = {
     'MINI_TIM.100': _cultman,
     'MINI_TIM.101': lambda b: _do(b, 33, lambda s: big_word(s, 'START!', rings=2, nb=1)),
     'MINI_TIM.106': lambda b: _do(b, 73, lambda s: big_word(s, 'START!', rings=2, nb=1)),
+    'MANZAI.TTP': lambda b: manzai(b),
 }
 RPG_PACKS = ('MINI_TIM.003', 'MINI_TIM.007', 'MINI_TIM.103')
 
@@ -570,6 +571,7 @@ KNOWN = {
     'MINI_TIM.003': 'e726ff00692c6acef45152caf86ff255',
     'MINI_TIM.007': '6810fc97bbb73e58d74af73c61108362',
     'MINI_TIM.103': '7f938ef2993e7864724de79542c197d3',
+    'MANZAI.TTP': '98a9b74e58269b9348737a24e8be938f',
 }
 
 def build(get, log=print):
@@ -605,6 +607,61 @@ def apply(img, log=print):
     for n, d in new.items(): gfx_en.dpk_put(img, 'SHOTPAC.DPK', n, d)
     log('  mini-game graphics in English: %d files (%s)' % (len(new), ', '.join(sorted(new))))
     return len(new)
+
+# ---------------------------------------------------------------- comedy (MANZAI.TTP): 16-bit backdrops in two 144x144 halves
+def ttp_rgb16(buf, name):
+    """16-bit direct entry of a TTP pack: (HxWx3, stp mask, put)."""
+    d = bytes(buf); n = struct.unpack('>I', d[0x14:0x18])[0]; base = len(d) - struct.unpack('>I', d[0x1c:0x20])[0]
+    p = 0
+    for i in range(n):
+        e = d[0x20 + 40 * i:0x60 + 40 * i]
+        nm = e[4:20].split(b'\0')[0].decode('latin1')
+        w, h = struct.unpack('>HH', e[24:28]); mode, end = struct.unpack('>HH', e[36:40])
+        if mode & 0x38 == 0x28:
+            if nm == name + '.tim':
+                a = base + p; px = np.frombuffer(d[a:a + w * h * 2], '>u2').reshape(h, w)
+                def put(rgb, stp, a=a, w=w, h=h):
+                    v = gfx_en.to555(rgb) | np.where(stp, 0x8000, 0).astype(np.uint16)
+                    buf[a:a + w * h * 2] = v.astype('>u2').tobytes()
+                return gfx_en.from555(px & 0x7fff), (px & 0x8000) != 0, put
+            p += w * h * 2
+        else:
+            p = end * 8
+    raise KeyError(name)
+
+def _split_put(buf, name, rgb, stp):
+    for k, sfx in enumerate('ab'):
+        _, _, put = ttp_rgb16(buf, name + sfx); put(rgb[:, 144 * k:144 * (k + 1)], stp[:, 144 * k:144 * (k + 1)])
+
+def _halves(buf, name):
+    a, sa, _ = ttp_rgb16(buf, name + 'a'); b, sb, _ = ttp_rgb16(buf, name + 'b')
+    return np.hstack([a, b]).copy(), np.hstack([sa, sb])
+
+def manzai(buf):
+    """Stage sign 漫才 -> COMEDY (stacked, brush black on the white board) and the chalkboard 漫才練習 ->
+    Comedy Practice (chalk on the green board)."""
+    rgb, stp = _halves(buf, '01back_')
+    x0, y0, x1, y1 = 24, 59, 43, 106
+    c = rgb[y0:y1, x0:x1].astype(int); ink_m = c.sum(2) < 200
+    ink = np.median(c[ink_m], 0).astype(np.uint8)
+    blank = np.vstack([c[0:5, 1:-1], c[-4:, 1:-1]]).reshape(-1, 3)      # board above and below the word
+    rgb[63:104, 25:x1] = np.median(blank, 0).astype(np.uint8)
+    word = 'COMEDY'; ch = (101 - 64) // len(word) + 1; y = 64
+    for L in word:
+        m = fit_mask(L, BLACK, 15, ch - 1, minstretch=0.9)
+        sub = rgb[y:y + m.shape[0], x0 + (x1 - x0 - m.shape[1]) // 2:][:, :m.shape[1]]; sub[m] = ink; y += ch
+    _split_put(buf, '01back_', rgb, stp)
+    rgb, stp = _halves(buf, '02back_')
+    bx0, by0, bx1, by1 = 104, 23, 182, 42
+    c = rgb.astype(int); chalk = np.zeros(rgb.shape[:2], bool)
+    chalk[by0:by1, bx0:bx1] = c[by0:by1, bx0:bx1].sum(2) > 450
+    colour = np.median(c[chalk], 0)
+    rgb = gfx_en.inpaint(rgb, dilate(chalk, 1), 300)
+    a = aa_text('Comedy Practice', SANS, 14)
+    ox, oy = (bx0 + bx1) // 2 - a.shape[1] // 2, (by0 + by1) // 2 - a.shape[0] // 2
+    sub = rgb[oy:oy + a.shape[0], ox:ox + a.shape[1]].astype(np.float32); al = (a * 0.9)[..., None]
+    rgb[oy:oy + a.shape[0], ox:ox + a.shape[1]] = (sub * (1 - al) + colour * al).astype(np.uint8)
+    _split_put(buf, '02back_', rgb, stp)
 
 if __name__ == '__main__':
     if sys.argv[1] == '--preview':
