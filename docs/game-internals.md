@@ -526,3 +526,22 @@ Big words are drawn with a heavy face and recoloured from the original: each out
 original uses at that depth from its edge, the letter core takes the original's core colour, both by relative
 height, so gradients and outlines carry over in the original palette. Each file is checked against its Disc 1
 MD5 before it is touched.
+
+## Title, date cards and name tabs (tools/titlegfx.py, tools/datecards.py, minigfx.name_tabs)
+
+- `IMAGES.DPK/NTITLE.RGB` and `NTITLE.TIM` (320x240, 16 bpp) are the Press Start picture; `TELOP.RGB` (288x216) the
+  opening 制作・著作 credit. Both redrawn in place. The version tag comes from the `VERSION` file.
+- Date cards live in the scene files (`DATA.DPK/Sxxxx.XDT`), as 0x8030 chunks: the empty 88x32 card, date lines
+  (72 or 74x12) and time/place lines (28-60x12). Each picture has a record `x, y, w, h, chunk index` (u16 x4, u32)
+  in the header that places it on the card; widening a place line only needs that record changed. Eleven scene files
+  carry cards (S0010, S0012, S00BE, S00CD, S00E6-E9, S00FF, S010A, S0163). S0139 is the black "1997年 秋" card
+  (one 288x144 picture), S00ED the closing "fin" with its credit (96x29). Files are written back at their original
+  size: the chunk table is rebuilt and the slack zero-filled.
+- `SHOTPAC.DPK/NENTCH2S.PAC`: the name-entry sprites, stored back to back as a 32-byte little-endian RGB555 CLUT plus
+  4 bpp pixels (sizes from the 20-byte records at the start: x/8?, y, w/4, h, mode). The four page tabs, dim and lit,
+  are 48x24 at 0x820.
+- Found by matching VDP1 VRAM from a Yabause save state against the disc files. In a Yabause state the VDP1 VRAM
+  starts 0x34 bytes after the 12-byte `VDP1` section header (big-endian; the command table starts with 0x0009).
+- Not decoded: the picture format inside `PAK.DPK` (`DSKCHG*.PAK`, `PNMENU.PAK`, `SELECT.PAK`) and `ROLL.PAK`. A PAK is
+  u32 count, u32 offsets, an 8-byte script record, then an 8-byte image header (`80 00 3b d6 00 9e 01 3f` for a
+  320-wide picture) and a byte-oriented compressed stream only ~2% smaller than raw 16 bpp.

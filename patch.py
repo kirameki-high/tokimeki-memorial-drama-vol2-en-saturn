@@ -6,7 +6,8 @@
 Give the folder that holds your .cue/.bin files (or the .cue files themselves). Each disc found is
 built into a new folder next to it, named after the disc with " [English]" added: Track 1 gets the
 English script (both GAME1.DPK and GAME2.DPK) and voice-clip subtitles from translations/; the other
-tracks and the .cue are copied as they are. Name entry takes up to 8 Latin letters per name. Menu graphics are not translated yet.
+tracks and the .cue are copied as they are. Name entry takes up to 8 Latin letters per name. Mini-game, title, date-card and name-entry graphics are
+in English; the menus and disc-change screens are not yet.
 Your original files are never changed.
 
 Options:
@@ -23,6 +24,8 @@ import build_disc, relocate, dpk, sz, iso, vox, voicemap, cdsector, wrap
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'names'))
 import apply_names2                      # English name entry: up to 8 letters per name
 import minigfx                           # English mini-game graphics in SHOTPAC.DPK
+import titlegfx                          # title screen (with the version) and opening credit in IMAGES.DPK
+import datecards                         # date/time cards, season card, closing credit in DATA.DPK
 
 def disc_number(img):
     """Both discs carry GAME1.DPK and GAME2.DPK; the voice archive (PN_VOX1/2.PAC) tells them apart."""
@@ -87,6 +90,8 @@ def build2(orig, out, tl=None, log=print):
     patch_voice(orig, out, tl or os.path.join(ROOT, 'translations'), log=log)
     apply_names2.apply(out, log=log)
     minigfx.apply(out, log=log)
+    titlegfx.apply(out, log=log)
+    datecards.apply(out, log=log)
 
 
 def cue_files(cue):
