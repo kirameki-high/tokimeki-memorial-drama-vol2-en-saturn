@@ -1,8 +1,10 @@
 # Known issues
 
-- Still in Japanese: the menu pictures (PNMENU/SELECT.PAK), the Insert Disc screens (DSKCHG*.PAK) and the staff roll
-  (ROLL.PAK). They use a compressed picture format that hasn't been decoded yet. The ending title card (S0164.XDT) keeps
-  the Japanese logo, and S0003.XDT (a developer placeholder, "this cut isn't ready yet") is left as is.
+- Still in Japanese: the menu pictures in PNMENU/SELECT.PAK and the staff roll (ROLL.PAK, a 4-bit picture format that
+  hasn't been decoded yet). The ending title card (S0164.XDT) keeps the Japanese logo, and S0003.XDT (a developer
+  placeholder, "this cut isn't ready yet") is left as is.
+- The English Insert Disc screens are checked by decoding the patched files and by showing a re-encoded picture in the
+  start menu; the disc change itself hasn't been reached in an emulator yet.
 - Mini-game graphics are in English but not yet seen in the running game: the Extras menu is locked on a new save,
   so they were checked by decoding the patched files. The `nameid` picture in the guitar help screen (GTHELP.TTP) is
   a blank 40x15 speaker-plate frame with no text, so it is left as it is.
