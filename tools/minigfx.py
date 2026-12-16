@@ -544,7 +544,44 @@ def _cultman(buf):
     _do(buf, 45, lambda s: big_word(s, "The Empire's Trap!", font=SANS_B, rings=1, box=(0, 3, 144, 21, 8), align='l', spacing=1, margin=2))
     a, b = pack_sprite(buf, 47), pack_sprite(buf, 48); cultman_logo(a, b); a.put(a.idx); b.put(b.idx)
 
+# ---------------------------------------------------------------- name entry (NENTCH2S.PAC): page tabs
+# The pack's sprites are stored back to back, each a 32-byte little-endian RGB555 CLUT then 4 bpp pixels.
+# The four page tabs (48x24, dim and lit) sit at 0x820: かな, 漢字, カナ, 記号, each dim then lit.
+TAB_FONT = {
+ 'K': ['#..#', '#..#', '#.#.', '##..', '#.#.', '#..#', '#..#', '....'],
+ 'H': ['#..#', '#..#', '#..#', '####', '#..#', '#..#', '#..#', '....'],
+ 'A': ['.##.', '#..#', '#..#', '####', '#..#', '#..#', '#..#', '....'],
+ 'B': ['###.', '#..#', '#..#', '###.', '#..#', '#..#', '###.', '....'],
+ 'C': ['.##.', '#..#', '#...', '#...', '#...', '#..#', '.##.', '....'],
+ 'a': ['....', '....', '.##.', '...#', '.###', '#..#', '.###', '....'],
+ 'n': ['....', '....', '###.', '#..#', '#..#', '#..#', '#..#', '....'],
+ 'r': ['...', '...', '#.#', '##.', '#..', '#..', '#..', '...'],
+ 't': ['.#.', '.#.', '###', '.#.', '.#.', '.#.', '..#', '...'],
+ 'i': ['#', '.', '#', '#', '#', '#', '#', '.'],
+ 'j': ['.#', '..', '.#', '.#', '.#', '.#', '.#', '#.'],
+}
+NAME_TABS = ['Hira', 'Kanji', 'Kata', 'ABC']           # かな, 漢字, カナ, 記号 (Latin letters live on the 記号 page)
+
+def name_tabs(buf):
+    base, w, h = 0x820, 48, 24; size = 32 + w * h // 2
+    for k in range(8):
+        o = base + k * size
+        a = np.frombuffer(bytes(buf[o + 32:o + size]), np.uint8)
+        idx = np.empty(w * h, np.uint8); idx[0::2] = a >> 4; idx[1::2] = a & 15; idx = idx.reshape(h, w)
+        area = idx[6:16, 9:32]
+        vals, cnt = np.unique(area, return_counts=True); order = np.argsort(-cnt)
+        fill, ink = int(vals[order[0]]), int(vals[order[1]])
+        idx[5:17, 5:36][idx[5:17, 5:36] == ink] = fill
+        rows = [''.join(TAB_FONT[c][r] + '.' for c in NAME_TABS[k // 2])[:-1] for r in range(8)]
+        x0 = 21 - len(rows[0]) // 2
+        for r, line in enumerate(rows):
+            for c, ch in enumerate(line):
+                if ch == '#': idx[7 + r, x0 + c] = ink
+        flat = idx.reshape(-1)
+        buf[o + 32:o + size] = ((flat[0::2] << 4) | flat[1::2]).astype(np.uint8).tobytes()
+
 JOBS = {
+    'NENTCH2S.PAC': name_tabs,
     'GUITAR.TTP': lambda b: (lambda s: (guitar_prompt(s), s.put(s.idx)))(ttp_sprite(b, 'git_7c')),
     'GTCOMPO.TTP': _gtcompo,
     'MINI_TIM.001': lambda b: _knit(b, 'MINI_TIM.001'),
@@ -560,6 +597,7 @@ RPG_PACKS = ('MINI_TIM.003', 'MINI_TIM.007', 'MINI_TIM.103')
 
 # The edits address pictures by slot, so they only run on the exact files they were written for (Disc 1).
 KNOWN = {
+    'NENTCH2S.PAC': '77235a8b58511f1b43a0b9b0e1d33f23',
     'GUITAR.TTP': 'b29d68bf521b7bf30e4b06d93b6546a6',
     'GTCOMPO.TTP': 'a6444849028626d9920756f606078d27',
     'MINI_TIM.001': '246b98efee8299828a35b956080c4a04',

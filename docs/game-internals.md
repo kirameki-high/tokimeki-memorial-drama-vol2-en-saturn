@@ -526,3 +526,41 @@ Big words are drawn with a heavy face and recoloured from the original: each out
 original uses at that depth from its edge, the letter core takes the original's core colour, both by relative
 height, so gradients and outlines carry over in the original palette. Each file is checked against its Disc 1
 MD5 before it is touched.
+
+## Title, date cards and name tabs (tools/titlegfx.py, tools/datecards.py, minigfx.name_tabs)
+
+- `IMAGES.DPK/NTITLE.RGB` and `NTITLE.TIM` (320x240, 16 bpp) are the Press Start picture; `TELOP.RGB` (288x216) the
+  opening 制作・著作 credit. Both redrawn in place. The version tag comes from the `VERSION` file.
+- Date cards live in the scene files (`DATA.DPK/Sxxxx.XDT`), as 0x8030 chunks: the empty 88x32 card, date lines
+  (72 or 74x12) and time/place lines (28-60x12). Each picture has a record `x, y, w, h, chunk index` (u16 x4, u32)
+  in the header that places it on the card; widening a place line only needs that record changed. Eleven scene files
+  carry cards (S0010, S0012, S00BE, S00CD, S00E6-E9, S00FF, S010A, S0163). S0139 is the black "1997年 秋" card
+  (one 288x144 picture), S00ED the closing "fin" with its credit (96x29). Files are written back at their original
+  size: the chunk table is rebuilt and the slack zero-filled.
+- `SHOTPAC.DPK/NENTCH2S.PAC`: the name-entry sprites, stored back to back as a 32-byte little-endian RGB555 CLUT plus
+  4 bpp pixels (sizes from the 20-byte records at the start: x/8?, y, w/4, h, mode). The four page tabs, dim and lit,
+  are 48x24 at 0x820.
+- Found by matching VDP1 VRAM from a Yabause save state against the disc files. In a Yabause state the VDP1 VRAM
+  starts 0x34 bytes after the 12-byte `VDP1` section header (big-endian; the command table starts with 0x0009).
+- `PAK.DPK` pictures: see the next section.
+
+## Insert Disc screens (tools/pak16.py, tools/diskchange.py)
+
+- A PAK is u32 count, u32 offsets, 8-byte script records, then the pictures. The full-screen 16 bpp ones
+  (`DSKCHG*.PAK`, `TKOPEN.PAK` (start-menu backdrop), `END.PAK`) start with `80 00 3b d6 00 9e 01 3f` and 64 zero
+  bytes, then one record per row (320x240):
+  - u16 L = (2 + ops + terminator, rounded up to 4) / 4 - 2; each record starts on a 4-byte boundary.
+  - op byte: top 2 bits kind, low 6 bits n - 1. `01` n literal pixels (2 bytes each), `11` one pixel repeated n
+    times, `10` n transparent pixels, `00` end of row. Padding after the terminator is ignored.
+  - Pixels are 15-bit RGB with red high; VDP1 gets BGR | 0x8000.
+- Checked against the game: `TKOPEN.PAK` decodes to exactly the start-menu backdrop in VDP1 VRAM (save state on the
+  menu, VRAM 0x46400), and a copy with re-encoded rows shows correctly in the emulator.
+- Six disc-change pictures: `DSKCHG1/2` (lilac "DISC交換" bar), `DSKCHG1P/2P` (+ "press the confirm button"),
+  `DSKCHG1S/2S` (+ the Multi Player screen note). `diskchange.py` masks the lettering inside the box, fills it from
+  the surroundings and draws English; only changed rows are re-encoded, and each file comes out smaller.
+- Still not decoded: `ROLL.PAK` (staff roll, IMAGES.DPK). 17 pictures, 16-colour palette, header like
+  `80 00 c7 c3 17 00 00 c7` (200 wide), then `XTRA` and `PDAT` chunks. PDAT holds one record per row, each starting
+  on a 4-byte boundary with a length byte L (record = 4 * (L + 2) bytes) and `10`-kind skip ops like the 16 bpp
+  format, but the literal/run ops differ and haven't been worked out. The roll only runs after the ending, so there
+  is no save state to compare against yet. `ROLL.BIN` turns the 4 bpp rows into 16 bpp through the palette
+  (its loop at 0x546).
