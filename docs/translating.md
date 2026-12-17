@@ -40,3 +40,8 @@ Or, to check sizes without a disc image: `python tools/build_dpk.py GAME1.DPK FO
 sequence order), OCR for the rest (`ocrrest.py`), and context fixes (`manual_fixes.tsv`, applied by
 `mktable.py`). Expect a few remaining look-alike errors in rare kanji: fix them in `tools/glyph_table.tsv`
 (and `manual_fixes.tsv`) as they turn up.
+
+## Version number
+
+`VERSION` (one line, e.g. `0.5.1`) is drawn on the title screen as "English v0.5.1", so test builds can be told
+apart. Bump it in every change that alters the discs (0.5.1, 0.5.2, ...); changes to docs alone leave it as is.
