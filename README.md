@@ -4,7 +4,7 @@ Patches the Japanese Sega Saturn version of *Tokimeki Memorial Drama Series Vol.
 (ときめきメモリアル ドラマシリーズ Vol.2 彩のラブソング, Konami, 1998, two discs) into English. The game's own
 engine draws the English: the patch rewrites every scene's text, the subtitles of the voiced lines and the
 speaker name tabs, and redraws the title screen, credits, date cards, name-entry tabs, mini-game graphics and
-Insert Disc screens. Name entry takes up to 8 Latin letters for each of the player's names.
+Insert Disc screens. Name entry takes up to 8 Latin letters for each of the player's names, first name first; the confirm buttons read OK! / NO!.
 
 **Work in progress (v0.5.1).** The whole script (13,511 lines) and all 5,296 voice-clip subtitles are translated, but
 a few menu pictures and the staff roll are still in Japanese and the game hasn't been played through yet: see

@@ -492,6 +492,13 @@ The patch keeps each Latin name in its own buffer, mirrors its first 3 letters i
 the boxes itself, and on confirm writes the Vol. 3 block format (count, magic 0xA54E4D21, up to 8 letters)
 into the name blocks; `DISPLAY.BIN`'s substitution routine at 0x06039b48 (the same code as Vol. 3's
 0x0603b2c8) reads it back. The code is linked at 0x06055700, just past the original `SUBS1.BIN`.
+Given name first (v0.5.2): the game's slots 0-2 box (G+0x5c, on the left, typed first) holds the given name and
+the second box the surname. Only the screen is swapped; the stored names and name blocks keep the game's order,
+so saves from earlier builds keep their names. `my_draw` creates the first box from the stored given name and the
+second from the stored surname; `my_commit` passes the boxes to the game's commit the other way round, swaps its
+-2/-1 "name empty" results back, and first re-mirrors each Latin name into its box (a box can be blank under its
+Latin name, and the commit's empty check reads the box). Start on the name screen is the game's confirm: an empty
+box gets a random Japanese name from the tables at 0x06042741 (surnames) and 0x06042eb5 (given names).
 SH-2 pitfall: a PC-relative load (`mov.l label`, `mova`) in a branch delay slot loads the wrong address.
 
 ## Mini-game graphics (tools/minigfx.py)
@@ -539,7 +546,8 @@ MD5 before it is touched.
   size: the chunk table is rebuilt and the slack zero-filled.
 - `SHOTPAC.DPK/NENTCH2S.PAC`: the name-entry sprites, stored back to back as a 32-byte little-endian RGB555 CLUT plus
   4 bpp pixels (sizes from the 20-byte records at the start: x/8?, y, w/4, h, mode). The four page tabs, dim and lit,
-  are 48x24 at 0x820.
+  are 48x24 at 0x820. The confirm buttons OK! and NG! (40x30, dim then lit) follow at 0x1b20; NG! is redrawn
+  as NO! from the N of NG! and the O of OK!.
 - Found by matching VDP1 VRAM from a Yabause save state against the disc files. In a Yabause state the VDP1 VRAM
   starts 0x34 bytes after the 12-byte `VDP1` section header (big-endian; the command table starts with 0x0009).
 - `PAK.DPK` pictures: see the next section.
