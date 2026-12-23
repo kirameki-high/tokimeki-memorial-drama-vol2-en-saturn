@@ -544,7 +544,7 @@ def _cultman(buf):
     _do(buf, 45, lambda s: big_word(s, "The Empire's Trap!", font=SANS_B, rings=1, box=(0, 3, 144, 21, 8), align='l', spacing=1, margin=2))
     a, b = pack_sprite(buf, 47), pack_sprite(buf, 48); cultman_logo(a, b); a.put(a.idx); b.put(b.idx)
 
-# ---------------------------------------------------------------- name entry (NENTCH2S.PAC): page tabs
+# ---------------------------------------------------------------- name entry (NENTCH2S.PAC): page tabs, NO! button
 # The pack's sprites are stored back to back, each a 32-byte little-endian RGB555 CLUT then 4 bpp pixels.
 # The four page tabs (48x24, dim and lit) sit at 0x820: かな, 漢字, カナ, 記号, each dim then lit.
 TAB_FONT = {
@@ -580,8 +580,29 @@ def name_tabs(buf):
         flat = idx.reshape(-1)
         buf[o + 32:o + size] = ((flat[0::2] << 4) | flat[1::2]).astype(np.uint8).tobytes()
 
+# The confirm buttons (40x30, 4 bpp) follow the tabs at 0x1b20: OK! dim, OK! lit, NG! dim, NG! lit.
+# NG! becomes NO!: the N from NG!, the O from OK! (same state, same palette), the ! kept.
+def name_buttons(buf):
+    base, w, h = 0x1b20, 40, 30; size = 32 + w * h // 2
+    def get(k):
+        o = base + k * size; a = np.frombuffer(bytes(buf[o + 32:o + size]), np.uint8)
+        idx = np.empty(w * h, np.uint8); idx[0::2] = a >> 4; idx[1::2] = a & 15
+        return o, idx.reshape(h, w)
+    for lit in (0, 1):
+        _, ok = get(lit); o, ng = get(2 + lit)
+        assert buf[base + lit * size:base + lit * size + 32] == buf[o:o + 32]
+        new = ng.copy(); bg = ng[14, 22]
+        new[10:20, 6:27] = bg
+        new[10:20, 7:15] = ng[10:20, 8:16]          # N (spaced like OK!: 1 px gaps)
+        new[10:20, 16:26] = ok[10:20, 7:17]         # O
+        flat = new.reshape(-1)
+        buf[o + 32:o + size] = ((flat[0::2] << 4) | flat[1::2]).astype(np.uint8).tobytes()
+
+def name_entry(buf):
+    name_tabs(buf); name_buttons(buf)
+
 JOBS = {
-    'NENTCH2S.PAC': name_tabs,
+    'NENTCH2S.PAC': name_entry,
     'GUITAR.TTP': lambda b: (lambda s: (guitar_prompt(s), s.put(s.idx)))(ttp_sprite(b, 'git_7c')),
     'GTCOMPO.TTP': _gtcompo,
     'MINI_TIM.001': lambda b: _knit(b, 'MINI_TIM.001'),

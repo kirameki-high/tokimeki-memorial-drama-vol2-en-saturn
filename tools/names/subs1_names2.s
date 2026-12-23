@@ -441,7 +441,19 @@ my_draw:
         mov.l   r13,@-r15
         mov.l   r14,@-r15
         mov     r4,r12
-        mov.l   L2_odraw,r0
+        mov.l   L2_G,r1                 ! given name first: a box created from the stored surname shows
+        mov.l   @r1,r1                  ! the given name instead, and the other way round
+        mov.l   L2_80,r0
+        mov.l   @(r0,r1),r2             ! r2 = stored surname, r2 + 8 = stored given name
+        cmp/eq  r2,r5
+        bf/s    4f
+        add     #8,r2
+        bra     5f
+        mov     r2,r5
+4:      cmp/eq  r2,r5
+        bf      5f
+        add     #-8,r5
+5:      mov.l   L2_odraw,r0
         jsr     @r0
         mov     r5,r13
         mov     r0,r10                  ! result
@@ -456,7 +468,7 @@ my_draw:
         bf      1f
         mov     #0x74,r0
         mov.l   @(r0,r1),r3
-        mov.l   L2_ascS,r8
+        mov.l   L2_ascG,r8              ! the stored surname goes in the second box
         bra     d_blk2
         nop
 1:      add     #8,r2
@@ -464,8 +476,8 @@ my_draw:
         bf      d_out
         mov     #0x78,r0
         mov.l   @(r0,r1),r3
-        mov.l   L2_ascG,r8
-d_blk2: mov     r12,r9                  ! take the stored name's Latin form, if it has one
+        mov.l   L2_ascS,r8              ! the stored given name in the first
+d_blk2: mov     r12,r9                  ! take the stored name's Latin form, if it has one 
         mov.l   @(4,r3),r0
         mov.l   L2_magic,r1
         cmp/eq  r1,r0
@@ -642,7 +654,9 @@ b_out:  mov.l   @r15+,r14
         nop
 
 ! ---------------------------------------------------------------- confirm
-! wrapper for O_COMMIT (r4 surname box string, r5 given-name box string): the original stores the
+! wrapper for O_COMMIT (r4 first box string, r5 second box string). The player types the given name
+! first: the first box (slots 0-2, G+0x5c) holds the given name and the second the surname, so the
+! two are passed to the game's commit the other way round (surname, given name). The original stores the
 ! 3-letter mirrors and pre-draws their glyphs into the name blocks, over the ASCII names; put the
 ! ASCII names back afterwards (without trailing spaces).
 my_commit:
@@ -655,21 +669,41 @@ my_commit:
         mov     r5,r11
         mov.l   L2_G,r9
         mov.l   @r9,r9
-        mov.l   L2_ascS,r8
-        mov.l   L2_saveS,r4
-        bsr     save
+        mov.l   L2_ascS,r8              ! a box can be blank under its Latin name: mirror it again,
+        bsr     is_asc                  ! so the game's empty-name check sees it
         nop
-        mov.l   L2_ascG,r8
+        bf      1f
+        mov.l   r9,@-r15
+        mov     #0x5c,r0
+        mov.l   @(r0,r9),r9
+        bsr     mirror
+        nop
+        mov.l   @r15+,r9
+1:      mov.l   L2_ascG,r8
+        bsr     is_asc
+        nop
+        bf      2f
+        mov.l   r9,@-r15
+        mov     #0x60,r0
+        mov.l   @(r0,r9),r9
+        bsr     mirror
+        nop
+        mov.l   @r15+,r9
+2:      mov.l   L2_ascS,r8              ! the first box holds the given name, the second the surname
         mov.l   L2_saveG,r4
         bsr     save
         nop
-        mov     r10,r4
+        mov.l   L2_ascG,r8
+        mov.l   L2_saveS,r4
+        bsr     save
+        nop
+        mov     r11,r4
         mov.l   L2_ocommit,r0
         jsr     @r0
-        mov     r11,r5
+        mov     r10,r5
         mov     r0,r10
         cmp/pz  r0
-        bf      c_out                   ! -2 / -1: a name is empty
+        bf      c_neg                   ! -2 / -1: a name is empty
         mov     #0x74,r0
         mov.l   @(r0,r9),r8
         mov.l   L2_saveS,r4
@@ -682,6 +716,11 @@ my_commit:
         nop
         bsr     do_tab
         nop
+        bra     c_out
+        nop
+c_neg:  mov     #-3,r1                  ! called the other way round: -2 (surname, the second box, is
+        sub     r10,r1                  ! empty) and -1 (the first box) swap, so the game deals with
+        mov     r1,r10                  ! the box on screen that is empty
 c_out:  mov     r10,r0
         mov.l   @r15+,r11
         mov.l   @r15+,r10

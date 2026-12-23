@@ -21,7 +21,7 @@ Tools (`../tools/`, pure Python plus numpy and Pillow):
 | `voicemap.py`, `vox.py` | Which script lines own which voice clips; the subtitle text inside `PN_VOXn.PAC` clips |
 | `nametabs.py` | Redraws the speaker name tabs (`NAMEIDn.DAT`) |
 | `names/` | Longer player names: SH-2 code for the name-entry (`SUBS1.BIN`) and dialogue (`DISPLAY.BIN`) overlays in `PROG.DPK`, Latin letters at the top of the 記号 page, and the player's speaker tab. `build.sh` reassembles the code (binutils-sh4-linux-gnu), `mkfont2.py` rebuilds the tab font |
-| `minigfx.py` | Mini-game graphics in English (`SHOTPAC.DPK`): guitar composer, Cultman show, knitting duel, dance lesson, RPG battle, comedy, and the name-entry page tabs (`NENTCH2S.PAC`). Redraws each picture in place with its own palette; `--preview DIR IMAGE` writes the new files without patching |
+| `minigfx.py` | Mini-game graphics in English (`SHOTPAC.DPK`): guitar composer, Cultman show, knitting duel, dance lesson, RPG battle, comedy, and the name-entry page tabs and NO! button (`NENTCH2S.PAC`). Redraws each picture in place with its own palette; `--preview DIR IMAGE` writes the new files without patching |
 | `titlegfx.py` | Title screen (`NTITLE.RGB/.TIM`: English subtitle and the version from `VERSION`) and opening credit (`TELOP.RGB`) in `IMAGES.DPK` |
 | `pak16.py` | Row codec of the 16 bpp full-screen pictures in `PAK.DPK` (decode/encode) |
 | `diskchange.py` | Insert Disc screens (`DSKCHG*.PAK`, six versions) in English |
