@@ -5,6 +5,8 @@ in 2-byte steps, W = (table_offset + 1) // 2, where table_offset counts from the
 of the string table (4 + H). Known text commands:  c0 6a|6b|6e  e3 <u16 speaker/arg>  <u16 W>
 Strings only reached through other commands (choices, letters, file names) stay pinned at
 their original position; English for those is written in place if it fits.
+The one exception is a track title in the CD player (c0 4e): when its English is too long for the slot and
+nothing else can point at the title, it is moved like dialogue (Vol. 2's 海 has a 2-byte slot).
 
 Movable lines are freed and the English is packed first-fit into free space (odd offsets,
 so 2W lands exactly on the first byte), or appended at the end of the table."""
@@ -16,6 +18,7 @@ from wrap import wrap, px
 
 MAX_SZ = 101900   # largest GAMExx.SZ proven to load (note 08)
 TEXT_OP = re.compile(rb'\xc0[\x6a\x6b\x6e]\xe3..(..)', re.S)
+CD_TITLE_OP = re.compile(rb'\xc0\x4e\xe3\x00\x34(?:\xe0.|[^\xe0])[\x1e\x31](..)', re.S)   # start track, then its title
 ALIASES = {'{SURNAME}': '#高見#', '{NAME}': '#公人#'}
 def ALIASES_APPLY(text):
     """Voice subtitles are plain ASCII; name variables are not supported there yet (reported, not dropped)."""
@@ -70,6 +73,10 @@ def rebuild(data, english):
     pinned = {i for i, o in enumerate(offs) if not strings[i] or i not in fields or (o + 1) // 2 in other}
     rep = {'moved': 0, 'in_place': 0, 'too_long_pinned': [], 'pinned_total': len(pinned)}
     enc = {i: encode_en(t) for i, t in english.items()}
+    for m in CD_TITLE_OP.finditer(code):
+        w = m.group(1); i = w2i.get(int.from_bytes(w, 'big'))
+        if i in pinned and i in enc and len(enc[i]) > len(strings[i]) and code.count(w) == 1:
+            fields[i] = [m.start(1)]; pinned.discard(i)
     # free the movable lines that have English
     free = []                       # (start, end) byte ranges in table that may be reused
     for i in sorted(enc):

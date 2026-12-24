@@ -549,7 +549,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 548	放課後クライマックス	After-school climax		fixed	20	1	GAME00.SZ#670
 549	詩織	Shio		fixed	4	1	GAME00.SZ#671
 550	画面撮影用	Shots		fixed	10	1	GAME00.SZ#672
-551	柿鶏乎猛虎晶喪紀溶庁費耗湧	Glyph test		fixed	26	1	GAME00.SZ#673
+551	柿鶏芋猛虎晶喪紀溶庁費耗湧	Glyph test		fixed	26	1	GAME00.SZ#673
 552	＜＜ 放課後 ＞＞	<< After School >>		fixed	18	1	GAME00.SZ#674
 553	今日は日曜日か…。	Today's Sunday, huh...	1	dialogue		1	GAME00.SZ#675
 554	特に予定はないし、好雄の家にでも遊びに行くかな。	I don't have any plans, so maybe I'll go hang out at Yoshio's.	1	dialogue		1	GAME00.SZ#676
@@ -709,8 +709,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 708	ふふ、本当にバンドのことしか頭にないのね。でも授業中はダメよ。	Heh, you really have nothing but the band on your mind. But not during class, okay?	8	dialogue		1	GAME01.SZ#75
 709	俺の席だ。窓際だからこの季節は気持ちがいい。	My seat. It's by the window, so it's nice this time of year.	1	dialogue		1	GAME01.SZ#76
 710	俺の席だ。端っこだから授業中寝てしまってもばれないんだ。	My seat. It's in the corner, so nobody notices if I doze off in class.	1	dialogue		1	GAME01.SZ#77
-711	（クラスメイトの席だ。見事に整頓してるな…）	(A classmate's desk. It's spotless...)	1	dialogue		1	GAME01.SZ#78
-712	クラスメイトの席だ。見事に整頓してるな。	A classmate's desk. It's spotless.	1	dialogue		1	GAME01.SZ#79
+711	（クラスメイトの席だ。見事に整列してるな…）	(My classmates' desks. They're lined up perfectly...)	1	dialogue		1	GAME01.SZ#78
+712	クラスメイトの席だ。見事に整列してるな。	My classmates' desks. They're lined up perfectly.	1	dialogue		1	GAME01.SZ#79
 713	（クラスの備品が入ってる棚だ…）	(The shelf where the class supplies are kept...)	1	dialogue		1	GAME01.SZ#80
 714	（チョークの予備とか、大きな三角定規とかが入ってる…）	(Spare chalk, a giant set square, stuff like that...)	1	dialogue		1	GAME01.SZ#81
 715	クラスの備品が入ってる棚だ…。	The shelf where the class supplies are kept...	1	dialogue		1	GAME01.SZ#82
@@ -744,7 +744,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 743	（俺はしばらく回ってこないはずだ…）	(My turn shouldn't come up for a while...)	1	dialogue		1	GAME01.SZ#110
 744	掲示板にそうじ当番表が貼られてる。	The cleaning duty roster is posted on the bulletin board.	1	dialogue		1	GAME01.SZ#111
 745	俺はしばらく回ってこないはずだ…。	My turn shouldn't come up for a while...	1	dialogue		1	GAME01.SZ#112
-746	教室の窓だ。	The classroom window.	1	dialogue		1	GAME01.SZ#113
+746	教室の扉だ。	The classroom door.	1	dialogue		1	GAME01.SZ#113
 747	誰か来たの?	Is someone here?	8	dialogue		1	GAME01.SZ#114
 748	いや、そうじゃないよ。	No, it's nothing.	1	dialogue		1	GAME01.SZ#115
 749	友達が迎えに来たのかと思ったわ。	I thought my friend had come to get me.	8	dialogue		1	GAME01.SZ#116
@@ -2130,7 +2130,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 2129	はいはい…。	Yeah, yeah...	1	dialogue		1	GAME02.SZ#137
 2130	スピーカーは消費電力1.25ジゴワットの超巨大スーパーウルトラスピーカー。	The speakers are colossal super-ultra speakers drawing 1.25 jigawatts of power.	7	dialogue		1	GAME02.SZ#138
 2131	オーロラビジョンはメロンパンドームのものを凌ぐ世界最大サイズでありながら…	The giant screen is the largest in the world, surpassing even the one at Melon Bread Dome, and yet...	7	dialogue		1	GAME02.SZ#139
-2132	5千本の走査線を実現。毛穴の隅から隅までくっきりの超ダイナマイトクリアビジョン。	it achieves 5,000 scan lines. Super-dynamite clear vision, sharp down to every last pore.	7	dialogue		1	GAME02.SZ#140
+2132	5億本の走査線を実現。毛穴の隅から隅までくっきりの超ダイナマイトクリアビジョン。	it achieves 500 million scan lines. Super-dynamite clear vision, sharp down to every last pore.	7	dialogue		1	GAME02.SZ#140
 2133	そして、照明装置はコンピュータ制御による完璧なオートメーションシステムを導入。	The lighting rig features a perfect, fully computer-controlled automation system.	7	dialogue		1	GAME02.SZ#141
 2134	アリンコ一匹の動きをも余すことなくダイナミックに演出してくれるはずだ。	It will dynamically stage even the movements of a single ant.	7	dialogue		1	GAME02.SZ#142
 2135	また、50トンの花火と、100トンのドライアイスを装備。	It is also equipped with 50 tons of fireworks and 100 tons of dry ice.	7	dialogue		1	GAME02.SZ#143
@@ -3489,7 +3489,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 3488	ふぅー。結構疲れるね。でも面白いよ。	Phew. That's pretty tiring. But it's fun.	1	dialogue		1	GAME05.SZ#279
 3489	そうですか。楽しんでいただけてうれしいです。	Is that so? I am glad you are enjoying it.	11	dialogue		1	GAME05.SZ#280
 3490	これからも時々やらせてもらってもいいかな?	Mind if I keep doing this now and then?	1	dialogue		1	GAME05.SZ#281
-3491	もちろんです。実は、文化祭までに私一人でバザーの賞品を編み上げられるか少々心配だったのです。	Of course. Actually, I was a little worried whether I could finish all the bazaar items by myself before the festival.	11	dialogue		1	GAME05.SZ#282
+3491	もちろんです。実は、文化祭までに私一人でバザーの商品を編み上げられるか少々心配だったのです。	Of course. Actually, I was a little worried whether I could finish all the bazaar items by myself before the festival.	11	dialogue		1	GAME05.SZ#282
 3492	そうだったんだ?俺が編んだので良ければマフラーくらいは手伝えるよ。	Really? If you don't mind my work, I can at least help with scarves.	1	dialogue		1	GAME05.SZ#283
 3493	本当ですか?ありがとうございます。	Truly? Thank you very much.	3,11	dialogue		7	GAME05.SZ#284
 3494	俺はどれくらい編めばいいのかな?	How many should I knit?	1	dialogue		1	GAME05.SZ#285
@@ -4380,7 +4380,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 4379	去年のライブはどんな感じだったんですか?	What was last year's show like?	3	dialogue		6	GAME06.SZ#329
 4380	鈴音ちゃん、朱美さんって聞いたことあるでしょ?	Suzune-chan, you've heard of Akemi-san, right?	1	dialogue		6	GAME06.SZ#330
 4381	ボーカルをやってた先輩ですね。今年卒業した。	The senpai who sang vocals. She graduated this year.	3	dialogue		6	GAME06.SZ#331
-4382	朱美さんってすごく強いノド持ってるんだけど、その朱美さんの声が枯れるくらいの盛り上がりだったよ。	Akemi-san had really tough pipes, but the crowd got so wild she sang herself hoarse.	1	dialogue		6	GAME06.SZ#332
+4382	朱美さんってすごく強いノド持ってるんだけど、その朱美さんの声が涸れるくらいの盛り上がりだったよ。	Akemi-san had really tough pipes, but the crowd got so wild she sang herself hoarse.	1	dialogue		6	GAME06.SZ#332
 4383	今年も頑張らないといけませんね。	We'll have to work hard this year too.	3	dialogue		6	GAME06.SZ#333
 4384	クリスマスライブも近づいてるんだよな…。	The Christmas show's coming up soon too...	1	dialogue		6	GAME06.SZ#334
 4385	私、すごく楽しみにしてるんです。	I'm really looking forward to it.	3	dialogue		6	GAME06.SZ#335
@@ -5040,8 +5040,8 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 5039	（紐緒さんだ。科学部がイヤで、電脳部に飛び込み入部したようだ…）	(Himoo-san. She got fed up with the science club and jumped ship to the computer club...)	1	dialogue		2	GAME07.SZ#216
 5040	電脳部が気に入ったみたいで良かったよ。	I'm glad you seem to like the computer club.	1	dialogue		2	GAME07.SZ#218
 5041	気に入ったというより、我慢できる範囲と言った方が正確ね。	It's more accurate to say it's within tolerable limits.	10	dialogue		2	GAME07.SZ#219
-5042	科学部って考えられないくらい、ひどかったの?	Was the science club really that unbearable?	1	dialogue		2	GAME07.SZ#220
-5043	文化祭のテーマに協力することが考えられないのよ。	Cooperating with their festival theme is what's unbearable.	10	dialogue		2	GAME07.SZ#221
+5042	科学部って耐えられないくらい、ひどかったの?	Was the science club really that unbearable?	1	dialogue		2	GAME07.SZ#220
+5043	文化祭のテーマに協力することが耐えられないのよ。	Cooperating with their festival theme is what's unbearable.	10	dialogue		2	GAME07.SZ#221
 5044	あんなものを手伝ったら、私の経歴に傷が付くわ。	If I helped with something like that, it would tarnish my record.	10	dialogue		2	GAME07.SZ#222
 5045	（紐緒さん、電脳部が気に入ったみたいで、一安心だよ…）	(Himoo-san seems to like the computer club. What a relief...)	1	dialogue		2	GAME07.SZ#223
 5046	（紐緒さん、よっぽどレーザーアートがイヤだったんだな…）	(Himoo-san must have really hated the laser art idea...)	1	dialogue		2	GAME07.SZ#224
@@ -5591,9 +5591,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 5590	割とちゃんとしたヤツみたいだな…。	Looks like a pretty decent one...	1	dialogue		1	GAME08.SZ#46
 5591	（端末を乗せる机だな…）	(A desk for a terminal...)	1	dialogue		1	GAME08.SZ#47
 5592	端末を乗せる机だな…。	A desk for a terminal...	1	dialogue		1	GAME08.SZ#48
-5593	（準備室の窓だ…）	(The prep room window...)	1	dialogue		1	GAME08.SZ#49
+5593	（準備室の扉だ…）	(The prep room door...)	1	dialogue		1	GAME08.SZ#49
 5594	（色々な物が保管してあるんだろう…）	(They probably keep all kinds of stuff in there...)	1	dialogue		1	GAME08.SZ#50
-5595	準備室の窓だ。	The prep room window.	1	dialogue		1	GAME08.SZ#51
+5595	準備室の扉だ。	The prep room door.	1	dialogue		1	GAME08.SZ#51
 5596	色々な物が保管してあるんだろう。	They probably keep all kinds of stuff in there.	1	dialogue		1	GAME08.SZ#52
 5597	電脳部の部室だ。	The computer club room.	1	dialogue		1	GAME08.SZ#56
 5598	電脳部の部室に戻ったぞ。	I'm back at the computer club room.	1	dialogue		1	GAME08.SZ#58
@@ -6539,7 +6539,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 6538	私たち文化祭で「漫才大会」に出場しようと思っているんだけど、手伝って欲しいんだ。	We're thinking of entering the "Comedy Contest" at the festival, and we want you to help.	12	dialogue		1	GAME0C.SZ#103
 6539	「漫才大会」って?	"Comedy Contest"?	1	dialogue		1	GAME0C.SZ#104
 6540	お前、そんなことも知らないのかよ。バンド大会と同じで伊集院がスポンサーしてるイベントだよ。	You don't even know that? It's an event Ijuin's sponsoring, just like the band contest.	6	dialogue		1	GAME0C.SZ#105
-6541	それで、優勝賞品がなんとディスティニーランドの30年間フリーパスチケットなの。	And the grand prize is, get this, a 30-year free pass to Destiny Land.	12	dialogue		1	GAME0C.SZ#106
+6541	それで、優勝商品がなんとディスティニーランドの30年間フリーパスチケットなの。	And the grand prize is, get this, a 30-year free pass to Destiny Land.	12	dialogue		1	GAME0C.SZ#106
 6542	さ、30年はすごいね…。と、とにかく、それに朝日奈さんと古式さんが出るんだ?	Th-thirty years is crazy... A-anyway, so you and Koshiki-san are entering?	1	dialogue		1	GAME0C.SZ#107
 6543	好雄先生書き下ろしのスペシャルネタ本を渡してるからな。優勝候補の一角だ。	I gave them a special joke book written by yours truly. They're among the favorites.	6	dialogue		1	GAME0C.SZ#108
 6544	ですが、わたくしがテニス部の準備で忙しくて、練習の時間がとれないでいるんです。	However, I am busy preparing for the tennis club, so I cannot find time to practice.	11	dialogue		1	GAME0C.SZ#109
@@ -6742,7 +6742,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 6741	だしょー?私もお気になの。	Right? It's my fave too.	12	dialogue		1	GAME0C.SZ#352
 6742	奇麗な髪だね。	Your hair's really pretty.	1	dialogue		1	GAME0C.SZ#353
 6743	やっぱ分かる?この前、最新のヘアパック買ってみたんだ。	You can tell? I bought the newest hair treatment the other day.	12	dialogue		1	GAME0C.SZ#354
-6744	最近テレビでCMやってるヤツ。■ゲットしちゃった。	The one they've been advertising on TV lately. Totally scored it.	12	dialogue		1	GAME0C.SZ#356
+6744	最近テレビでCMやってるヤツ。即ゲットしちゃった。	The one they've been advertising on TV lately. I grabbed it right away.	12	dialogue		1	GAME0C.SZ#356
 6745	この前のヘアパック、買って正解だったみたい。	Looks like buying that hair treatment was a good call.	12	dialogue		1	GAME0C.SZ#357
 6746	流行の髪型だね。	That's a trendy hairstyle.	1	dialogue		1	GAME0C.SZ#358
 6747	さすがチェックしてるね。	You really keep up.	12	dialogue		1	GAME0C.SZ#359
@@ -8480,7 +8480,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8479	へえ、そう。親友っていうことね?でも、そんな悪い噂ばっかりでもないわよ。	Oh, really. So you're best friends? But the rumors aren't all bad, you know.	2	dialogue		11	GAME0E.SZ#1337
 8480	悪い噂もあるわけだな。	So there are bad ones.	1	dialogue		11	GAME0E.SZ#1338
 8481	ちょっとね。でも、明るくていい人そうよね。	A few. But he seems cheerful and nice.	2	dialogue		11	GAME0E.SZ#1339
-8482	変人ではあるけどね。	He's a weirdo, though.	1	dialogue		11	GAME0E.SZ#1340
+8482	善人ではあるけどね。	He is a good guy, though.	1	dialogue		11	GAME0E.SZ#1340
 8483	親友のあなたの方がよく知ってるでしょ?	As his best friend, you'd know better, right?	2	dialogue		11	GAME0E.SZ#1341
 8484	俺について	About me		fixed	10	11	GAME0E.SZ#1342
 8485	#片桐さん#、俺のことどう思う?	#片桐さん#, what do you think of me?	1	dialogue		11	GAME0E.SZ#1343
@@ -9602,7 +9602,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9601	高貴なる家系	Noble Family		fixed	12	1	GAME12.SZ#185
 9602	今はまだ遠いLovesong	Love Song Still Far Away		fixed	28	1	GAME12.SZ#186
 9603	思い出の数だけ…	Every Memory...		fixed	16	1	GAME12.SZ#187
-9604	海			fixed	2	1	GAME12.SZ#188
+9604	海	Sea		fixed		1	GAME12.SZ#188
 9605	美術館	Museum		fixed	6	2	GAME12.SZ#189
 9606	つかの間の休日	Brief Holiday		fixed	14	1	GAME12.SZ#190
 9607	プラネタリウム	Planetarium		fixed	14	1	GAME12.SZ#191
@@ -9832,7 +9832,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9831	…ふふ、そう。あなたってけっこうシャイなのね。ふふ…。	...Hehe, okay. You're pretty shy, aren't you. Hehe...	2	dialogue		1	GAME13.SZ#142
 9832	それじゃ、バイバイ!	Well then, bye-bye!	2	dialogue		1	GAME13.SZ#143
 9833	今度どこか遊びに行かないか…。	Want to go hang out somewhere sometime...?	1	dialogue		1	GAME13.SZ#144
-9834	…煙突ね。	...That smokestack.	2	dialogue		1	GAME13.SZ#145
+9834	…唐突ね。	...That's sudden.	2	dialogue		1	GAME13.SZ#145
 9835	ふふ…。考えておくわ!	Hehe... I'll think about it!	2	dialogue		1	GAME13.SZ#147
 9836	えーと…。#片桐さん#は…。	Let's see... #片桐さん# is...	1	dialogue		1	GAME13.SZ#148
 9837	ハイ!	Hi!	2	dialogue		1	GAME13.SZ#149
@@ -10070,7 +10070,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10069	ほら、水びたし。びっくりしちゃった。	See, I'm soaked. It surprised me.	2	dialogue		1	GAME15.SZ#87
 10070	…。はあ。	... Uh-huh.	1	dialogue		1	GAME15.SZ#88
 10071	もう上がったけど。いやー通り雨っていうヤツねー。初めて合ったわー!	It's stopped now. Wow, I guess that's what they call a passing shower. My first time getting caught in one!	2	dialogue		1	GAME15.SZ#89
-10072	はは…。そりゃ大変だったね。ところでノド渇いてない?	Haha... That must have been rough. By the way, aren't you thirsty?	1	dialogue		1	GAME15.SZ#90
+10072	はは…。そりゃ大変だったね。ところでノド乾いてない?	Haha... That must have been rough. By the way, aren't you thirsty?	1	dialogue		1	GAME15.SZ#90
 10073	え!どうしてわかるの!?	What! How did you know!?	2	dialogue		1	GAME15.SZ#91
 10074	なんとなくね。いいよ、何か買ってくるよ。	Just a feeling. It's fine, I'll go buy something.	1	dialogue		1	GAME15.SZ#92
 10075	ん…?何。	Hm...? What.	1	dialogue		1	GAME15.SZ#97
@@ -10278,7 +10278,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10277	でも、中学を卒業する時に、美術の先生がこう言いました。「これからは、あなたが本当に描きたいものを描いてください」って。	But when I graduated middle school, my art teacher told me: "From now on, paint what you truly want to paint."	2	dialogue		1	GAME16.SZ#97
 10278	その時は意味がよくわからなかったけど、高校に入って、絵を描こうとした時に…ふと筆が進まなくなってしまった事に気づきました。	I didn't really understand what she meant then, but after I started high school, when I tried to paint... I suddenly realized my brush wouldn't move.	2	dialogue		1	GAME16.SZ#98
 10279	私はいったい何を描けばいいんだろう…?私は何が描きたいんだろう…?	What on earth should I paint...? What do I want to paint...?	2	dialogue		1	GAME16.SZ#99
-10280	仕方がないから油絵やったり水彩画をやったり…人物画や風景画や、いろんなものにトライしたけど…。	Not knowing what else to do, I tried oils, watercolors... portraits, landscapes, all kinds of things...	2	dialogue		1	GAME16.SZ#100
+10280	仕方がないから油絵やったり水墨画をやったり…人物画や風景画や、いろんなものにトライしたけど…。	Not knowing what else to do, I tried oils, ink painting... portraits, landscapes, all kinds of things...	2	dialogue		1	GAME16.SZ#100
 10281	やっぱり何か違いました。	But something still felt wrong.	2	dialogue		1	GAME16.SZ#101
 10282	そんな時、パリに住んでいる叔母からこちらで絵の勉強をしないか、という話がありました。	Around then, my aunt who lives in Paris asked if I'd like to come study painting there.	2	dialogue		1	GAME16.SZ#102
 10283	パリに行けばなんとかなる、っていうわけでもないんだけど…もしかしたら私が本当に描きたいものが見つかるかもしれない…。	It's not like going to Paris will magically fix everything... but maybe I'll find what I truly want to paint...	2	dialogue		1	GAME16.SZ#103
@@ -10541,7 +10541,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10540	ふふ…。あなたのは「芸術」じゃない方の秋ね。	Hehe... For you it's the other autumn, not the "art" one.	2	dialogue		8	GAME17.SZ#209
 10541	すがすがしい秋の空だ。いい天気で良かった。	A refreshing autumn sky. I'm glad the weather's nice.	1	dialogue		8	GAME17.SZ#210
 10542	#片桐さん#。企画展示の「贋作」って何?	#片桐さん#. What's a "forgery," like in the special exhibit?	1	dialogue		8	GAME17.SZ#211
-10543	名画を似せて描いた静物の絵のことよ。	It's a painting made to look like a famous masterpiece.	2	dialogue		8	GAME17.SZ#212
+10543	名画を似せて描いた偽物の絵のことよ。	It means a fake painted to look like a famous masterpiece.	2	dialogue		8	GAME17.SZ#212
 10544	へえ。そんなの本当にあるんだ。	Huh. So those really exist.	1	dialogue		8	GAME17.SZ#213
 10545	そうね。高い値段がつくような有名な画家の絵には贋作はつきものだとかいうわね。私も見るのは初めてだけど。	Right. They say forgeries always come with paintings by famous artists that sell for high prices. It's my first time seeing them, though.	2	dialogue		8	GAME17.SZ#214
 10546	贋作展か…。こういう展示ってけっこうあるの?	A forgery exhibit, huh... Are exhibits like this common?	1	dialogue		8	GAME17.SZ#215
@@ -10826,7 +10826,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10825	左にだけ雲があるよ。	Only the left one has a cloud.	1	dialogue		1	GAME1B.SZ#83
 10826	右は目をつぶってるよ。	The one on the right has its eyes closed.	1	dialogue		1	GAME1B.SZ#84
 10827	左にだけ絵がある。	Only the left one has a picture.	1	dialogue		1	GAME1B.SZ#85
-10828	右は、杯が一本多いだろ?	The right one has one more post, see?	1	dialogue		1	GAME1B.SZ#86
+10828	右は、柱が一本多いだろ?	The right one has one more post, see?	1	dialogue		1	GAME1B.SZ#86
 10829	左にだけ窓の取っ手がある。	Only the left one has a window handle.	1	dialogue		1	GAME1B.SZ#87
 10830	くつ下の長さが違うよ。	The socks are different lengths.	1	dialogue		1	GAME1B.SZ#88
 10831	…そこも同じよ…。あーあ。ダメだわ。私もうギブアップ!	...That's the same too... Aww. It's no use. I give up!	2	dialogue		1	GAME1B.SZ#89
@@ -11608,7 +11608,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11607	そう?それじゃ、食べましょうか。私もうお腹ペコペコ!いただきまーす!	Okay? Then let's eat. I'm starving! Itadakimasu, let's eat!	2	dialogue		1	GAME20.SZ#26
 11608	サラダのメニューだ。	The salad menu.	1	dialogue		1	GAME20.SZ#28
 11609	女の子には人気のメニューらしい。	Seems to be popular with girls.	1	dialogue		1	GAME20.SZ#29
-11610	ドリンクのメニューだ。もう夏の限定賞品は売ってないな…。	The drink menu. They're not selling the summer-only items anymore...	1	dialogue		1	GAME20.SZ#30
+11610	ドリンクのメニューだ。もう夏の限定商品は売ってないな…。	The drink menu. They're not selling the summer-only items anymore...	1	dialogue		1	GAME20.SZ#30
 11611	10月だもんな…。	It's October, after all...	1	dialogue		1	GAME20.SZ#31
 11612	ドリンクのメニューだ。	The drink menu.	1	dialogue		1	GAME20.SZ#32
 11613	女の子がサラダを運んでる。	A girl is carrying a salad.	1	dialogue		1	GAME20.SZ#33
@@ -11920,9 +11920,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11919	スタジオの中が見えるぞ。	I can see inside the studio.	1	dialogue		1	GAME23.SZ#9
 11920	いかにも最新型って感じだな。プロ用のスタジオってこんななんだ…。	It looks totally state-of-the-art. So this is what a pro studio is like...	1	dialogue		1	GAME23.SZ#10
 11921	スタジオの機材が見える。機材はかなり充実しているみたいだ。	I can see the studio equipment. It looks really well stocked.	1	dialogue		1	GAME23.SZ#11
-11922	分厚い窓だ。	A thick window.	1	dialogue		1	GAME23.SZ#12
-11923	音が漏れないように防音窓になっているんだな。	It's a soundproof window so no sound leaks out.	1	dialogue		1	GAME23.SZ#13
-11924	防音窓の分厚い窓だ。誰も使ってないのかな…。	A thick soundproof window. Is no one using it...?	1	dialogue		1	GAME23.SZ#14
+11922	分厚い扉だ。	A thick door.	1	dialogue		1	GAME23.SZ#12
+11923	音が漏れないように防音扉になっているんだな。	It's a soundproof door so no sound leaks out.	1	dialogue		1	GAME23.SZ#13
+11924	防音扉の分厚い扉だ。誰も使ってないのかな…。	A thick soundproof door. Is no one using it...?	1	dialogue		1	GAME23.SZ#14
 11925	『RECORDING』と書かれたランプだ。	A lamp that says "RECORDING."	1	dialogue		2	GAME23.SZ#15
 11926	…。本当にここでCDのレコーディングとかするんだな…。	... They really record CDs and stuff here...	1	dialogue		2	GAME23.SZ#16
 11927	『RECORDING』と書かれたランプだ。今は消えている。	A lamp that says "RECORDING." It's off right now.	1	dialogue		2	GAME23.SZ#17
@@ -12160,9 +12160,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12159	真剣に仕事してるみたいだ…。	They seem to be working seriously...	1	dialogue		1	GAME2B.SZ#47
 12160	ちょっと話しかけづらいな…。	Kind of hard to talk to them...	1	dialogue		1	GAME2B.SZ#48
 12161	真剣に仕事してるみたいだ…。ちょっと話しかけづらいな…。	They seem to be working seriously... Kind of hard to talk to them...	1	dialogue		1	GAME2B.SZ#49
-12162	窓が開いてるってことは本番中じゃないみたいだけど…。	The window's open, so they're not recording, it seems...	1	dialogue		1	GAME2B.SZ#50
+12162	扉が開いてるってことは本番中じゃないみたいだけど…。	The door's open, so they're not recording, it seems...	1	dialogue		1	GAME2B.SZ#50
 12163	ちょっと入りにくいな…。	Kind of hard to go in...	1	dialogue		1	GAME2B.SZ#51
-12164	窓は開いてるけど、ちょっと入りにくいな…。	The window's open, but it's kind of hard to go in...	1	dialogue		1	GAME2B.SZ#52
+12164	扉は開いてるけど、ちょっと入りにくいな…。	The door's open, but it's kind of hard to go in...	1	dialogue		1	GAME2B.SZ#52
 12165	ランプは消えてるみたいだな。	The lamp seems to be off.	1	dialogue		1	GAME2B.SZ#53
 12166	つまり本番中じゃないってわけだけど…。	Which means they're not recording, but...	1	dialogue		1	GAME2B.SZ#54
 12167	中にはちょっと入りにくいな…。	It's kind of hard to go inside...	1	dialogue		1	GAME2B.SZ#55
@@ -12205,9 +12205,9 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 12204	スタッフの人が仕事してる。	The staff are working.	1	dialogue		1	GAME2B.SZ#99
 12205	色々、調整してくださってるみたいです。詳しいことはよく分からないんですけど…。	They seem to be adjusting all sorts of things. I don't really understand the details...	14	dialogue		1	GAME2B.SZ#100
 12206	（スタッフの人が仕事してる…）	(The staff are working...)	1	dialogue		1	GAME2B.SZ#101
-12207	（分厚い窓だ…）	(A thick window...)	1	dialogue		1	GAME2B.SZ#102
-12208	（音が漏れないように防音窓になっているんだな…）	(It's a soundproof window so no sound leaks out...)	1	dialogue		1	GAME2B.SZ#103
-12209	（防音窓の分厚い窓だ…）	(A thick soundproof window...)	1	dialogue		1	GAME2B.SZ#104
+12207	（分厚い扉だ…）	(A thick door...)	1	dialogue		1	GAME2B.SZ#102
+12208	（音が漏れないように防音扉になっているんだな…）	(It's a soundproof door so no sound leaks out...)	1	dialogue		1	GAME2B.SZ#103
+12209	（防音扉の分厚い扉だ…）	(A thick soundproof door...)	1	dialogue		1	GAME2B.SZ#104
 12210	（第二スタジオのプレートだ…）	(The Studio 2 plate...)	1	dialogue		1	GAME2B.SZ#108
 12211	（これから栗林さん達が使うらしい…）	(Kuribayashi-san and her people are using it next, it seems...)	1	dialogue		1	GAME2B.SZ#109
 12212	（俺達が練習した、第二スタジオのプレートだ…）	(The plate for Studio 2, where we practiced...)	1	dialogue		1	GAME2B.SZ#110

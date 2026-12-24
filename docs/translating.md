@@ -7,7 +7,7 @@ Everything a translator edits is in `translations/`.
 | `script.tsv` | All story text, menus and choices: one row per unique Japanese line (13,511 rows: 12,590 dialogue, 921 fixed-length). GAME1.DPK and GAME2.DPK carry identical string tables, so one sheet covers both discs. The speaker column holds speaker numbers (tile + 1, see `names.tsv`). |
 | `voice.tsv` | Subtitles of voiced lines, one row per unique clip text (5,296 rows). Use `||` to split the English into pages that match the clip's own pages one to one; the patcher then keeps the original timing and speakers. |
 | `names.tsv` | Speaker name tabs (NAMEID set: tile, Japanese, English). |
-| `batches/` | Per-scene batches (`id<TAB>english`). Run `python tools/merge.py` to merge them into `script.tsv` and check them. |
+| `batches/` | Per-scene batches (`id<TAB>english`). Run `python tools/merge.py` to merge them into `script.tsv` and check them. **The batches lack the later proofreading fixes (about 150 lines), so merging them now would undo those: edit `script.tsv` directly.** |
 
 The `.tsv` files are tab-separated UTF-8. Keep the columns in the same order.
 
@@ -38,8 +38,14 @@ Or, to check sizes without a disc image: `python tools/build_dpk.py GAME1.DPK FO
 `tools/glyph_table.tsv` was built by aligning the Vol. 2 glyph sequence with Vol. 3's verified table
 (`glyph-table-build/align.py`; bitmaps differ in shading, so the match uses rendered reference fonts plus
 sequence order), OCR for the rest (`ocrrest.py`), and context fixes (`manual_fixes.tsv`, applied by
-`mktable.py`). Expect a few remaining look-alike errors in rare kanji: fix them in `tools/glyph_table.tsv`
-(and `manual_fixes.tsv`) as they turn up.
+`mktable.py`). Every glyph the script or a voice clip uses was compared with its font bitmap in v0.5.3, which
+corrected 20 look-alikes in use. To fix another one, change `tools/glyph_table.tsv` and `manual_fixes.tsv`, and also the
+Japanese text in `script.tsv` and `voice.tsv`: the patcher finds each English line by its decoded Japanese.
+
+## CD player titles
+
+Track titles have fixed slots. If a title's English is too long for its slot, `reinsert.py` moves the title and
+updates the CD player's pointer to it (海, "Sea", in `GAME12.SZ`), so its `max_bytes` is blank in `script.tsv`.
 
 ## Version number
 
