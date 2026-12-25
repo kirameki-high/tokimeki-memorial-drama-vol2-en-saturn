@@ -6,6 +6,16 @@ engine draws the English: the patch rewrites every scene's text, the subtitles o
 speaker name tabs, and redraws the title screen, credits, date cards, name-entry tabs, mini-game graphics and
 Insert Disc screens. Name entry takes up to 8 Latin letters for each of the player's names, first name first; the confirm buttons read OK! / NO!.
 
+This is an unofficial fan project, and you need your own copy of the game to use it (see the [disclaimer](#disclaimer)).
+
+| | |
+|---|---|
+| <img src="docs/screenshots/title-screen.png" width="400" alt="Title screen with the English subtitle A Love Song in Many Colors"> | <img src="docs/screenshots/name-entry.png" width="400" alt="Name entry with Kenji Mori filled in, first name first"> |
+| <img src="docs/screenshots/opening-scene.png" width="400" alt="Kenji: But a guy like me is actually a bit of a celebrity at school."> | <img src="docs/screenshots/suzune-notebook.png" width="400" alt="Suzune: Oh, here. This is the songwriting notebook you asked for, senpai."> |
+| <img src="docs/screenshots/takumi-and-fans.png" width="400" alt="Girl A: Hey, hey. Takumi-senpai, do you have plans for the festival next week?"> | <img src="docs/screenshots/what-kind-of-song.png" width="400" alt="Girl B: Senpai, what kind of song is it going to be this time?"> |
+
+*Emulator screenshots from builds up to v0.5.2. Artwork © Konami.*
+
 **Work in progress (v0.5.3).** The whole script (13,511 lines) and all 5,296 voice-clip subtitles are translated, but
 a few menu pictures and the staff roll are still in Japanese and the game hasn't been played through yet: see
 [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md). The translation was made with Claude (Anthropic), scene by
