@@ -500,7 +500,7 @@ d1:GAME01.SZ:11d94	あれ、おかしいな…?	Huh, that's weird...?	6	あれ�
 d1:GAME01.SZ:fd83	うむ…。	Hmm...	6	……。	1
 d1:GAME01.SZ:dda5	あいつら、知らないんじゃ{213f}	She doesn't know!	6	あいつ知らないんじゃ!	1
 d1:GAME01.SZ:c025	朝日奈んとこに行ってみよう!	Let's go find Asahina!	6	朝日奈んとこに行ってみよう!	1
-d1:GAME01.SZ:1c5f8	でも、まさか知らないなんてこと…。	But there's no way she doesn't know... It was posted on the bulletin board in big letters.	6	でも、まさか知らないなんてこと…。掲示板にでっかく乗ってたんだぜ。	1
+d1:GAME01.SZ:1c5f8	でも、まさか知らないなんてこと…。	But there's no way she doesn't know...	6	でも、まさか知らないなんてこと…。掲示板にでっかく乗ってたんだぜ。	1
 d1:GAME01.SZ:185e3	あいつが知らなくても古式さんが…。	Even if she doesn't know, Koshiki-san...	6	あいつが知らなくても古式さんが…。	1
 d1:GAME01.SZ:e531	あれ、どうしたの?二人で青い顔して? / な!朝日奈!	Huh, what's wrong? You two look pale.||A-Asahina!	12	あら、お二人さん。どうしたの?青い顔して…。	1
 d1:GAME01.SZ:1d68e	何って、今から遊びに行くとこ。 / あ!いっけなーい、時間に間に合わないよぅ!	What do you mean? I'm going to a movie. Oh no! I'm gonna be late!	12	何って、今から映画に行くとこ。 あ!いっけなーい、時間に間に合わないよぅ!	1
@@ -673,7 +673,7 @@ d1:GAME02.SZ:a637	あなたが一生懸命なのを見てると、何だか私�
 d1:GAME02.SZ:ca0a	みんな今度の文化祭に向けて一生懸命だもの…。 / きっと素敵な文化祭になるよ。	Everyone's working so hard for this festival...||It's going to be a wonderful festival, I just know it.	8	あなただけじゃない。みんな今度の文化祭に向けて一生懸命だもの。 今年は、きっと素敵な文化祭になるよ。	1
 d1:GAME02.SZ:1dafa	うん。ふふふ…。	Mm. Hee-hee-hee...	8	うん。フフフ。	1
 d1:GAME02.SZ:3690	はーい。	Coming!	8	はーい。	1
-d1:GAME02.SZ:16ad	ごめんね。もう行かないと。	I have to go.	8	もう行かないと。	1
+d1:GAME02.SZ:16ad	ごめんね。もう行かないと。	Sorry. I have to go.	8	もう行かないと。	1
 d1:GAME02.SZ:10a46	そうね。ふふふ…。	That's right. Hee-hee-hee...	8	そうね。フフフ。	1
 d1:GAME02.SZ:ea2d	そうだ。私、実行委員のみんなに知らせてくるね。	Oh, I'll go tell everyone on the committee.	8	そうだ、私、実行委員のみんなに知らせて来るね。	1
 d1:GAME02.SZ:cb80	うん、みんなきっと喜ぶと思う。それじゃ。	Okay, I'm sure they'll be happy. See you.	8	うん、みんなきっと喜ぶと思う。それじゃ。	1
@@ -1527,7 +1527,7 @@ d1:GAME06.SZ:8465	去年のライブは、どんな感じだったんですか?	
 d1:GAME06.SZ:212da	ボーカルをやってた先輩ですね。今年卒業した。	The senpai who sang vocals. She graduated this year.	3	ボーカルをやってた先輩ですね。今年卒業した。	1
 d1:GAME06.SZ:4729	今年も負けないように、がんばらないといけませんね。	We'll have to work hard this year too.	3	今年も頑張らないといけませんね。	1
 d1:GAME06.SZ:1bb9e	私、すごく楽しみにしてるんです。	I'm really looking forward to it.	3	私、すごく楽しみにしてるんです。	1
-d1:GAME06.SZ:17cf7	すごく素敵でしたよ。私も文化祭で弾いてみたいです。	I think it's really wonderful. I'd love to play it at the festival.	3	すごく素敵だと思います。私も文化祭で弾いてみたいです。	1
+d1:GAME06.SZ:17cf7	すごく素敵でしたよ。私も文化祭で弾いてみたいです。	It was really wonderful. I'd love to play it at the festival too.	3	すごく素敵だと思います。私も文化祭で弾いてみたいです。	1
 d1:GAME06.SZ:153a0	どうかしたんですか?	Is something wrong?	3	どうかしたんですか?	1
 d1:GAME06.SZ:4679	はい、先輩の曲はいつも素敵ですよね。	Yes, your songs are always wonderful, senpai.	3	はい、先輩の曲はいつも素敵ですよね。	1
 d1:GAME06.SZ:1bbb2	まだ悩んでるんですか…?	Are you still worrying about it...?	3	まだ悩んでるんですか…?	1
@@ -1706,7 +1706,7 @@ d1:GAME06.SZ:d23a	早く上げて来いよ。なんだかんだ言っても、�
 d1:GAME06.SZ:1ea8c	いいよ、すごく。前にも言ったけどな。	It's good, really good. Like I said before.	5	いいよ、すごく。前にも言ったけどな。	1
 d1:GAME06.SZ:1b252	ドラム。	Drums.	5	ドラム。	1
 d1:GAME06.SZ:b112	聞くまでもないだろう?	Do you even need to ask?	5	聞くまでもないだろう?	1
-d1:GAME06.SZ:75f9	そうだな。やっぱりプロにはなりたいよ。叔父貴のドラム、ずっと見て育ったからな。	Yeah. I do want to go pro. My dad, my brother and my uncle are all drummers. It runs in the family.	5	そうだな。やっぱりプロにはなりたいよ。ウチは親父も兄貴も叔父さんもみんなドラマーをやっている家系だからな。	1
+d1:GAME06.SZ:75f9	そうだな。やっぱりプロにはなりたいよ。叔父貴のドラム、ずっと見て育ったからな。	Yeah. I do want to go pro. I grew up watching my uncle play the drums, after all.	5	そうだな。やっぱりプロにはなりたいよ。ウチは親父も兄貴も叔父さんもみんなドラマーをやっている家系だからな。	1
 d1:GAME06.SZ:1d9a	なれたら、の話さ。	If I can make it.	5	なれたら、の話さ。	1
 d1:GAME06.SZ:12fce	どうって?	...? What do you mean?	5	…?どうって?	1
 d1:GAME06.SZ:11112	なんだ?心配ごとでもあるのか?	What? Are you worried about something?	5	なんだ?心配ごとでもあるのか?	1
@@ -2486,7 +2486,7 @@ d1:GAME0C.SZ:a965	あー、なんか同情する目つき。やめてよねー�
 d1:GAME0C.SZ:6e1e	もう、そんな目で見ないでよ。	Jeez, don't look at me like that.	12	もう、そんな目で見ないでよ。	1
 d1:GAME0C.SZ:ed46	私ってツッコミの天才かもね。	Maybe I'm a comedy genius.	12	私ってツッコミの天才かもね。	1
 d1:GAME0C.SZ:12c53	気にしない気にしない。そのうち上手くなるって。	Don't worry, don't worry. You'll get better eventually.	12	気にしない気にしない。そのうち上手くなるって。	1,2
-d1:GAME0C.SZ:3980	うん。せっかく台本覚えたんだもんね。	Yeah. I memorized the whole script, so we totally have to win.	12	うん。せっかく台本覚えたんだから、優勝するっきゃないよね。	1
+d1:GAME0C.SZ:3980	うん。せっかく台本覚えたんだもんね。	Yeah. After I went and memorized the script and all.	12	うん。せっかく台本覚えたんだから、優勝するっきゃないよね。	1
 d1:GAME0C.SZ:12c94	え?何かついてる?	Huh? Is there something in it?	12	え?何かついてる?	1
 d1:GAME0C.SZ:10d8a	あ、わかる?さすが、チェックしてるね。	Oh, you can tell? You really keep up.	12	あ、分かる?さすがチェックしてるね。	1
 d1:GAME0C.SZ:ed85	だしょー?私も超お気になの。	Right? It's my fave too.	12	だしょー?私もお気になの。	1
@@ -2605,7 +2605,7 @@ d1:GAME0C.SZ:10ed3	え?卒業した後?そんなの決めてるわけないじ�
 d1:GAME0C.SZ:eea5	ゲロゲロー、大学入ってまで勉強するなんて、考えただけでトリハダ出ちゃうよ。	Ew, the worst. Studying even in college? Just thinking about it gives me goosebumps.	12	ゲロー、最悪。大学入ってまで勉強するなんて、考えただけでサブイボ出ちゃうよ。	1
 d1:GAME0C.SZ:cf84	うーん、それもちょっとねぇ…。	Hmm, that's kinda meh too...	12	うーん、それもちょっとねぇ…。	1
 d1:GAME0C.SZ:1e34d	うん、卒業してから考えるね。	Yeah, I'll think about it after graduation.	12	うん、卒業してから考えるよ。	1
-d1:GAME0C.SZ:1a9af	うるさいなぁ。そんなの卒業してから考えるわよ。	I told you, I haven't decided. I'll think about that after graduation.	12	だから決めてないって言ってるじゃない。そんなの卒業してから考えるよ。	1
+d1:GAME0C.SZ:1a9af	うるさいなぁ。そんなの卒業してから考えるわよ。	Oh, quit nagging. I'll think about that after graduation.	12	だから決めてないって言ってるじゃない。そんなの卒業してから考えるよ。	1
 d1:GAME0C.SZ:aa86	そんなの今から考えたって無駄じゃん。	Thinking about it now is pointless.	12	そんなの今から考えたって無駄じゃん。	1,2
 d1:GAME0C.SZ:6f21	アレが天然ってところが、ゆかりのすごいとこなのよね。	The amazing thing about Yukari is that it's totally natural.	12	アレが天然ってところが、ゆかりのすごいとこなのよ。	1
 d1:GAME0C.SZ:3a66	相方君のお手本のお陰もあるし…私も普段からゆかりに鍛えられてたみたい。	Your example helped, Partner... and I guess Yukari's been training me every day without me noticing.	12	相方君のお手本のお陰もあるし…私も普段からゆかりに鍛えられてたみたい。	1
@@ -4050,7 +4050,7 @@ d1:GAME2B.SZ:1f8b1	すごいなぁ。	That's amazing.	14	すごいなぁ。	1
 d1:GAME2B.SZ:91d2	へえ、バンドコンテストがあるんですか。	Wow, there's a band contest?	14	へえ、バンドコンテストがあるんですか。	1
 d1:GAME2B.SZ:1ca1b	いいえ…?	No...	14	いえ…。	1
 d1:GAME2B.SZ:13ab7	聞いてくれてるんですか?ありがとうございます。	You listen? Thank you so much.	14	聞いてくれてるんですか?ありがとうございます。	1
-d1:GAME2B.SZ:258c1	あらためまして、栗林みえです。よろしくおねがいします。	Nice to meet you.	14	よろしくおねがいします。	1
+d1:GAME2B.SZ:258c1	あらためまして、栗林みえです。よろしくおねがいします。	Let me introduce myself properly. I'm Mie Kuribayashi. Nice to meet you.	14	よろしくおねがいします。	1
 d1:GAME2B.SZ:18bbe	よーし、そろそろ始めようか?	All right, shall we get started?	29	よーし、そろそろ始めよっか?	1
 d1:GAME2B.SZ:23af2	あ、始まるみたいです。	Oh, looks like we're starting.	14	あ、始まるみたいです。	1
 d1:GAME2B.SZ:21a46	はい、いいですよ。	Sure. Of course.	14	はい。いいですよ。	1
@@ -4080,7 +4080,7 @@ d1:GAME2B.SZ:15b08	はい!もう楽しみで楽しみで。	Yes! I'm so excited.
 d1:GAME2B.SZ:13a7a	私も夢みたいなんです。私なんかがCD出しちゃっていいのかなって。	It feels like a dream to me too. I wonder if someone like me should really be putting out a CD.	14	私も夢みたいなんです。私なんかがCD出しちゃっていいのかなって。	1
 d1:GAME2B.SZ:25881	とっても、明るくて元気な曲なんです。 / 夏にあったイベントでも歌ったんですけど、すっごく盛り上がったんです。	It's a really bright, upbeat song. I sang it at a summer event too, and the crowd went wild.	14	とっても、明るくて元気な曲ですよ。夏のイベントでも歌ったんですけど、すごく盛り上がったんです。	1
 d1:GAME2B.SZ:23a80	サビのところで、ファンのみんなが曲に合わせて振り付けしてくれて、感激しました。	At the chorus, all the fans did dance moves along with the song. I was so moved.	14	サビのところで、ファンのみんなが曲に合わせて振り付けしてくれて、感激しました。	1
-d1:GAME2B.SZ:219dc	このお仕事を始めて、一番嬉しかったことの一つですね。	It's my best memory since starting this job.	14	このお仕事を始めて、一番の思い出ですね。	1
+d1:GAME2B.SZ:219dc	このお仕事を始めて、一番嬉しかったことの一つですね。	It's one of the happiest things since I started this job.	14	このお仕事を始めて、一番の思い出ですね。	1
 d1:GAME2B.SZ:1f8a0	今からすっごく楽しみです。	I'm really looking forward to it.	14	今からすごく楽しみです。	1
 d1:GAME2B.SZ:91a9	今は発声と歌とダンスとお芝居のレッスンを受けさせてもらってます。	Right now I'm taking lessons in singing, dancing, acting and voice.	14	今は歌とダンスと演技と発声のレッスンを受けさせてもらってます。	1
 d1:GAME2B.SZ:55c9	着替えをコインロッカーに入れて置いて、学校が終わったらすぐにレッスンに行けるようにしてるんですよ。	I keep a change of clothes in a coin locker so I can go straight to lessons after school.	14	着替えをコインロッカーに入れて置いて、学校が終わったらすぐにレッスンに行けるようにしてるんですよ。	1
@@ -4111,7 +4111,7 @@ d1:GAME2B.SZ:139d9	ちょうど、社会科の授業でそういうことを習�
 d1:GAME2B.SZ:257eb	私もそうだったんですけど、標準語の勉強のために見始めたんです。	Me neither, but I started watching to study standard Japanese.	14	私もそうだったんですけど、標準語の勉強のために見始めたんです。	1
 d1:GAME2B.SZ:239e9	私、中学まで大阪にいたんです。	I lived in Osaka until middle school.	14	私、中学まで大阪にいたんです。	1
 d1:GAME2B.SZ:21933	数学かなぁ。将来全然役に立ちそうに無いじゃないですか?	Math. It doesn't seem like it'll ever be useful in the future, does it?	14	数学ですね。将来全然役に立ちそうに無いじゃないですか?	1
-d1:GAME2B.SZ:1f7ec	中学校で習ったことでも、まだあんまり役にたってないし。	I don't think anything I learned in middle school has been useful even once.	14	中学校で習ったことでも一度だって役にたったこと無いと思うな。	1
+d1:GAME2B.SZ:1f7ec	中学校で習ったことでも、まだあんまり役にたってないし。	Even what I learned in middle school hasn't been much use yet.	14	中学校で習ったことでも一度だって役にたったこと無いと思うな。	1
 d1:GAME2B.SZ:9117	標準語の勉強のためにニュースを見始めたお陰です。	Thanks to watching the news to study standard Japanese.	14	標準語の勉強のためにニュースを見始めたお陰です。	1
 d1:GAME2B.SZ:5508	はい。みーんな応援してくれてます。イベントに来てくれることもあるんですよ。	Yes. They all cheer me on. Sometimes they even come to my events.	14	はい。みんな応援してくれてます。イベントに来てくれることもあるんですよ。	1
 d1:GAME2B.SZ:1c982	{b00b}CDも絶対買うからね」って言ってくれてるんです。	They tell me, "We're totally buying your CD."	14	「CDも絶対買うからね」って言ってくれてるんです。	1
@@ -4484,7 +4484,7 @@ d1:GAME33.SZ:17fbc	すごく豪華なスタジオでしたよね。	It was a rea
 d1:GAME33.SZ:15764	康司先輩のお陰で有意義な練習が出来ましたね。	Thanks to Koji-senpai, we had a really productive practice.	3	康司先輩のお陰で有意義な練習が出来ましたね。	1
 d1:GAME33.SZ:13693	そうですね。何だか緊張します…。	Yes. I'm kind of nervous...	3	そうですね。何だか緊張します…。	1
 d1:GAME33.SZ:254ea	先輩、新曲はどうですか…?	Senpai, how's the new song...?	3	先輩、新曲はどうですか…?	1
-d1:GAME33.SZ:215f4	あ…でもまだ間に合いますよ。みんな、テクニックありますから何とかなります。	Oh, but there's still time. Everyone's got the technique, so I'm sure we can sight-read it.	3	あ、でもまだ間に合いますよ。みんな、テクニックはあるんだから初見の楽譜でもきっと大丈夫ですよ。	1
+d1:GAME33.SZ:215f4	あ…でもまだ間に合いますよ。みんな、テクニックありますから何とかなります。	Oh, but there's still time. Everyone's got the technique, so we'll manage somehow.	3	あ、でもまだ間に合いますよ。みんな、テクニックはあるんだから初見の楽譜でもきっと大丈夫ですよ。	1
 d1:GAME33.SZ:1f4fd	そう…ですね…。	I... guess so...	3	そう…ですね…。	1
 d1:GAME33.SZ:87dc	はい…頑張ってくださいね…。	Okay... please do your best...	3	はい…、頑張ってくださいね…。	1
 d1:GAME33.SZ:4b62	でも…とにかくやるしかないですよね。	But we just have to do it, right?	3	でもとにかくやるしか無いですよね。	1
@@ -4693,7 +4693,7 @@ d1:GAME3B.SZ:176c2	あなたとの初めてのデートは、美術館だった�
 d1:GAME3B.SZ:15281	後で友達に聞いたら、{b00b}最初のデートが美術館なの?またずいぶん静かで…向いてないところね」 / …とか言われたけど、そんなことなかったわよね?	Later my friends said, "An art museum for a first date? So quiet... not a good fit."||...But that wasn't true at all, was it?	2	音声	1
 d1:GAME3B.SZ:131b9	私、あんなに楽しかった美術館、初めてだった。 / あなたがいれば…どこだって楽しかったわ。	I'd never had so much fun at a museum.||As long as you were there... anywhere was fun.	2	音声	1
 d1:GAME3B.SZ:2506f	この写真。ちょっと恥ずかしいけどあなたにあげるわ。 / ん…何じっと見てるのよ? / あなたの考えてることなんてお見通しなのよ!	This photo is a little embarrassing, but you can have it.||Hm... What are you staring at?||I know exactly what you're thinking!	2	音声	1
-d1:GAME3B.SZ:2322d	文化祭に向けて、あなたは新しい曲を作り初めた。あの時のあなた、とってもまぶしかった。 / あなたが私の横からいなくなってしまった後も憶えていられるようにって… / 私はずっとあなたを見ていたの。	For the festival, you started writing a new song. You were so dazzling then.||So I could remember you even after I left your side...||I kept watching you the whole time.	2	音声	1
+d1:GAME3B.SZ:2322d	文化祭に向けて、あなたは新しい曲を作り初めた。あの時のあなた、とってもまぶしかった。 / あなたが私の横からいなくなってしまった後も憶えていられるようにって… / 私はずっとあなたを見ていたの。	For the festival, you started writing a new song. You were so dazzling then.||So I could remember you even after you left my side...||I kept watching you the whole time.	2	音声	1
 d1:GAME3B.SZ:21099	ふふふ…そういえばこんなこともあったわね。	Hee-hee-hee... Oh yes, this happened too.	2	音声	1
 d1:GAME3B.SZ:7e47	この時の話…後で巧実くんから聞きました。 / あなたってば、こういう話、私に絶対してくれなかったのよね。	Takumi-kun told me about this later.||You never would tell me stories like that, would you?	2	音声	1
 d1:GAME3B.SZ:40c2	あなたのそういうところ… / 好きだったわ。	That side of you...||I loved it.	2	音声	1
@@ -4855,7 +4855,7 @@ d2:GAME2.DPK:GAME12.SZ:fa3f	どうして…。	Why...	3	…。どうして…。
 d2:GAME2.DPK:GAME12.SZ:db85	どうして、私じゃダメなんですか…? / どうして、片桐さんじゃなきゃダメなんですか…?	Why isn't it me...?||Why does it have to be Katagiri-san...?	3	どうして私じゃダメなんですか…?どうして、片桐さんじゃなきゃダメなんですか…?	2
 d2:GAME2.DPK:GAME12.SZ:bda0	ねえ先輩…どうして私じゃダメなんですか{213f}ねえ、どうして{213f}	Senpai... why can't it be me!? Tell me, why!?	3	ねえ先輩…どうして私じゃダメなんですか!?ねえ、どうして!?	2
 d2:GAME2.DPK:GAME12.SZ:1c234	私は妹なんかじゃない…妹なんかじゃ…。	I'm not your little sister... I'm not...	3	私は妹なんかじゃない…妹なんかじゃ…。	2
-d2:GAME2.DPK:GAME12.SZ:184d3	片桐さんより私の方が…。 / 私の方がずっと先輩のこと好きなのに!	I'm more than Katagiri-san...||I love you so much more than she does!	3	片桐さんより私の方が…私の方がずっと先輩のこと好きなのに!!	2
+d2:GAME2.DPK:GAME12.SZ:184d3	片桐さんより私の方が…。 / 私の方がずっと先輩のこと好きなのに!	More than Katagiri-san, I...||I love you so much more than she does!	3	片桐さんより私の方が…私の方がずっと先輩のこと好きなのに!!	2
 d2:GAME2.DPK:GAME12.SZ:1192b	もしもし? / 私、片桐彩子。	Hello?||It's me, Ayako Katagiri.	2	もしもし?私、片桐彩子。	2
 d2:GAME2.DPK:GAME12.SZ:fb3a	明日の休み、予定ある?	Got any plans for tomorrow's day off?	2	明日の休み、予定ある?	2
 d2:GAME2.DPK:GAME12.SZ:bedc	そう。それじゃデートしましょ?でえと!	I see. Then let's go on a date! A da-te!	2	そう。それじゃデートしましょ?で{40}{81}え{40}{81}と!	2
