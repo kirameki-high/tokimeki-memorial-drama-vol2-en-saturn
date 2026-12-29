@@ -27,6 +27,7 @@ import minigfx                           # English mini-game graphics in SHOTPAC
 import titlegfx                          # title screen (with the version) and opening credit in IMAGES.DPK
 import datecards                         # date/time cards, season card, closing credit in DATA.DPK
 import diskchange                        # Insert Disc screens in PAK.DPK
+import sysmsg                            # backup-RAM and save messages in PROG.DPK (translations/system.tsv)
 
 def disc_number(img):
     """Both discs carry GAME1.DPK and GAME2.DPK; the voice archive (PN_VOX1/2.PAC) tells them apart."""
@@ -90,6 +91,8 @@ def build2(orig, out, tl=None, log=print):
     wrap.load_font(dict(dpk.read(font)[1])['KPRFONT.MDB'])
     patch_voice(orig, out, tl or os.path.join(ROOT, 'translations'), log=log)
     apply_names2.apply(out, log=log)
+    log('  save and memory messages: %d' % sysmsg.apply(
+        out, os.path.join(tl or os.path.join(ROOT, 'translations'), 'system.tsv'), build_dpk.T2(), log))
     minigfx.apply(out, log=log)
     titlegfx.apply(out, log=log)
     datecards.apply(out, log=log)

@@ -16,7 +16,7 @@ This is an unofficial fan project, and you need your own copy of the game to use
 
 *Emulator screenshots from builds up to v0.5.2. Artwork © Konami.*
 
-**Work in progress (v0.5.3).** The whole script (13,511 lines) and all 5,296 voice-clip subtitles are translated, but
+**Work in progress (v0.5.4).** The whole script (13,511 lines) and all 5,296 voice-clip subtitles are translated, but
 a few menu pictures and the staff roll are still in Japanese and the game hasn't been played through yet: see
 [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md). The translation was made with Claude (Anthropic), scene by
 scene, and edited by Craig. The tools come from the
