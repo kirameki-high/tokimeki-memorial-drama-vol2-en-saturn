@@ -1866,7 +1866,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 1865	えー次の方どうぞ…	Uh, next, please...	30	dialogue		1	GAME01.SZ#1280
 1866	えー次の方…	Uh, next...	30	dialogue		1	GAME01.SZ#1281
 1867	最後の挑戦者が現れませんので失格とさせていただきます。以上で全ての…	The final challengers have not appeared, so they are disqualified. That concludes...	30	dialogue		1	GAME01.SZ#1282
-1868	間に合わなかったか…。	We didn't make it...	1	dialogue		1	GAME01.SZ#1283
+1868	間に合わなかったか…。	They didn't make it...	1	dialogue		1	GAME01.SZ#1283
 1869	…ま、残念だけど、しょうがないさ。	...Well, it's a shame, but it can't be helped.	6	dialogue		1	GAME01.SZ#1284
 1870	あー、終わっちゃってるー!	Aaah, it's already over!	12	dialogue		1	GAME01.SZ#1285
 1871	あら、まあ。	Oh my.	11	dialogue		1	GAME01.SZ#1286
@@ -7597,7 +7597,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7596	やったー!	Yay!	2	dialogue		1	GAME0E.SZ#374
 7597	＜＜ 【歌:日曜の雨のように】 ＞＞	<< Song: Like Sunday Rain >>	1	dialogue		1	GAME0E.SZ#375
 7598	へえ…けっこう憶えてるもんだな。	Huh... I remember more than I thought.	1	dialogue		1	GAME0E.SZ#376
-7599	止めてくれよ、まったく!	Make it stop, seriously!	1	dialogue		1	GAME0E.SZ#377
+7599	止めてくれよ、まったく!	Oh, stop it, seriously!	1	dialogue		1	GAME0E.SZ#377
 7600	ううん。Incredible! すごく良かった!	No. Sugoi, incredible! It was really good!	2	dialogue		1	GAME0E.SZ#378
 7601	ありがとう。…でも、相当恥ずかしいな。よくこんなの人前で弾いてたもんだ。	Thanks. ...But it's pretty embarrassing. I can't believe I used to play this in front of people.	1	dialogue		1	GAME0E.SZ#379
 7602	そんなことないわ。全然、恥ずかしくなんかないわよ!私、感動したもの。	No way. It's not embarrassing at all! I was moved.	2	dialogue		1	GAME0E.SZ#380
@@ -7656,7 +7656,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7655	うん、けっこう進んだな。いい感じだ。	Yeah, I made good progress. Feels good.	1	dialogue		1	GAME0E.SZ#442
 7656	うん、こんな感じかな。	Yeah, something like this.	1	dialogue		1	GAME0E.SZ#443
 7657	さてと…。	Now then...	1	dialogue		1	GAME0E.SZ#444
-7658	今日作ったサビ以降はもうちょっと詰めた方がいいかもしれないけど…まあ、だいたいこんなとこだな。	The part after the chorus I wrote today could use more work, but... that's about it.	1	dialogue		1	GAME0E.SZ#445
+7658	今日作ったサビ以降はもうちょっと詰めた方がいいかもしれないけど…まあ、だいたいこんなとこだな。	The part from the chorus on that I wrote today could use more work, but... that's about it.	1	dialogue		1	GAME0E.SZ#445
 7659	何かがちょっと違う気がする…。	Something feels a little off...	1	dialogue		1	GAME0E.SZ#447
 7660	フレーズの選択を間違ったとかそういう事じゃなくて…もっと…。	It's not that I chose the wrong phrases or anything... It's more...	1	dialogue		1	GAME0E.SZ#448
 7661	よくわからないな…。気のせいかな。	I don't really know... Maybe it's just me.	1	dialogue		1	GAME0E.SZ#449
@@ -7730,7 +7730,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 7729	ふふ…そうね。私たちの他は誰もこないのにね。	Hee-hee... It has. Even though nobody else ever comes.	2	dialogue		1	GAME0E.SZ#519
 7730	考えてみたら不思議だよな。同じ学校に何年もいるのに来たこともない場所があるっていうの。	When you think about it, it's weird. You can be at the same school for years and there are still places you've never been.	1	dialogue		1	GAME0E.SZ#520
 7731	きっと他にもこういうとこ、いろいろあるのよ。校舎の裏とか、グラウンドの隅っことか。	I bet there are lots of places like that. Behind the school building, the corner of the field...	2	dialogue		1	GAME0E.SZ#521
-7732	知らなければ、卒業までずっと知らないまま、みたいなとこ。	Places you'd never know about until you graduate if nobody told you.	2	dialogue		1	GAME0E.SZ#522
+7732	知らなければ、卒業までずっと知らないまま、みたいなとこ。	Places you could graduate without ever knowing about.	2	dialogue		1	GAME0E.SZ#522
 7733	…。でもね…。ウソついちゃってゴメンなさい。本当はここ知ってたの。あなたが時々ここで曲作ってたのも知ってる…。	... But... I'm sorry I lied. I actually did know about this place. I knew you sometimes wrote songs here too...	2	dialogue		1	GAME0E.SZ#523
 7734	私もたまに来てたもの。この建物の反対っ側に。…その、悲しくって一人になりたい時とか。	I used to come here sometimes too. To the other side of this building. ...You know, when I was sad and wanted to be alone.	2	dialogue		1	GAME0E.SZ#525
 7735	#片桐さん#でもそんなことあるんだ。	So even you have times like that, #片桐さん#.	1	dialogue		1	GAME0E.SZ#526
@@ -8240,7 +8240,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8239	ウソだね。	Liar.	1	dialogue		11	GAME0E.SZ#1081
 8240	何よー!ウソじゃないわよ、まだやってないけど	What! I'm not lying. I just haven't done them yet.	2	dialogue		11	GAME0E.SZ#1082
 8241	スケッチブックはいつも持ち歩いているの。描きたいものがあった時、すぐ描けるようにね。	I always carry a sketchbook. So I can draw right away when there's something I want to draw.	2	dialogue		11	GAME0E.SZ#1083
-8242	ホントに好きなんだね。	You really love it	1	fixed	22	11	GAME0E.SZ#1084
+8242	ホントに好きなんだね。	You really love it.	1	fixed	22	11	GAME0E.SZ#1084
 8243	っていうより、やっぱり見たものどれだけ描いたかが、絵が上手くなるための秘訣だって思うのよ。	It's more that I think the secret to getting better at drawing is how much of what you see you draw.	2	dialogue		11	GAME0E.SZ#1085
 8244	ほら、よく喫茶店とかで回りのお客さんの走り書きをスケッチしてる人っているでしょ?	You know those people at cafes who make quick sketches of the other customers?	2	dialogue		11	GAME0E.SZ#1086
 8245	ああ…そういえば見たことあるような気もする。	Oh... I think I've seen that.	1	dialogue		11	GAME0E.SZ#1087
@@ -8272,7 +8272,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8271	そう?確かに好き嫌いの分かれる画家だとは思うけど…ちょっと残念ね。	Really? He's definitely a painter people either love or hate... That's a little disappointing.	2	dialogue		11	GAME0E.SZ#1115
 8272	いいと思うよ。よくわからないけど。	It's good, I guess. I don't really get it, though.	1	dialogue		11	GAME0E.SZ#1116
 8273	ふふ…。正直ね。	Hee-hee... You're honest.	2	dialogue		11	GAME0E.SZ#1117
-8274	ガーギーって結構有名なんだね。	Gargy's pretty famous	1	fixed	30	11	GAME0E.SZ#1118
+8274	ガーギーって結構有名なんだね。	Gargy's pretty famous.	1	fixed	30	11	GAME0E.SZ#1118
 8275	そうよ。でも日本ではいまいちメジャーじゃないのよねぇ。画集なんかも国内にはあんまりいいのがないのよ。	He is. But he's not very big in Japan. There aren't many good art books of his here.	2	dialogue		11	GAME0E.SZ#1119
 8276	『輸入版』ではいいのがあるらしいんだけど…。手に入らなくって。	I hear there's a good one as an import... but I can't get my hands on it.	2	dialogue		11	GAME0E.SZ#1120
 8277	そうなんだ…。（もうすぐクリスマスだな。こんど探してみよう…）	I see... (Christmas is coming soon. Maybe I'll look for it...)	1	dialogue		11	GAME0E.SZ#1121
@@ -8757,7 +8757,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 8756	何怒ってんだよ…。お前、最近ちょっと変だぞ?	What are you mad about...? You've been kind of weird lately.	1	dialogue		1	GAME0F.SZ#287
 8757	…。お前に言われたかねぇよ。	... I don't want to hear that from you.	4	dialogue		1	GAME0F.SZ#288
 8758	お前、何怒ってるんだ…?	What are you mad about...?	1	dialogue		1	GAME0F.SZ#292
-8759	一回決めた曲を自分の都合で替えるの、替えないの!	Changing a song we already decided on because it suits you, or not changing it!	4	dialogue		1	GAME0F.SZ#293
+8759	一回決めた曲を自分の都合で替えるの、替えないの!	One minute you're changing a song we'd settled on, the next you're not, all to suit yourself!	4	dialogue		1	GAME0F.SZ#293
 8760	曲作りってすぐいなくなると思や、女とちゃらちゃらいちゃついてよぉ!	Whenever you vanish to "work on the song," you're off flirting with some girl!	4	dialogue		1	GAME0F.SZ#294
 8761	そんなこと関係ないだろ!	That's got nothing to do with it!	1	dialogue		1	GAME0F.SZ#295
 8762	回りのヤツの気持ちも考えずに、片桐、片桐ってのぼせ上がってるんじゃないって言ってんだよ!!	I'm saying don't get so carried away with "Katagiri this, Katagiri that" without thinking about how the people around you feel!!	4	dialogue		1	GAME0F.SZ#299
@@ -9929,7 +9929,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 9928	…。だったらいいよ。…じゃあ、頑張って。	... If that's how it is, okay. ...Well, good luck.	1	dialogue		1	GAME13.SZ#249
 9929	仕方ない…帰ろう…。	Oh well... I'll head home...	1	dialogue		1	GAME13.SZ#250
 9930	（#片桐さん#…いったいどうしたんだろう…）	(#片桐さん#... What's going on with her...)	1	dialogue		1	GAME14.SZ#1
-9931	（屋上でもなんか急に帰っちゃったし…）	(And she suddenly left on the roof, too...)	1	dialogue		1	GAME14.SZ#2
+9931	（屋上でもなんか急に帰っちゃったし…）	(And she left the roof all of a sudden, too...)	1	dialogue		1	GAME14.SZ#2
 9932	（俺…何か悪いことしたかな…?）	(Did I... do something wrong...?)	1	dialogue		1	GAME14.SZ#3
 9933	…。どうしたの?何かあった?	... What's up? Did something happen?	1	dialogue		1	GAME14.SZ#6
 9934	え?…いや、何でも…。	Huh? ...No, nothing...	2	dialogue		1	GAME14.SZ#7
@@ -10216,7 +10216,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 10215	どうしてもこうしても、いつもここで練習してるじゃないですか。	Why? This is where we always practice, isn't it?	3	dialogue		1	GAME16.SZ#24
 10216	先輩、新しい譜面ください。出来てるんでしょ?	Senpai, give me the new score. It's done, right?	3	dialogue		1	GAME16.SZ#25
 10217	あ、ああ…。これ…。	Oh, uh... Here...	1	dialogue		1	GAME16.SZ#26
-10218	ふん、ふん…。へえ、これ…女の人の歌じゃないですか…。…ふふふ。	Hmm, hmm... Huh, this... it's a song about a girl, isn't it... ...Hehehe.	3	dialogue		1	GAME16.SZ#27
+10218	ふん、ふん…。へえ、これ…女の人の歌じゃないですか…。…ふふふ。	Hmm, hmm... Huh, this... it's a woman's song, isn't it... ...Hehehe.	3	dialogue		1	GAME16.SZ#27
 10219	スゴい歌詞…。照れちゃいますね。	What lyrics... They're making me blush.	3	dialogue		1	GAME16.SZ#29
 10220	おかしい…かな?	Is it... weird?	1	dialogue		1	GAME16.SZ#30
 10221	いいえ。とんでもない!先輩?ちゃんと照れずに歌ってくださいね?	No. Not at all! Senpai? Sing it properly without getting embarrassed, okay?	3	dialogue		1	GAME16.SZ#31
@@ -11134,7 +11134,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11133	Yes. いいわよ?	Yes. Sure.	2	dialogue		1	GAME1D.SZ#97
 11134	（もうちょっと他の場所を探そう…）	(Let's look for another spot...)	1	dialogue		1	GAME1D.SZ#98
 11135	早く撮ってよ!	Hurry up and take it!	2	dialogue		1	GAME1D.SZ#99
-11136	まだー?	Are you do-one yet?	2	dialogue		1	GAME1D.SZ#100
+11136	まだー?	Are you done ye-et?	2	dialogue		1	GAME1D.SZ#100
 11137	結果発表まではまだ時間があるわ。他の場所に行きましょう?	There's still time before the results. Let's go somewhere else?	2	dialogue		1	GAME1D.SZ#101
 11138	そろそろ、他の場所に行かない?	Want to go somewhere else soon?	2	dialogue		1	GAME1D.SZ#102
 11139	ねえねえ。早くコンテスト応募しましょうよ。あそこの受付に言えばいいと思うわよ?	Hey, hey. Let's hurry and enter the contest. I think we just tell the desk over there.	2	dialogue		1	GAME1D.SZ#103
@@ -11351,7 +11351,7 @@ id	japanese	english	speaker	kind	max_bytes	occurrences	first_seen
 11350	（#片桐さん#の水着…）	(#片桐さん# in a swimsuit...)	1	dialogue		1	GAME1E.SZ#154
 11351	こらこら。鼻の下延びてる延びてる。	Hey, hey. You're getting all googly-eyed.	2	dialogue		1	GAME1E.SZ#155
 11352	え…あ…。	Huh... oh...	1	dialogue		1	GAME1E.SZ#156
-11353	（でもないけど）	(Not really, but.)	1	dialogue		1	GAME1E.SZ#158
+11353	（でもないけど）	(...Not really, though.)	1	dialogue		1	GAME1E.SZ#158
 11354	目つきがイヤらしいわよ?	You're looking at me like a creep.	2	dialogue		1	GAME1E.SZ#159
 11355	泳ごうよ	Swim!		fixed	8	1	GAME1E.SZ#161
 11356	もう一回泳ごうよ。…と思ったけどあの話聞いたからなぁ。	Let's swim one more time... I thought, but after hearing that story...	1	dialogue		1	GAME1E.SZ#162
