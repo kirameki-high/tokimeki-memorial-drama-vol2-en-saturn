@@ -1,0 +1,29 @@
+# Backup-memory messages, shown by the title, menu and main programs (tools/sysmsg.py): one copy here, written to all three.
+# Written in place: the English must fit in max_bytes (one byte a character, '|' = line break, 3 lines at most).
+# Keep %s (the device name: the Console / Cartridge rows) and %d (a number) exactly as in the Japanese. Sizes are in save blocks.
+# offset	max_bytes	japanese	english
+0	23	%sが使用できません。	%s RAM can't be|used.
+18	39	どちらのバックアップRAMを使用しますか?	Which backup RAM do you|want to use?
+40	79	%sの空き容量が不足しています。セーブやアルバムが使用できません。(72以上必要）	%s RAM is too|full. You can't save or|use the album. (needs 72)
+90	63	バックアップRAM切替:用意ができたら決定ボタンを押してください。	Changing backup RAM.|Press the confirm button|when ready.
+d0	63	%sの空き容量が不足しています。セーブ出来ません。(60以上必要）	%s RAM is too full.|You can't save.|(60 or more needed)
+110	59	現在の状態で%dつまでセーブできます。ゲームを続けますか?	You have room for %d more|save(s). Continue the game?
+14c	55	%sの全ての記録を消します。よろしいですか?（初期化）	All data in %s|RAM will be erased.|Is that OK?
+184	75	もう一度確認します。%sの全ての記録を消します。よろしいですか?（初期化）	Please confirm again: all|data in %s RAM|will be erased. OK?
+1d0	43	%sの全ての記録を消しています。（初期化中）	Erasing all data in|%s RAM...
+1fc	71	%sの全ての記録を消すことができませんでした。（初期化できませんでした）	Couldn't erase the data in|%s RAM.|(Initialization failed)
+244	47	%sの全ての記録を消しました。（初期化しました）	All data in %s RAM|has been erased.
+274	39	このままの状態でゲームを続けますか?	Continue the game as it is?
+29c	35	バックアップRAMが使用できません。	No backup RAM can be|used.
+2c0	7	本体RAM	Console
+2c8	15	カートリッジRAM	Cartridge
+2e0	67	セガサターン本体の保存データ管理画面で、他のゲームの記録を消すか	Use the Saturn's memory|manager to erase data from|other games,
+324	67	またはカートリッジRAMにコピーして、ゲームを再スタートして下さい。	or copy it to cartridge RAM,|then restart the game.
+368	87	LボタンまたはRボタンを押したままリセットボタンを押すと保存データ管理画面へ進みます。	To open the memory|manager, hold L or R while|you press the Reset button.
+3c0	75	セガサターン本体の保存データ管理画面で、バックアップRAMを確認してください。	Please check the backup|RAM in the Saturn's|memory manager.
+40c	83	バックアップRAMに空きがありません。セーブやアルバムが使用できません。(72以上必要）	The backup RAM is full.|You can't save or use the|album. (72 or more needed)
+460	63	本体RAMに空きがないのでアルバムが使用できません。(12以上必要）	No room for the album in|Console RAM.|(12 or more needed)
+4a0	63	アルバムデータが使用できません。アルバムデータを消去します。	The album data can't be|used. It will be erased.
+4e0	103	バックアップRAMに空きがありません。このままでは途中までしかプレイできません。(%d以上必要）	The backup RAM is full.|You can only play partway.|(%d or more needed)
+548	7	はい	Yes
+550	7	いいえ	No
