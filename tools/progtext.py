@@ -5,17 +5,22 @@ These messages aren't in the scene scripts: the program keeps its own strings, i
 in the slot: translations/minigames.tsv gives max_chars for each one. English is written as 80 xx (ASCII from the
 proportional font); '|' is a line break. Same tool as Vol. 3, other addresses.
 
-ISUBS5.BIN (Boss fight) and ISUBSA.BIN (punk fight) hold their battle text the same way, but packed without spare
-room and with the player's name in it. That text is still in Japanese (docs/KNOWN_ISSUES.md).
+The battle text in ISUBS5.BIN (Boss fight) and ISUBSA.BIN (punk fight) has no spare room, so translations/fights.tsv
+goes in another way (apply_fights): one byte a letter (the text engine turns a byte below 0x80 into 80 xx itself), packed
+anew into the space of the Japanese strings, with the pointers to each string updated. The player's name in it (#family#)
+becomes "You". A string takes one line of the box (LINE_PX), except the damage messages, which are name + number + text.
 
     python tools/progtext.py TRACK1.bin            # list the strings with their Japanese, from a disc
 """
-import os, sys
+import os, struct, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import gfx_en
 
 DPK = 'PROG.DPK'
+BASE = 0x0606d370                      # load address of the ISUBS programs
+LINE_PX = 204                          # widest Japanese line of the battle text: 17 characters of 12 px
+PERCENT = b'\x90\x10'                # the font's percent sign, as in the Japanese lines (12 px)
 
 
 def glyph(h, l, T):
@@ -58,7 +63,7 @@ def rows(path):
     for l in open(path, encoding='utf-8'):
         if l.startswith('#') or not l.strip(): continue
         f = l.rstrip('\n').split('\t')
-        out.append(dict(file=f[0], offset=int(f[1], 16), japanese=f[3], english=f[4] if len(f) > 4 else ''))
+        out.append(dict(file=f[0], offset=int(f[1], 16), japanese=f[-2], english=f[-1]))
     return out
 
 
@@ -79,6 +84,81 @@ def apply(img, tsv, T, log=print):
             d[r['offset']:r['offset'] + room + 2] = b + b'\0' * (room + 2 - len(b))
             n += 1
         gfx_en.dpk_put(img, DPK, name, bytes(d))
+    return n
+
+
+def raw(d, i, T):
+    """(text, end) of a battle string at byte i, up to its NUL; None in place of the text if it isn't one."""
+    s, j = '', i
+    while d[j]:
+        c = glyph(d[j], d[j + 1], T) if d[j] >= 0x80 else None
+        if c is None: return None, j
+        s += c; j += 2
+    return s, j
+
+
+def pack(d, rs, T):
+    """The program d with the battle strings rs in English. All or nothing: raises ValueError if anything is off."""
+    import wrap
+    free, todo = [], []
+    for r in sorted(rs, key=lambda r: r['offset']):
+        i = r['offset']; jp, end = raw(d, i, T)
+        if jp != r['japanese']: raise ValueError('%x: Japanese differs' % i)
+        en = r['english']
+        if not en or not all(0x20 <= ord(c) < 0x7f and c not in '#|' for c in en): raise ValueError('%x: bad English %r' % (i, en))
+        w = wrap.px(en.replace('%', '')) + 12 * en.count('%')
+        if w > LINE_PX: raise ValueError('%x: too wide (%d px): %s' % (i, w, en))
+        end = (end + 4) & ~3                    # the string, its NUL and the padding to 4 bytes
+        if any(d[raw(d, i, T)[1]:end]): raise ValueError('%x: padding in use' % i)
+        if free and free[-1][1] == i: free[-1][1] = end
+        else: free.append([i, end])
+        word = struct.pack('>I', BASE + i)
+        refs = [k for k in range(0, len(d) - 3, 4) if d[k:k + 4] == word]
+        if refs: todo.append((en.encode().replace(b'%', PERCENT) + b'\0', refs))         # a few strings are never used
+    out = bytearray(d); at = {}
+    for a, b in free: out[a:b] = bytes(b - a)
+    for b in sorted({b for b, _ in todo}, key=lambda b: (-len(b), b)):
+        for f in sorted(free, key=lambda f: f[1] - f[0]):       # tightest gap first
+            if f[1] - f[0] >= len(b): break
+        else: raise ValueError('no room for %r' % b)
+        at[b] = f[0]; out[f[0]:f[0] + len(b)] = b; f[0] += len(b)
+    for b, refs in todo:
+        for k in refs: out[k:k + 4] = struct.pack('>I', BASE + at[b])
+    return bytes(out), len(todo)
+
+
+# Mini-games show the player's and the characters' speaker tabs through a palette that only has the four shades of the
+# game's own font (levels 0, 5, 10, 15; 1-3 are for text). The English tabs are smooth, 16 shades, so most of a letter was
+# missing there and the rest looked like stray dots. Fill in the shades between.
+TAB_PALETTE = bytes.fromhex('0000a108c631e7390000a10800000000 00000000c6310000000000000000e739')
+TAB_PROGRAMS = ('ISUBS3.BIN', 'ISUBS6.BIN', 'ISUBS7.BIN', 'ISUBS9.BIN')
+
+
+def tab_palette():
+    p = list(struct.unpack('>16H', TAB_PALETTE))
+    for n in range(4, 16):
+        if not p[n]: p[n] = 0x8000 | round(n * 25 / 15) * 0x421
+    return struct.pack('>16H', *p)
+
+
+def apply_tab_palette(img, log=print):
+    done = 0
+    for name in TAB_PROGRAMS:
+        d = gfx_en.dpk_get(img, DPK, name)
+        if d.count(TAB_PALETTE) != 1: log('  speaker tab palette not found in %s, left as is' % name); continue
+        gfx_en.dpk_put(img, DPK, name, d.replace(TAB_PALETTE, tab_palette())); done += 1
+    return done
+
+
+def apply_fights(img, tsv, T, log=print):
+    """Write the English battle text of tsv into the PROG.DPK programs of a disc image. Returns the number of strings."""
+    by_file, n = {}, 0
+    for r in rows(tsv): by_file.setdefault(r['file'], []).append(r)
+    for name, rs in sorted(by_file.items()):
+        try: d, k = pack(gfx_en.dpk_get(img, DPK, name), rs, T)
+        except ValueError as e:
+            log('  battle text %s left in Japanese: %s' % (name, e)); continue
+        gfx_en.dpk_put(img, DPK, name, d); n += k
     return n
 
 

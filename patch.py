@@ -27,7 +27,7 @@ import minigfx                           # English mini-game graphics in SHOTPAC
 import titlegfx                          # title screen (with the version) and opening credit in IMAGES.DPK
 import datecards                         # date/time cards, season card, closing credit in DATA.DPK
 import diskchange                        # Insert Disc screens in PAK.DPK
-import progtext                          # guitar help in PROG.DPK (translations/minigames.tsv)
+import progtext                          # guitar help and battle text in PROG.DPK (minigames.tsv, fights.tsv)
 import sysmsg                            # backup-RAM and save messages in PROG.DPK (translations/system.tsv)
 
 def disc_number(img):
@@ -96,6 +96,9 @@ def build2(orig, out, tl=None, log=print):
         out, os.path.join(tl or os.path.join(ROOT, 'translations'), 'system.tsv'), build_dpk.T2(), log))
     log('  guitar help messages: %d' % progtext.apply(
         out, os.path.join(tl or os.path.join(ROOT, 'translations'), 'minigames.tsv'), build_dpk.T2(), log))
+    log('  battle text lines: %d' % progtext.apply_fights(
+        out, os.path.join(tl or os.path.join(ROOT, 'translations'), 'fights.tsv'), build_dpk.T2(), log))
+    log('  speaker tab palettes in the mini-games: %d' % progtext.apply_tab_palette(out, log))
     minigfx.apply(out, log=log)
     titlegfx.apply(out, log=log)
     datecards.apply(out, log=log)
