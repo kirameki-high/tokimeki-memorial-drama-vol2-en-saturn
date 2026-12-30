@@ -94,6 +94,7 @@ def build2(orig, out, tl=None, log=print):
     apply_names2.apply(out, log=log)
     log('  save and memory messages: %d' % sysmsg.apply(
         out, os.path.join(tl or os.path.join(ROOT, 'translations'), 'system.tsv'), build_dpk.T2(), log))
+    log('  names for Ayako: %d' % progtext.apply_nicknames(out, log))
     log('  guitar help messages: %d' % progtext.apply(
         out, os.path.join(tl or os.path.join(ROOT, 'translations'), 'minigames.tsv'), build_dpk.T2(), log))
     log('  battle text lines: %d' % progtext.apply_fights(

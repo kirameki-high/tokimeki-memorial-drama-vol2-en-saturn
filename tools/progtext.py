@@ -162,6 +162,32 @@ def apply_fights(img, tsv, T, log=print):
     return n
 
 
+# What the player calls Ayako. About 275 script lines hold #片桐さん#, and the dialogue program (DISPLAY.BIN) puts one of
+# four names there: 片桐さん until the player chooses, then 片桐, 彩ちゃん or 彩子. Same idea in the table for な/ね and
+# 俺/僕/おれ/ぼく, which no line uses: their space makes room for the longer English names.
+DISPLAY_BASE = 0x06036bc0
+NICK_TABLE = 0x0604ce90                 # pointers: 4 names, then ね, な, 俺, おれ, 僕, ぼく
+NICK_OLD = (0x06039ab7, 0x06039ab2, 0x06039aa9, 0x06039aa4, 0x06039ac3, 0x06039ac0, 0x06039ad3, 0x06039ace, 0x06039acb, 0x06039ac6)
+NICKNAMES = ('Katagiri-san', 'Katagiri', 'Aya-chan', 'Ayako')
+NICK_FREE = ((0x06039aa4, 0x06039ac3), (0x06039ac6, 0x06039ad3))     # ね and 俺 are search keys too, so they stay
+
+
+def apply_nicknames(img, log=print):
+    d = bytearray(gfx_en.dpk_get(img, DPK, 'DISPLAY.BIN')); t = NICK_TABLE - DISPLAY_BASE
+    if struct.unpack('>10I', d[t:t + 40]) != NICK_OLD:
+        log('  names for Ayako not found in DISPLAY.BIN, left in Japanese'); return 0
+    free = [list(f) for f in NICK_FREE]
+    for a, b in free: d[a - DISPLAY_BASE:b - DISPLAY_BASE] = bytes(b - a)
+    at = {}
+    for n in sorted(NICKNAMES, key=len, reverse=True):
+        f = min((f for f in free if f[1] - f[0] > len(n)), key=lambda f: f[1] - f[0])
+        at[n] = f[0]; o = f[0] - DISPLAY_BASE; d[o:o + len(n)] = n.encode(); f[0] += len(n) + 1
+    ne, ore = NICK_OLD[4], NICK_OLD[6]
+    d[t:t + 40] = struct.pack('>10I', *[at[n] for n in NICKNAMES], ne, ne, ore, ore, ore, ore)
+    gfx_en.dpk_put(img, DPK, 'DISPLAY.BIN', bytes(d))
+    return len(NICKNAMES)
+
+
 if __name__ == '__main__':
     import build_dpk
     T = build_dpk.T2()

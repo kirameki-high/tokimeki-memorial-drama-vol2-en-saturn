@@ -587,3 +587,16 @@ MD5 before it is touched.
 - **Test menu:** GAME2A.SZ is a developer menu with every mini-game (Cultman, Knit, Dance, RPG, Swim, Snap, Knit Minori, RPG
   thug). To test one quickly, write GAME2A.SZ over GAME01.SZ in GAME1.DPK of a throwaway image (zero-padded to GAME01's
   size), boot it, start a new game and enter a name. Never release such an image.
+
+## Ayako's name (#片桐さん#)
+
+- About 275 script lines hold `#片桐さん#`. DISPLAY.BIN (loaded at 0x06036bc0) replaces it with one of four names from a
+  pointer table at 0x0604ce90, depending on what the player chose to call Ayako: 片桐さん, 片桐, 彩ちゃん or 彩子.
+  `progtext.apply_nicknames` makes them Katagiri-san, Katagiri, Aya-chan and Ayako.
+- The same table holds ね/な and 俺/おれ/僕/ぼく. No line uses those, so the English names take their space.
+- `wrap.AYAKO_PX` (79 pixels) keeps room for the widest name.
+
+## Checksums and the Pillow version
+
+- Pictures with drawn English text can differ by a few pixels between Pillow versions, so a build made elsewhere can have
+  other MD5s than the release while the script and voice data are the same. v0.5.5 was built with Pillow 13.0.0.
