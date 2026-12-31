@@ -1,0 +1,20 @@
+# Guitar help inside ISUBS3.BIN (PROG.DPK), written in place by tools/progtext.py: the English must fit in
+# max_chars ("|" is a line break and counts as one). Three lines at most; the wording is the same as in Vol. 3.
+# file	offset	max_chars	japanese	english
+ISUBS3.BIN	ce04	49	えーっと、どうやってギターを弾くんだったかな。	Um... how do I|play the guitar?
+ISUBS3.BIN	ce68	49	まず…。マウスでは操作出来ないからコントロールパッドを用意して…。	First... no mouse|so use a pad...
+ISUBS3.BIN	cecc	49	使うボタンはLボタン、方向ボタンとCボタン。	Use L, the D-pad|and C.
+ISUBS3.BIN	cf30	49	Lボタンと方向ボタンを同時に押して、コード（和音）を決めて…。	Hold L and a|direction to pick|a chord...
+ISUBS3.BIN	cf94	49	Cボタンで弦を弾いて音を鳴らすんだ。	...then strum|with C to play.
+ISUBS3.BIN	cff8	49	一度やって見よう。方向ボタンは適当でいい。	Try it once.|Any direction|is fine.
+ISUBS3.BIN	d05c	49	Lボタンと方向ボタンを両方とも押さえてコードを作らないと音は鳴らないぞ。	No chord, no|sound! Hold L and|a direction.
+ISUBS3.BIN	d0c0	49	Cボタンで弦を弾かないと音は鳴らないぞ。	Strum with C, or|there's no sound!
+ISUBS3.BIN	d124	49	それでいい。	That's it.
+ISUBS3.BIN	d188	49	今度は、もう少し長いあいだ練習してみよう。	Now practice a|little longer.
+ISUBS3.BIN	d1ec	49	方向ボタンの向きを変えるとコードが変わるが…、	A new direction|changes the|chord, but...
+ISUBS3.BIN	d250	49	その時はLボタンを押し直す必要があるぞ。	...you must press|L again.
+ISUBS3.BIN	d2b4	49	それじゃやってみよう。	Let's try it.
+ISUBS3.BIN	d318	49	コードを変える時は、方向ボタンと一緒にLボタンを一度はなして、もう一度押し直すんだ。	To change chords,|let go of L and|press it again.
+ISUBS3.BIN	d37c	49	いくつかコードを弾いてみよう。	Try a few chords.
+ISUBS3.BIN	d3e0	49	よし、完璧だ!スタートボタンを押せば練習をやめられる。	Perfect! Press|Start to stop|practicing.
+ISUBS3.BIN	d444	49	みんなと一緒に練習する時は譜面の上の矢印の通りにタイミングよく弾けばいい。	With the band,|strum in time|with the arrows.

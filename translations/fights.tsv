@@ -1,0 +1,127 @@
+# Battle text of the two RPG-style fights, inside the programs in PROG.DPK: ISUBS5.BIN (Boss) and ISUBSA.BIN (punks).
+# tools/progtext.py packs it into the space of the Japanese and updates the pointers. Each row is one line of the box, up to
+# 204 px wide (about 30 letters); consecutive rows are often one message. No "#" or "|". The last three rows of each
+# file are the damage message: name, number (added by the game), text. #高見# is the player's name.
+# They end or start with a space on purpose.
+# file	offset	japanese	english
+ISUBS5.BIN	a8bc	詩織「大丈夫?	Shiori: Are you okay?
+ISUBS5.BIN	a8cc	#高見#の体力が15％回復	You recover 15% HP
+ISUBS5.BIN	a8e8	詩織「やめて!	Shiori: Stop it!
+ISUBS5.BIN	a8f8	#高見#の体力が5％回復	You recover 5% HP
+ISUBS5.BIN	a914	番長「猛虎炎舞!	Boss: Raging Tiger Dance!
+ISUBS5.BIN	a928	番長「袖竜!	Boss: Sleeve Dragon!
+ISUBS5.BIN	a938	#高見#のピック攻撃	Your guitar pick attack!
+ISUBS5.BIN	a950	レーザー砲を取り出した	Out comes the laser cannon
+ISUBS5.BIN	a968	火薬を取り出した	Out comes the gunpowder
+ISUBS5.BIN	a97c	メガトン辞書を取り出した	The Megaton Dictionary!
+ISUBS5.BIN	a998	#高見#「赤い薬は...	You: The red drug...
+ISUBS5.BIN	a9b4	なるほど、体力回復か...	So it restores HP...
+ISUBS5.BIN	a9d0	#高見#の体力が回復した	You recover HP
+ISUBS5.BIN	a9ec	番長の体力が回復した	The Boss recovers HP
+ISUBS5.BIN	aa04	#高見#「緑色の薬は...	You: The green drug...
+ISUBS5.BIN	aa20	なるほど、体力半減か...	So it halves HP...
+ISUBS5.BIN	aa3c	#高見#の体力が半減した	Your HP is halved
+ISUBS5.BIN	aa58	番長の体力が半減した	The Boss's HP is halved
+ISUBS5.BIN	aa70	#高見#「黄色の薬は...	You: The yellow drug...
+ISUBS5.BIN	aa8c	なるほど、水晶化か...	So it turns you to crystal...
+ISUBS5.BIN	aaa8	#高見#は水晶化した	You turn to crystal
+ISUBS5.BIN	aac0	番長は水晶化した	The Boss turns to crystal
+ISUBS5.BIN	aad4	炎の編み物攻撃	Flaming Knitting Attack
+ISUBS5.BIN	aae4	魅惑のダンス	Bewitching Dance
+ISUBS5.BIN	aaf4	怒りの裏拳	Backfist of Fury
+ISUBS5.BIN	ab00	マリアッチ砲を取り出した	Out comes a mariachi cannon
+ISUBS5.BIN	ab1c	カルトスーツを取り出した	Out comes the Cult Suit
+ISUBS5.BIN	ab38	だが、何も起きなかった...	But nothing happened...
+ISUBS5.BIN	ab58	レーザー砲を取り出した	Out comes the laser cannon
+ISUBS5.BIN	ab70	...	...
+ISUBS5.BIN	ab78	番長「ぐ...!この世に	Boss: Ngh...! I never thought
+ISUBS5.BIN	ab94	俺をひざまづかせるやつがいたとはな	I'd be brought to my knees
+ISUBS5.BIN	abb8	俺の完敗だ…。	You win. I'm beaten...
+ISUBS5.BIN	abc8	さぁとどめをさしたらどうだ。	Go on, finish me off.
+ISUBS5.BIN	abe8	#高見#「今回だけは許してやるよ。	You: I'll let you go this once.
+ISUBS5.BIN	ac0c	二度とこんなことするんじゃないぞ	Don't ever do this again.
+ISUBS5.BIN	ac30	番長「く…、	Boss: Kh...
+ISUBS5.BIN	ac40	この俺が情けをかけられるとはな…	To think I'd be shown mercy...
+ISUBS5.BIN	ac64	#高見#「番長…、お前ほどの男が	You: Boss... Why would a man
+ISUBS5.BIN	ac88	なんだってあんな嫌がらせを…	like you harass us like that...
+ISUBS5.BIN	aca8	番長「嫌がらせ?	Boss: Harass you?
+ISUBS5.BIN	acbc	……おい、何のことだ?	...Hey, what's this about?
+ISUBS5.BIN	acd4	番長「男の意地にかけて、	Boss: On my pride as a man,
+ISUBS5.BIN	acf0	負けるわけにはいかねぇ!	I can't afford to lose!
+ISUBS5.BIN	ad0c	番長「なかなかやるな	Boss: Not bad at all.
+ISUBS5.BIN	ad24	番長「貴様の力はそんなものか!	Boss: Is that all you've got!
+ISUBS5.BIN	ad44	#高見#「うわぁ!!	You: Uwaah!!
+ISUBS5.BIN	ad5c	番長「はっはっはっは、	Boss: Hahahaha!
+ISUBS5.BIN	ad74	かわいい子分に	That's what you get for
+ISUBS5.BIN	ad84	手を出すからこうなるんだ!	messing with my boys!
+ISUBS5.BIN	ada0	これでもくらえ!	Take this!
+ISUBS5.BIN	adb4	藤崎「やめて!!	Shiori: Stop it!!
+ISUBS5.BIN	adc8	#高見#「し、詩織!来ちゃだめだ!	You: Sh-Shiori! Stay back!
+ISUBS5.BIN	adec	番長「ふ、女は引っ込んでな。	Boss: Heh. Stay out of it, girl.
+ISUBS5.BIN	ae0c	藤崎「ひどい……	Shiori: That's awful...
+ISUBS5.BIN	ae20	どうして私達の文化祭を	Why are you trying to ruin
+ISUBS5.BIN	ae38	壊そうとするの?	our festival?
+ISUBS5.BIN	ae4c	どうして嫌がらせをするの?	Why are you harassing us?
+ISUBS5.BIN	ae68	番長「嫌がらせ?	Boss: Harass you?
+ISUBS5.BIN	ae7c	……おい、何のことだ?	...Hey, what's this about?
+ISUBS5.BIN	ae94	魅惑のダンス	Bewitching Dance
+ISUBS5.BIN	aea4	効果は無かった	It had no effect
+ISUBS5.BIN	aeb4	不良「あ…	Punk: Ah...
+ISUBS5.BIN	aec0	あっしらは知らねえです…	We don't know nothin'...
+ISUBS5.BIN	aedc	#高見#「ポスターを破いたり	You: You tore up our posters
+ISUBS5.BIN	aefc	嫌がらせをしたじゃないか!	and kept harassing us!
+ISUBS5.BIN	af18	それに	Besides,
+ISUBS5.BIN	af20	そんな大ケガさせてないぞ!	we never hurt you that badly!
+ISUBS5.BIN	af3c	不良「う、うるさい!	Punk: Sh-shut up!
+ISUBS5.BIN	af54	番長「お前達!まさか…	Boss: You two! Don't tell me...
+ISUBS5.BIN	af6c	訳もなく殴られたと言ったのは	You said they beat you up for
+ISUBS5.BIN	af8c	あれは嘘なのか!	no reason. Was that a lie?!
+ISUBS5.BIN	afa0	不良「ち、違うんです。これは…	Punk: N-no! It's not like that...
+ISUBS5.BIN	afc0	番長「俺は…、俺はお前達に	Boss: I... I always told you
+ISUBS5.BIN	afdc	そんな男にだけはなるなと	never to become
+ISUBS5.BIN	aff8	言ってきたはずだ!!	that kind of man!!
+ISUBS5.BIN	b010	不良「番長、だってあいつらが…	Punk: But Boss, those guys...
+ISUBS5.BIN	b030	番長「問答無用!!	Boss: No excuses!!
+ISUBS5.BIN	b044	番長「こわっぱめ	Boss: Little brat.
+ISUBS5.BIN	b058	番長「片腹痛いわ	Boss: Don't make me laugh.
+ISUBS5.BIN	b06c	番長「少しはできるようだな	Boss: So you've got some skill.
+ISUBS5.BIN	b088	相手の攻撃を跳ね返せるぞ	You can reflect enemy attacks!
+ISUBS5.BIN	b0a4	魅惑のダンスを見切られてしまった	The dance was seen through
+ISUBS5.BIN	bcd0	番長は	The Boss took 
+ISUBS5.BIN	bcd8	#高見#は	You took 
+ISUBS5.BIN	bce4	のダメージを受けた	 damage!
+ISUBSA.BIN	88f0	「大丈夫?	Shiori: Are you okay?
+ISUBSA.BIN	88fc	#高見#の体力が15％回復	You recover 15% HP
+ISUBSA.BIN	8918	詩織「やめて!	Shiori: Stop it!
+ISUBSA.BIN	8928	#高見#の体力が5％回復	You recover 5% HP
+ISUBSA.BIN	8944	番長「猛虎炎舞!	Boss: Raging Tiger Dance!
+ISUBSA.BIN	8958	番長「袖竜!	Boss: Sleeve Dragon!
+ISUBSA.BIN	8968	#高見#のピック攻撃	Your guitar pick attack!
+ISUBSA.BIN	8980	不良「そんなことでは、	Punk: If that's all you've got,
+ISUBSA.BIN	8998	俺達の拳とは語れないぜ!	your fists can't talk to ours!
+ISUBSA.BIN	89b4	不良「くっ!ひとまず引き上げだ!	Punk: Tch! Fall back for now!
+ISUBSA.BIN	89d8	「やった!不良を追い払ったぞ!	Yes! We drove off the punks!
+ISUBSA.BIN	89f8	「うっ!も、もうダメだ…。	Ugh! I-I can't go on...
+ISUBSA.BIN	8a14	こんな暴力に屈するなんて…	To lose to violence like this...
+ISUBSA.BIN	8a30	不良「へっ、手間かけさせやがって	Punk: Heh, what a pain.
+ISUBSA.BIN	8a54	これでもくらえ!	Take this!
+ISUBSA.BIN	8a68	???「待て!	???: Wait!
+ISUBSA.BIN	8a78	不良「ん?なんだ?	Punk: Hm? What?
+ISUBSA.BIN	8a8c	藤崎「み、みんな!	Shiori: E-everyone!
+ISUBSA.BIN	8aa0	男子A「これ以上	Boy A: The festival committee
+ISUBSA.BIN	8ab4	好き勝手をすることは	won't let you do as you
+ISUBSA.BIN	8acc	俺達文化祭実行委員会が許さないぞ	please any longer!
+ISUBSA.BIN	8af0	女子A「そうよそうよ!	Girl A: Yeah, that's right!
+ISUBSA.BIN	8b08	もう許さないんだから!	We've had enough of you!
+ISUBSA.BIN	8b20	男子B「とっととここから出ていけ!	Boy B: Get out of here, now!
+ISUBSA.BIN	8b44	女子B「なんなら	Girl B: Or else we'll call
+ISUBSA.BIN	8b58	学校中の生徒を呼んでくるわよ!	every student in the school!
+ISUBSA.BIN	8b78	不良「くっ!しょうがねぇ。	Punk: Tch! No choice, then.
+ISUBSA.BIN	8b94	ひとまず引き上げだ!	Let's fall back for now!
+ISUBSA.BIN	8bac	男子A「やった!	Boy A: We did it!
+ISUBSA.BIN	8bc0	文化祭あらしを追い払ったぞ!	The festival wreckers ran off!
+ISUBSA.BIN	8be0	不良達の攻撃	The punks attack
+ISUBSA.BIN	8bf0	不良達「なかなかやるな	Punks: Not bad at all.
+ISUBSA.BIN	8fdc	不良達は	The punks took 
+ISUBSA.BIN	8fe8	#高見#は	You took 
+ISUBSA.BIN	8ff4	のダメージを受けた	 damage!

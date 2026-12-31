@@ -35,7 +35,7 @@ def encode_en(text, do_wrap=True):
     import jpenc
     for k, v in ALIASES.items(): text = text.replace(k, v)
     vars_ = VAR.findall(text)
-    t = VAR.sub('\x01', text)
+    t = VAR.sub(lambda m: '\x02' if m.group() == '#片桐さん#' else '\x01', text)
     t = re.sub(r'\{([0-9a-fA-F]{2})\}', lambda m: chr(0xe000 + int(m.group(1), 16)), t)   # raw control bytes, e.g. {f7}
     if do_wrap:
         # same page logic as voice subtitles: 3 lines a page, breaks at sentence/clause ends;
@@ -46,7 +46,7 @@ def encode_en(text, do_wrap=True):
                      for k, p in enumerate(pages))
     out, k = b'', 0
     for ch in t:
-        if ch == '\x01': out += jpenc.encode(vars_[k]); k += 1
+        if ch in '\x01\x02': out += jpenc.encode(vars_[k]); k += 1
         elif ch >= '\ue000': out += bytes([ord(ch) - 0xe000])
         else: out += sz.enc_ascii(ch)
     return out

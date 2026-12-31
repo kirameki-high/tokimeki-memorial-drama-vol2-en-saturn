@@ -16,7 +16,7 @@ This is an unofficial fan project, and you need your own copy of the game to use
 
 *Emulator screenshots from builds up to v0.5.2. Artwork © Konami.*
 
-**Work in progress (v0.5.4).** The whole script (13,511 lines) and all 5,296 voice-clip subtitles are translated, but
+**Work in progress (v0.5.5).** The whole script (13,511 lines) and all 5,296 voice-clip subtitles are translated, but
 a few menu pictures and the staff roll are still in Japanese and the game hasn't been played through yet: see
 [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md). The translation was made with Claude (Anthropic), scene by
 scene, and edited by Craig. The tools come from the
@@ -64,6 +64,7 @@ translations folder.
 | `translations/script.tsv` | Every unique script line, Japanese and English |
 | `translations/voice.tsv` | Every unique voice-clip subtitle, Japanese and English |
 | `translations/names.tsv` | Speaker name tabs |
+| `translations/system.tsv`, `translations/minigames.tsv`, `translations/fights.tsv` | Save and backup-memory messages; the guitar help; the battle text of the two RPG-style fights |
 | `translations/batches/` | The per-scene translation batches that `tools/merge.py` merges into `script.tsv` |
 | `tools/` | Archive, script, font and disc tools (shared with Vol. 3) plus the Vol. 2 ones; see [docs/README.md](docs/README.md) |
 | `tools/glyph_table.tsv` | The Vol. 2 font table (1,778 glyphs) |

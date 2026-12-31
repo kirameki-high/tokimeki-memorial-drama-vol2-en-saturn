@@ -527,7 +527,7 @@ All in `SHOTPAC.DPK`, two container kinds:
 
 Nothing to do: PHOTO, TITLE/TXTSHOT/BG*/CH0/STA/FON/TOTYO (Star Crusher and Conquer are already in English),
 MINI_TIM.000/.004/.102/.104, KULT_B, RPG_BG, BAN_TIM. GTHELP nameid (mode 0x48) is a 40x15 speaker-plate frame, the same size as the
-name tabs, with stray pixels inside and no text.
+name tabs, with stray pixels inside and no text; the game shows the player's own tab instead.
 
 Big words are drawn with a heavy face and recoloured from the original: each outline ring takes the colour the
 original uses at that depth from its edge, the letter core takes the original's core colour, both by relative
@@ -572,3 +572,31 @@ MD5 before it is touched.
   format, but the literal/run ops differ and haven't been worked out. The roll only runs after the ending, so there
   is no save state to compare against yet. `ROLL.BIN` turns the 4 bpp rows into 16 bpp through the palette
   (its loop at 0x546).
+
+## Text in the mini-game programs, and the test menu
+
+- Scenes start a mini-game with `c0 4f <W>` (W = position of the program's name in the string table, such as "isubs5") and
+  wait for it with `c0 50 e1 ff ff`. The ISUBS programs load at 0x0606d370.
+- ISUBS5.BIN (Boss fight) and ISUBSA.BIN (punk fight) keep their battle text in one pool each (0xa8bc and 0x88f0), reached
+  through pointers. They draw it with the dialogue engine (0x0603a6b8 in DISPLAY.BIN), which turns a byte below 0x80 into
+  the code 80 xx, so English can be stored as one byte a letter. "#" starts a control code (#family#).
+- Damage messages are printed with "%s%d%s": name, number, text.
+- ISUBS3, 6, 7 and 9 show speaker tabs through their own text palette, which only has levels 0, 5, 10 and 15 (plus 1-3 for
+  text). The 16-shade English tabs lost most of their pixels there ("stray dots" in the guitar help), so
+  `progtext.apply_tab_palette` fills in the other shades, and the tab fonts don't use levels 1-3 (`nametabs.level`).
+- **Test menu:** GAME2A.SZ is a developer menu with every mini-game (Cultman, Knit, Dance, RPG, Swim, Snap, Knit Minori, RPG
+  thug). To test one quickly, write GAME2A.SZ over GAME01.SZ in GAME1.DPK of a throwaway image (zero-padded to GAME01's
+  size), boot it, start a new game and enter a name. Never release such an image.
+
+## Ayako's name (#片桐さん#)
+
+- About 275 script lines hold `#片桐さん#`. DISPLAY.BIN (loaded at 0x06036bc0) replaces it with one of four names from a
+  pointer table at 0x0604ce90, depending on what the player chose to call Ayako: 片桐さん, 片桐, 彩ちゃん or 彩子.
+  `progtext.apply_nicknames` makes them Katagiri-san, Katagiri, Aya-chan and Ayako.
+- The same table holds ね/な and 俺/おれ/僕/ぼく. No line uses those, so the English names take their space.
+- `wrap.AYAKO_PX` (79 pixels) keeps room for the widest name.
+
+## Checksums and the Pillow version
+
+- Pictures with drawn English text can differ by a few pixels between Pillow versions, so a build made elsewhere can have
+  other MD5s than the release while the script and voice data are the same. v0.5.5 was built with Pillow 13.0.0.

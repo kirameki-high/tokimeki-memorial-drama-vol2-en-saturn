@@ -8,6 +8,12 @@ FONTS = [(os.path.join(_FD, 'LiberationSans-Bold.ttf'), s) for s in (10, 9)] + \
         [(os.path.join(_FD, 'LiberationSans-Regular.ttf'), s) for s in (9, 8)]
 W, H, N, INNER = 40, 15, 34, 36
 
+def level(p):
+    """Grey 0-255 -> palette level 0-15. Levels 1-3 are left out: some mini-games show the tabs through the palette of their
+    text, where 1-3 are the bright text colours (progtext.TAB_PALETTE)."""
+    n = min(15, (p + 8) // 17)
+    return n if n > 3 else 0 if n < 2 else 4
+
 def tile(text):
     for path, size in FONTS:
         f = ImageFont.truetype(path, size)
@@ -18,7 +24,7 @@ def tile(text):
     tw = f.getlength(text); bb = f.getbbox('Ag')
     x = (W - tw) / 2; y = (H - (bb[3] - bb[1])) / 2 - bb[1]
     dr.text((round(x), round(y)), text, fill=255, font=f)
-    return [min(15, (p + 8) // 17) for p in im.get_flattened_data()]
+    return [level(p) for p in im.get_flattened_data()]
 
 def build(src, names):
     return build_bytes(open(src, 'rb').read(), names)

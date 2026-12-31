@@ -26,5 +26,6 @@ Tools (`../tools/`, pure Python plus numpy and Pillow):
 | `pak16.py` | Row codec of the 16 bpp full-screen pictures in `PAK.DPK` (decode/encode) |
 | `diskchange.py` | Insert Disc screens (`DSKCHG*.PAK`, six versions) in English |
 | `datecards.py` | Date/time cards ("Thu, Sep 25" / "After School"), the "Autumn 1997" opening card and the closing credit, all small pictures inside `DATA.DPK` scene files (XDT); re-encoded with `xdtimg.py`, each file kept at its size |
+| `progtext.py` | Text inside the mini-game programs (`PROG.DPK`): guitar help from `translations/minigames.tsv`, battle text of the two RPG-style fights from `translations/fights.tsv` |
 | `gfx_en.py`, `xdtimg.py`, `fonts/` | Vol. 3 graphics tools (container helpers that `minigfx.py` reuses) and fonts: Liberation, DejaVu and Archivo Black, each with its licence |
 | `glyph-table-build/` | The one-off scripts that built `glyph_table.tsv` from the Vol. 3 table, plus `manual_fixes.tsv` |

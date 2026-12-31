@@ -6,7 +6,10 @@ Give pairs of original and English Track 1 files. Needs xdelta3 on the PATH. pat
 upload its files to a GitHub release, don't commit them."""
 import argparse, hashlib, os, subprocess, sys, zlib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import build_disc
+sys.path.insert(1, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from patch import ROOT, disc_number
+
+VERSION = open(os.path.join(ROOT, 'VERSION')).read().strip()
 
 
 def sums(path):
@@ -23,8 +26,8 @@ if len(a.bins) % 2: sys.exit('give original / English pairs')
 os.makedirs(a.o, exist_ok=True)
 lines = []
 for orig, en in zip(a.bins[::2], a.bins[1::2]):
-    n = build_disc.disc_number(orig)
-    patch = os.path.join(a.o, 'Tabidachi_no_Uta_EN_Disc%s.xdelta' % n)
+    n = disc_number(orig)
+    patch = os.path.join(a.o, 'Irodori_no_Love_Song_EN_v%s_Disc%s.xdelta' % (VERSION, n))
     subprocess.run(['xdelta3', '-e', '-9', '-f', '-s', orig, en, patch], check=True)
     lines += ['Disc %s original Track 1   %s' % (n, sums(orig)),
               'Disc %s English Track 1    %s' % (n, sums(en)),
